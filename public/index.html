@@ -1,0 +1,1185 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="slate">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prompt Studio Lite</title>
+  
+  <link rel="stylesheet" href="/style.css">
+<link rel="icon" type="image/x-icon" href="/prompt-studio-lite.ico">
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-header-row">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><img src="/prompt-studio-lite.png" alt="" width="30" height="30"></span>
+        <div class="brand-copy">
+          <span class="brand-name">Prompt Studio Lite</span>
+          <span class="brand-sub" id="lib-summary">正在加载词库…</span>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="主工作区">
+        <button type="button" data-page="single" aria-pressed="true">✨ 单图生成</button>
+        <button type="button" data-page="story" aria-pressed="false">🎬 故事线</button>
+        <button type="button" data-page="para" aria-pressed="false">🎨 平行场景</button>
+        <button type="button" data-page="assets" aria-pressed="false">📦 素材库</button>
+        <button type="button" data-page="tools" aria-pressed="false">🧰 工具</button>
+        <button type="button" data-page="saved" aria-pressed="false"><span aria-hidden="true">⭐</span> 收藏与备份</button>
+      </nav>
+
+      <div class="header-options">
+        <div class="theme-control">
+          <span>主题</span>
+          <select id="theme-picker" aria-label="配色主题">
+            <optgroup label="暗色系（夜间护眼）">
+              <option value="slate">灰蓝（原版风格）</option>
+              <option value="dark">曜石深色</option>
+              <option value="midnight">暗夜松绿</option>
+              <option value="abyss">深海蓝夜</option>
+            </optgroup>
+            <optgroup label="浅色系（日间明亮）">
+              <option value="green">暖沙绿</option>
+              <option value="white">极简浅灰</option>
+              <option value="sky">海盐冰蓝</option>
+              <option value="pink">勃艮第玫瑰</option>
+            </optgroup>
+          </select>
+        </div>
+        <button id="btn-settings" type="button" class="header-button">⚙ 设置</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- 1. ✨ 单图生成（差异化两栏工作台：大类分组选词 + AI 配词 + 单图直出与 2K/4K） -->
+    <section id="page-single" class="single-shell">
+      <div class="single-left">
+        <div class="composer-card">
+          <div class="composer-top">
+            <div>
+              <h1>✨ 自由组词 · 单图生成</h1>
+              <p class="muted">按场景大类挑词，或直接写一句描述让 AI 配词，一键生成单张高清图片。</p>
+            </div>
+          </div>
+          <div class="idea-input-row">
+            <div class="idea-box">
+              <input type="text" id="sg-idea" placeholder="一句话描述画面（例：银发少女站在雨夜霓虹街头撑伞回眸），点右侧让 AI 自动配词…" autocomplete="off">
+              <button type="button" id="sg-idea-clear" class="icon-mini" title="清空">✕</button>
+            </div>
+            <div class="lite-ai-action-group"><button type="button" id="sg-ai-pick" class="primary">🤖 AI 配词</button><button type="button" class="mini lite-ai-setup" data-lite-ai-setup aria-haspopup="dialog" aria-controls="modal-settings">配置出词 AI <small data-lite-ai-status>未配置</small></button></div>
+          </div>
+          <div class="single-compose-actions">
+            <button type="button" id="sg-pick-char" class="soft-btn">＋ 选角色</button>
+            <button type="button" id="sg-pick-preset" class="soft-btn">＋ 叠预设</button>
+            <label id="sg-outfit-option" class="switch-row compact" title="保留角色外貌和 LoRA，不带默认服装；想换什么，在提示词里写。"><input type="checkbox" id="sg-ignore-cloth"><span>不用角色默认服装</span></label>
+          </div>
+          <div id="sg-attach-chips" class="chip-group"></div>
+        </div>
+
+        <div class="composer-card single-ref-card">
+          <div class="tagger-mode-corner"><select id="sg-ref-mode" class="tagger-mode-select" aria-label="本机打标器" hidden></select></div>
+          <details id="sg-ref" class="single-reference">
+            <summary>参考图打标</summary>
+            <p class="muted small">&#21442;&#32771;&#22270;&#21482;&#22312;&#26412;&#26426;&#35782;&#21035;&#65292;&#19981;&#20256;&#21040;&#20113;&#31471;&#12290;&#35270;&#35273;&#25171;&#26631;&#38656;&#33258;&#34892;&#37197;&#32622;&#26412;&#22320;&#27169;&#22411;&#12290;</p>
+            <p class="muted small"><span id="sg-local-tagger-status">正在检查本机打标器…</span> <button type="button" class="mini" data-local-tagger-setup>本机打标设置</button></p>
+            <button type="button" id="sg-ref-drop" class="drop-zone">选择图片 / 拖入图片 / Ctrl+V</button>
+            <input id="sg-ref-file" type="file" accept="image/*" hidden>
+            <div class="tag-history-bar"><p id="sg-ref-status" class="muted small" role="status"></p><details id="sg-tag-history" class="tag-history"><summary>打标历史</summary><div class="tag-history-list muted small"></div></details></div>
+            <div id="sg-ref-results" hidden>
+              <div id="sg-ref-select-top" class="single-ref-top"><strong id="sg-ref-count">已选 0</strong><div class="head-actions single-ref-actions"><button type="button" id="sg-ref-all" aria-pressed="false">全选</button><button type="button" id="sg-ref-apply" class="primary" disabled>添加所选标签</button><button type="button" id="sg-ref-replace" class="soft-btn" title="用本次所选标签替换之前从参考图导入的词，保留角色、预设和手写内容。" disabled>替换参考词</button></div></div>
+              <div id="sg-ref-groups"></div>
+              <p id="sg-ref-rating" class="muted small" hidden></p>
+              <div class="head-actions">
+                <button type="button" id="sg-ref-vision" class="mini" hidden>改用本地视觉打标</button>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <div class="tag-studio-card">
+          <div class="group-tabs" id="sg-group-tabs"></div>
+          <div class="subcat-pills" id="sg-subcat-pills"></div>
+          <div class="tag-studio-toolbar">
+            <input type="search" id="sg-tag-search" placeholder="搜索标签（中文释义 / English）…" autocomplete="off">
+            <div class="seg-row" id="sg-target-mode">
+              <button type="button" data-val="pos" aria-pressed="true">加入正向</button>
+              <button type="button" data-val="neg" aria-pressed="false">加入负向</button>
+            </div>
+            <span class="muted small">Shift+点击 = 权重 1.2</span>
+          </div>
+          <div id="sg-tag-pool" class="tag-pool"></div>
+        </div>
+      </div>
+
+      <aside class="single-right">
+        <div class="rail-block">
+          <div class="block-head">
+            <div class="seg-row" id="sg-view-mode">
+              <button type="button" data-val="pos" aria-pressed="true">正向 <span id="sg-pos-cnt" class="num">0</span></button>
+              <button type="button" data-val="neg" aria-pressed="false">负向 <span id="sg-neg-cnt" class="num">0</span></button>
+            </div>
+            <div class="head-actions">
+              <select id="sg-syntax" aria-label="输出语法">
+                <option value="sd">SD / WebUI</option>
+                <option value="nai">NovelAI</option>
+                <option value="plain">纯标签</option>
+              </select>
+              <button type="button" id="sg-copy-prompt" class="mini">复制</button>
+              <button type="button" id="sg-clear-tags" class="mini danger-outline">清空</button>
+            </div>
+          </div>
+
+          <div id="sg-selected-chips" class="selected-chips-box"></div>
+          <input type="text" id="sg-note" placeholder="补充自然语言细节（英文短句，可选）">
+          <textarea id="sg-preview-text" rows="4" spellcheck="false" placeholder="最终组装提示词预览…"></textarea>
+        </div>
+
+        <div class="rail-block single-render-card">
+          <div class="block-head">
+            <h2>ComfyUI 单图出图</h2>
+            <div class="head-actions">
+              <button type="button" id="sg-lora-btn" class="mini" title="配置角色 LoRA 触发词与画风 LoRA 强度">⚙ LoRA</button>
+              <span id="sg-comfy-pill" class="state-pill" data-state="off">未检测</span>
+            </div>
+          </div>
+          <div class="field-grid-2">
+            <div class="field-stack">
+              <span class="field-label">工作流</span>
+              <div class="inline-row workflow-picker-row">
+                <select id="sg-workflow" hidden><option value="">最近一次运行模板</option></select>
+                <button type="button" id="sg-wf-trigger" class="wf-trigger-btn" aria-haspopup="listbox" aria-expanded="false">
+                  <span class="wf-trigger-label">最近一次运行模板</span>
+                  <span class="wf-trigger-caret">▾</span>
+                </button>
+                <button type="button" id="sg-workflow-params" class="mini workflow-params-btn">工作流参数</button>
+              </div>
+            </div>
+            <div class="field-stack">
+              <div class="frame-label"><span class="field-label">画幅方向</span><button type="button" class="mini" id="sg-frame-settings" aria-label="画幅方向设置" title="画幅方向设置">⚙</button></div>
+              <button type="button" class="mini frame-summary" id="sg-frame-summary" hidden></button>
+              <div class="seg-row" id="sg-orient">
+                <button type="button" data-val="tall" aria-pressed="true">竖 9:16</button>
+                <button type="button" data-val="wide" aria-pressed="false">横 16:9</button>
+              </div>
+            </div>
+          </div>
+          <div class="field-grid-2">
+            <label class="field-stack">
+              <span class="field-label">Seed（留空随机）</span>
+              <input type="text" id="sg-seed" placeholder="随机">
+            </label>
+            <div class="field-stack global-negative-single"><button type="button" class="mini global-negative-btn" data-global-negative aria-haspopup="dialog" title="设置固定负面提示词">固定负面词</button><button type="button" class="mini global-negative-btn" data-global-positive aria-haspopup="dialog" title="设置固定正面提示词">固定正面词</button></div>
+          </div>
+          <div class="comfy-cta-group single-render-cta">
+            <button type="button" id="sg-stop-comfy" class="danger-stop-btn" hidden>✕ 急停</button>
+            <button type="button" id="sg-render-btn" class="primary comfy-hero-btn">⚡ 生成这张图</button>
+          </div>
+          <p id="sg-status" class="muted small"></p>
+          <button type="button" class="mini" id="sg-hist-btn">&#21333;&#22270;&#21382;&#21490;</button>
+          <div id="sg-result-area" class="single-result-area" hidden></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- 2. 故事线 & 平行场景工作台 -->
+    <section id="page-sequence" class="workspace-shell drawer-collapsed" data-mode="story" data-dock="right" hidden>
+      <aside class="rail-left">
+        <div class="rail-block">
+          <div class="block-head">
+            <h2>角色与预设连选</h2>
+            <div class="head-actions">
+              <div class="dock-switcher" id="seq-dock-btns" title="自由切换参数栏位置：左 / 上 / 右 / 下">
+                <button type="button" data-dock="left" aria-pressed="false" title="停靠在左侧">左</button>
+                <button type="button" data-dock="top" aria-pressed="false" title="停靠在上方">上</button>
+                <button type="button" data-dock="right" aria-pressed="true" title="停靠在右侧">右</button>
+                <button type="button" data-dock="bottom" aria-pressed="false" title="停靠在下方">下</button>
+              </div>
+              <button type="button" id="seq-save-recipe" class="mini" title="把当前角色、预设和约束存为常用配方">存配方</button>
+            </div>
+          </div>
+          <div class="picker-actions">
+            <button type="button" id="seq-pick-char" class="soft-btn">＋ 选角色</button>
+            <div class="preset-picker-pair" role="group" aria-label="叠预设">
+              <button type="button" id="seq-pick-preset" class="soft-btn">＋ 叠预设</button>
+              <button type="button" id="seq-strict-preset" class="soft-btn strict-preset-btn" aria-pressed="false" aria-label="严格按照预设" title="严格按照预设">严格</button>
+            </div>
+          </div>
+
+          <div class="seq-char-zone">
+            <div class="inline-search-wrap">
+              <input type="search" id="seq-char-quick" placeholder="快速搜角色（中 / 英 / 作品）" autocomplete="off">
+              <div id="seq-char-pop" class="quick-pop" hidden></div>
+            </div>
+            <div id="seq-char-chips" class="chip-group"></div>
+            <div id="seq-char-apply-row" class="preset-apply-row" hidden>
+              <span class="field-label">角色用法</span>
+              <div id="seq-char-apply-mode" class="preset-apply-switch is-two" role="group" aria-label="角色用法">
+                <button type="button" data-val="stack" aria-pressed="false" title="每张画面都包含所有选中的角色">叠加</button>
+                <button type="button" data-val="per-card" aria-pressed="true" title="按选择顺序轮换，每张只用一个角色">逐张分配</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="seq-preset-zone">
+            <div class="preset-apply-row">
+              <span class="field-label">预设用法</span>
+              <div id="seq-preset-apply-mode" class="preset-apply-switch" role="group" aria-label="预设用法">
+                <button type="button" data-val="stack" aria-pressed="true" title="每张使用全部已选预设">叠加</button>
+                <button type="button" data-val="per-card" aria-pressed="false" title="按选择顺序每张使用一条预设">逐张分配</button>
+                <button type="button" data-val="by-group" aria-pressed="false" title="按卡片自定义多条预设及各自应用范围">按组分配</button>
+              </div>
+            </div>
+            <div id="seq-preset-apply-summary" class="preset-apply-summary" hidden>
+              <small id="seq-preset-apply-hint" class="muted" aria-live="polite"></small>
+              <button type="button" id="seq-edit-preset-groups" class="mini" hidden>编辑分组</button>
+            </div>
+            <small id="seq-strict-preset-status" aria-live="polite" hidden></small>
+            <details id="seq-strict-preset-options" class="strict-preset-options" hidden>
+              <summary>调整锁定项</summary>
+              <div id="seq-strict-preset-axes"></div>
+            </details>
+            <button type="button" id="seq-preset-selection-toggle" aria-controls="seq-preset-chips" aria-expanded="false" hidden>
+              <span id="seq-preset-selection-count"></span><span class="preset-selection-arrow" aria-hidden="true">▸</span>
+            </button>
+            <div id="seq-preset-chips" class="chip-group"></div>
+            <div id="seq-recipe-row" class="recipe-row" hidden>
+              <select id="seq-recipe-select" aria-label="套用常用配方"></select>
+              <button type="button" id="seq-recipe-apply" class="mini">套用</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="rail-block">
+          <div class="block-head"><h2>生成参数</h2></div>
+          <div class="field-group">
+            <span class="field-label">分级范围</span>
+            <div class="seg-row rating-seg" id="seq-rating">
+              <button type="button" data-val="sfw" aria-pressed="true">全年龄</button>
+              </div>
+          </div>
+
+          <div class="field-grid-2">
+            <div class="field-stack">
+              <span class="field-label">提示词格式</span>
+              <select id="seq-target">
+                <option value="anima">标签</option>
+                <option value="krea2">自然语言</option>
+              </select>
+            </div>
+            <div class="field-stack">
+              <span class="field-label" id="seq-count-label">步数</span>
+              <select id="seq-count">
+                <option value="0">自动（按剧情定）</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="8">8</option>
+                <option value="10">10</option>
+                <option value="12">12</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-grid-2 seq-format-settings">
+            <div class="field-stack">
+              <span class="field-label">复杂度</span>
+              <div class="seg-row" id="seq-complexity" role="group" aria-label="提示词复杂度">
+                <button type="button" data-val="simple" aria-pressed="false">简</button>
+                <button type="button" data-val="medium" aria-pressed="true">中</button>
+                <button type="button" data-val="rich" aria-pressed="false">详</button>
+              </div>
+                <small id="seq-complexity-manual-note" class="muted small" hidden>仅随机变体生效</small>
+            </div>
+            <div class="field-stack">
+              <div class="frame-label"><span class="field-label">画幅方向</span><button type="button" class="mini" id="seq-frame-settings" aria-label="画幅方向设置" title="画幅方向设置">⚙</button></div>
+              <button type="button" class="mini frame-summary" id="seq-frame-summary" hidden></button>
+              <div class="seg-row" id="seq-orient">
+                <button type="button" data-val="tall" aria-pressed="true">竖 9:16</button>
+                <button type="button" data-val="wide" aria-pressed="false">横 16:9</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="field-stack">
+            <label class="field-label" for="seq-shot-mode">景别</label>
+            <small id="director-shot-tip" hidden>在镜头卡片设置</small>
+            <div class="sequence-camera-row">
+            <div class="scene-strategy-combo">
+              <label class="camera-inline-editor" id="seq-shot-custom-wrap" hidden><input id="seq-shot-custom" type="text" maxlength="96" spellcheck="false" aria-label="自定义景别" placeholder="自定义"></label>
+              <select id="seq-shot-mode" data-inline-editor="seq-shot-custom-wrap" class="combo-main-select">
+                <option value="auto">自动</option>
+                <option value="xcu">极特写</option>
+                <option value="ecu">特写</option>
+                <option value="cu">近景</option>
+                <option value="ub">中景</option>
+                <option value="cw">七分身</option>
+                <option value="fb">全景</option>
+                <option value="custom">自定义</option>
+                <option value="off">不干预</option>
+              </select>
+              <div class="combo-sub-chip" id="seq-shot-angle-wrap">
+                <label class="camera-inline-editor" id="seq-angle-custom-wrap" hidden><input id="seq-angle-custom" type="text" maxlength="96" spellcheck="false" aria-label="自定义角度" placeholder="自定义"></label>
+              <select id="seq-shot-angle" data-inline-editor="seq-angle-custom-wrap" aria-label="拍摄角度">
+                  <option value="">角度随机</option>
+                  <option value="from front">正面</option>
+                  <option value="from side">侧面</option>
+                  <option value="from below">仰拍</option>
+                  <option value="from above">俯拍</option>
+                  <option value="from behind">背面</option>
+                  <option value="from directly above">正上方俯视</option>
+                  <option value="custom">自定义</option>
+                </select>
+              </div>
+            </div>
+            <div id="seq-close-focus-wrap" class="scene-strategy-combo sequence-camera-object" hidden>
+              <label class="camera-inline-editor" id="seq-close-focus-text-wrap" hidden><input id="seq-close-focus-text" type="text" maxlength="96" spellcheck="false" aria-label="自定义对象" placeholder="自定义"></label>
+              <select id="seq-close-focus" data-inline-editor="seq-close-focus-text-wrap" class="combo-main-select" aria-label="特写对象"></select>
+            </div>
+            </div>
+            <label class="field-stack" hidden>
+              <span class="field-label">应用到</span>
+              <select id="seq-shot-scope" aria-label="应用到"></select>
+            </label>
+            <small id="seq-shot-focus-tip" hidden>不选部位时跟随灵感；选部位只指定画面重心，保留周围内容。</small>
+
+          </div>
+
+          <div class="field-stack">
+            <span class="field-label">人物阵容</span>
+            <div class="seq-cast-row scene-strategy-combo">
+            <select id="seq-cast" class="combo-main-select" aria-label="人物阵容">
+              <optgroup label="自由模式">
+                <option value="rand" data-ratings="sfw pg13 r18 r18p none">随机锁定（整批统一人数）</option>
+                <option value="free" data-ratings="sfw pg13 r18 r18p none">不限制（随剧情自定）</option>
+                <option value="solo" data-ratings="sfw pg13 r18 r18p none">仅角色本体（单人）</option>
+              </optgroup>
+              <optgroup label="双人 / 多人">
+                <option value="1g1b" data-ratings="pg13 r18 r18p none">男女双人（1g1b）</option>
+                <option value="2g" data-ratings="sfw pg13 r18 r18p none">双女（2g）</option>
+                <option value="3g" data-ratings="sfw pg13 r18 r18p none">三女（3g）</option>
+                <option value="1g2b" data-ratings="r18 r18p none">1g2b（3人）</option>
+                <option value="2g1b" data-ratings="r18 r18p none">2g1b（3人）</option>
+                <option value="1g3b" data-ratings="r18 r18p none">1g3b（4人）</option>
+              </optgroup>
+            </select>
+            <label class="seq-invisible-man scene-fix-chip" hidden><input type="checkbox" id="seq-invisible-man">透明男配</label>
+            </div>
+          </div>
+
+          <div class="field-stack">
+            <span class="field-label">场景策略</span>
+            <div class="scene-strategy-combo">
+              <label class="camera-inline-editor" id="seq-scene-custom-wrap" hidden><input id="seq-scene-custom" type="text" maxlength="96" aria-label="自定义地点" placeholder="输入地点"></label>
+              <select id="seq-scene-strategy" data-inline-editor="seq-scene-custom-wrap" aria-label="场景策略" class="combo-main-select">
+                <option value="idea">跟随 Idea</option>
+                <option value="specified">无地点</option>
+                <option value="custom">自定义地点</option>
+                <option value="tier">日常优先</option>
+                                <option value="all">按场景池随机</option>
+              </select>
+              <label class="scene-fix-chip" id="seq-fix-scene-wrap" title="勾选后整组使用同一个场景；不勾则每张各自抽取">
+                <input type="checkbox" id="seq-fix-scene">
+                <span>固定场景</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="field-stack scene-pools-block" id="seq-scene-pools-wrap" hidden>
+            <button type="button" class="scene-pools-toggle" id="seq-scene-pools-toggle" aria-expanded="false" aria-controls="seq-scene-pools-body" title="点击展开或折叠随机场景池选项">
+              <span class="scene-pools-arrow" aria-hidden="true">▸</span>
+              <span class="scene-pools-title">抽取场景池</span>
+              <span class="scene-pools-summary" id="seq-scene-pools-summary">全部 5 池</span>
+            </button>
+            <div class="scene-pool-checks" id="seq-scene-pools-body" hidden>
+              <label><input type="checkbox" class="seq-scene-pool" value="realDaily"><span>现实日常</span><span class="pool-cnt">35</span></label>
+              <label><input type="checkbox" class="seq-scene-pool" value="realSocial"><span>现实社交</span><span class="pool-cnt">25</span></label>
+              <label><input type="checkbox" class="seq-scene-pool" value="fantasy"><span>幻想异世界</span><span class="pool-cnt">25</span></label>
+              <label><input type="checkbox" class="seq-scene-pool" value="beyond"><span>超越现实</span><span class="pool-cnt">15</span></label>
+              <label><input type="checkbox" class="seq-scene-pool" value="private"><span>私人空间</span><span class="pool-cnt">30</span></label>
+            </div>
+          </div>
+
+          <div class="field-stack">
+            <span class="field-label">服装策略</span>
+            <div class="scene-strategy-combo">
+              <select id="seq-cloth-strategy" class="combo-main-select" title="控制角色服装来源：保留原装 / 按 Idea 穿 / 跟随场景 / 档位随机 / 无着装（仅 PG13 及以上）">
+                <option value="keep">保留原装（默认）</option>
+                <option value="idea">按 Idea 穿</option>
+                <option value="scene">跟随场景</option>
+                <option value="random">档位随机</option>
+                <option value="nude">无着装（仅 PG13 及以上）</option>
+              </select>
+              <div class="combo-sub-chip" id="seq-cloth-spread-wrap" title="仅在「档位随机」时启用：全组同一套=整批穿同一套；每步不同=每步/每张各抽一套" hidden>
+                <select id="seq-cloth-spread" disabled>
+                  <option value="same">全组同一套</option>
+                  <option value="each">每步不同</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="field-stack seq-expression-field">
+            <span class="field-label">角色表情</span>
+            <div class="scene-strategy-combo">
+              <select id="seq-expression" class="combo-main-select" aria-label="角色表情" title="只用于之后新建的卡片，已有卡片可单独修改">
+              </select>
+              <div class="combo-sub-chip" id="seq-expression-strength-wrap" hidden>
+                <select id="seq-expression-strength" aria-label="表情幅度">
+                  <option value="subtle">含蓄</option>
+                  <option value="strong">明显</option>
+                </select>
+              </div>
+            </div>
+            <label class="expression-pool-switch" title="默认关闭。开启后新卡片可从表情池抽取；已指定的表情优先，不重抽已建卡片。">
+              <input id="seq-expression-random" type="checkbox"><span>从表情池随机</span>
+            </label>
+          </div>
+        </div>
+      </aside>
+
+      <div class="splitter" data-split="left" role="separator" aria-orientation="vertical" tabindex="0"></div>
+
+      <section class="center-stage">
+        <div class="composer-card">
+          <div class="composer-top">
+            <div>
+              <div class="seq-title-line"><h1 id="seq-title">🎬 故事线分镜台</h1>
+                <button type="button" id="seq-blank-board" class="ghost-btn seq-blank-board-icon" title="新建空白分镜" aria-label="新建空白分镜" hidden>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="6" width="12" height="12" rx="2"/><path d="m15 10 6-3v10l-6-3M9 9.5v5M6.5 12h5"/>
+                  </svg>
+                </button>
+                <button type="button" id="para-manual-toggle" class="mini" aria-pressed="false" hidden>手动建卡</button>
+                <button type="button" id="seq-director-new" class="mini" hidden>＋ 新故事</button>
+              </div>
+              <p id="seq-subtitle" class="muted">写一句想拍的故事，AI 按剧情节奏拆成连贯分镜，角色与长期偏好全程锁定。</p>
+            </div>
+            <div class="composer-tools">
+              <button type="button" id="seq-hist-btn" class="ghost-btn">📋 历史批次 <span id="seq-hist-count" class="num">0</span></button>
+              <button type="button" id="seq-ai-panel-toggle" class="ghost-btn">✎ AI 微调面板</button>
+            </div>
+          </div>
+
+          <div class="idea-input-row">
+            <span id="director-progress" class="muted small" role="status" hidden></span>
+            <div class="idea-box" id="seq-idea-box">
+              <input type="text" id="seq-idea" placeholder="例如：雨夜从走廊推门走进霓虹灯映照的房间，转身看向窗外…" autocomplete="off">
+              <button type="button" id="seq-idea-save" class="icon-mini" title="收藏这句话到灵感历史">☆</button>
+              <button type="button" id="seq-idea-hist-btn" class="icon-mini" title="历史灵感句子">▾</button>
+              <button type="button" id="seq-idea-clear" class="icon-mini" title="清空">✕</button>
+              <div id="seq-idea-pop" class="quick-pop" hidden></div>
+            </div>
+            <div class="lite-ai-action-group"><button type="button" id="seq-generate" class="primary action-lg">生成分镜</button><button type="button" class="mini lite-ai-setup" data-lite-ai-setup aria-haspopup="dialog" aria-controls="modal-settings">配置出词 AI <small data-lite-ai-status>未配置</small></button></div>
+          </div>
+
+          <div class="comfy-command-bar lite-seq-comfy-command">
+            <div class="comfy-fields">
+              <div class="comfy-field-line">
+                <span id="comfy-status-pill" class="state-pill" data-state="off">未检测</span>
+                <div class="comfy-inline-field workflow-picker-row">
+                  <span>工作流</span>
+                  <select id="seq-workflow" hidden><option value="">最近一次运行模板</option></select>
+                  <button type="button" id="seq-wf-trigger" class="wf-trigger-btn" aria-haspopup="listbox" aria-expanded="false">
+                    <span class="wf-trigger-label">最近一次运行模板</span>
+                    <span class="wf-trigger-caret">▾</span>
+                  </button>
+                  <button type="button" id="seq-workflow-params" class="mini workflow-params-btn">工作流参数</button>
+                  <button type="button" id="seq-wf-reload" class="mini" title="刷新工作流列表">↻</button>
+                  <button type="button" id="seq-lora-btn" class="mini" title="配置角色 LoRA 触发词与画风 LoRA 强度">⚙ LoRA</button>
+                </div>
+                <button type="button" class="mini global-negative-btn" data-global-negative aria-haspopup="dialog" title="设置固定负面提示词">固定负面词</button>
+                <button type="button" class="mini global-negative-btn" data-global-positive aria-haspopup="dialog" title="设置固定正面提示词">固定正面词</button>
+              </div>
+            </div>
+            <div class="comfy-cta-group" id="seq-regular-cta">
+              <button type="button" id="seq-batch-comfy" class="primary comfy-hero-btn" title="按每条提示词依次提交到 ComfyUI 出图">⚡ ComfyUI 出图</button>
+              <button type="button" id="seq-stop-comfy" class="danger-stop-btn" title="急停：中断当前渲染并清空队列" hidden>✕ 急停</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="seq-shared-card" class="shared-card" hidden>
+          <div class="shared-head">
+            <div class="shared-meta">
+              <strong>共享前缀</strong>
+              <span id="seq-shared-help" class="muted small">每张都带上：画风锚 + 角色外观</span>
+              <span id="seq-gen-badge" class="badge"></span>
+            </div>
+            <div class="shared-actions">
+              <button type="button" id="director-shared-preset" class="mini" hidden>＋ 预设</button>
+              <button type="button" id="director-shared-tag" class="mini" hidden>＋ 标签</button>
+              <button type="button" id="seq-copy-shared" class="mini">复制前缀</button>
+              <button type="button" id="seq-copy-all" class="mini">复制全部</button>
+              <button type="button" id="seq-dedup" class="mini">🔁 去重</button>
+              <button type="button" id="seq-artist-btn" class="mini">🎨 画师 @</button>
+            </div>
+          </div>
+          <div id="director-shared-chips" class="chip-group" hidden></div>
+          <textarea id="seq-shared-text" rows="2" spellcheck="false" placeholder="共享画风锚、角色外貌与锁定约束"></textarea>
+            <small id="seq-close-focus-shared-note" class="muted" hidden>卡片只显示新增词；极特写出图时只带入与该镜头相符的共享词。</small>
+        </div>
+
+        <section id="para-manual-board" hidden aria-label="平行场景手动卡">
+          <div class="shared-card manual-board-toolbar">
+            <div><strong>独立卡片</strong><br><small class="muted">每张写自己的 Idea。右栏的角色和 LoRA 供本板共享；全局场景、镜头、随机预设不套进卡片。</small></div>
+            <div class="manual-board-actions">
+              <button type="button" id="para-manual-compose" class="mini">批量配词</button>
+              <div id="para-manual-cta" class="comfy-cta-group">
+                <button type="button" id="para-manual-render" class="primary comfy-hero-btn">⚡ 出图已配词卡</button>
+              </div>
+            </div>
+            <div id="para-manual-status" class="muted small" role="status"></div>
+          </div>
+          <div id="para-manual-grid" class="seq-card-grid"></div>
+          <div class="seq-gap-row manual-add-row"><button type="button" id="para-manual-add" class="gap-btn">＋ 加一张</button></div>
+        </section>
+        <div id="seq-cards" class="cards-stream"></div>
+      </section>
+
+      <div class="splitter" data-split="right" role="separator" aria-orientation="vertical" tabindex="0"></div>
+
+      <aside class="rail-right" id="seq-ai-drawer">
+        <div class="rail-block">
+          <div class="block-head">
+            <h2>AI 卡片助理</h2>
+            <button type="button" id="seq-ai-drawer-close" class="soft-btn drawer-close-btn" title="关闭 AI 微调面板 (Esc)">✕ 关闭</button>
+          </div>
+          <div class="revise-step-bar">
+            <span class="muted small revise-step-label">卡片序号</span>
+            <div id="revise-step-pills" class="revise-step-pills" role="tablist" aria-label="选择要微调的卡片"></div>
+          </div>
+          <p class="muted small" id="revise-target-desc">点击上方卡片序号或卡片上的「✎ AI微调」，即可只针对该步对话修改，保留角色、服装与偏好锁定。</p>
+        </div>
+
+        <div class="rail-block memory-strip">
+          <div class="block-head">
+            <h2>自动带入的长期记忆</h2>
+            <button type="button" id="seq-add-memory" class="mini">＋ 记一条</button>
+          </div>
+          <div id="seq-memory-pills" class="memory-pills"></div>
+        </div>
+
+        <div id="revise-chat-feed" class="chat-feed"></div>
+
+        <form id="revise-chat-form" class="revise-composer">
+          <div class="quick-chips">
+            <button type="button" data-q="动作不变，机位改成低角度仰拍">换仰拍</button>
+            <button type="button" data-q="人物保持闭嘴、不要张嘴说话">闭嘴锁定</button>
+            <button type="button" data-q="加强电影感逆光与发丝光影">加光影</button>
+            <button type="button" data-q="服装严格保持不变，不要改款">锁服装</button>
+          </div>
+          <textarea id="revise-input" rows="3" placeholder="告诉 AI 想怎么微调这一步…（如：把手部动作改成托腮，其他不变）"></textarea>
+          <div class="revise-footer">
+            <span class="muted small">表达长期习惯时会自动存入记忆</span>
+            <button type="submit" id="revise-send" class="primary">发送</button>
+          </div>
+        </form>
+      </aside>
+    </section>
+
+    <!-- 3. 素材库（角色库 / 预设库 / 长期记忆 / 收藏备份） -->
+    <section id="page-assets" class="assets-shell" hidden>
+      <aside class="assets-nav">
+        <button type="button" data-sub="chars" aria-pressed="true">角色库 <span id="cnt-chars" class="num">0</span></button>
+        <button type="button" data-sub="presets" aria-pressed="false">预设库 <span id="cnt-presets" class="num">0</span></button>
+        <button type="button" data-sub="memories" aria-pressed="false">长期记忆 <span id="cnt-mems" class="num">0</span></button>
+      </aside>
+
+      <div class="assets-body">
+        <!-- 角色库（系列胶囊筛选 + 星标） -->
+        <div id="sub-chars" class="sub-panel">
+          <div class="sub-head">
+            <div>
+              <h1>角色库</h1>
+              <p class="muted">按系列胶囊快速筛选并支持星标收藏，点击可直接加入单图 / 故事线 / 平行场景。</p>
+            </div>
+            <div class="head-actions">
+              <button type="button" id="btn-reset-chars" class="mini" hidden title="恢复被修改或删除的内置角色（自定义角色保留）">↺ 恢复内置</button>
+              <button type="button" id="btn-ai-char" class="soft-btn" title="输入角色名，AI 自动识别外貌与服装标签并加入角色库">✨ AI 一键新增</button>
+              <button type="button" id="btn-new-char" class="primary">＋ 新增角色</button>
+            </div>
+          </div>
+          <div class="filter-bar">
+            <button type="button" id="asset-series-toggle" class="soft-btn">系列筛选 <span id="asset-series-now" class="num">全部</span> ▾</button>
+            <input type="search" id="asset-char-search" placeholder="搜索角色（中 / 英 / 标签）…">
+            <label class="switch-row compact"><input type="checkbox" id="asset-char-custom-only"><span>只看自定义</span></label>
+          </div>
+          <div id="asset-series-pills" class="series-pills"></div>
+          <div id="asset-char-grid" class="asset-grid"></div>
+        </div>
+
+        <!-- 预设库 -->
+        <div id="sub-presets" class="sub-panel" hidden>
+          <div class="sub-head">
+            <div>
+              <h1>预设库</h1>
+              <p class="muted">支持多预设叠加，点击即可直接叠入单图 / 故事线 / 平行场景。</p>
+            </div>
+            <div class="head-actions">
+              <button type="button" id="btn-reset-presets" class="mini" hidden title="恢复被修改或删除的内置预设（自定义预设保留）">↺ 恢复内置</button>
+              <button type="button" id="btn-new-preset" class="primary">＋ 新增预设</button>
+            </div>
+          </div>
+          <div class="filter-bar">
+            <input type="search" id="asset-preset-search" placeholder="搜索预设 / 标签…（试试：脚、丝袜、浴室、眼镜）">
+            <button type="button" id="asset-preset-ai-search" class="soft-btn" title="用 AI 把口语描述转成关键词再检索">✨ AI 搜</button>
+            <label class="switch-row compact"><input type="checkbox" id="asset-preset-r18" checked><span>显示 R18</span></label>
+          </div>
+          <div id="asset-preset-facets" class="preset-facets"></div>
+          <div id="asset-preset-grid" class="asset-grid"></div>
+        </div>
+
+        <!-- 长期记忆 -->
+        <div id="sub-memories" class="sub-panel" hidden>
+          <div class="sub-head">
+            <div>
+              <h1>长期偏好记忆（data/prompt-memories.json）</h1>
+              <p class="muted">开启的规则会在每次生成单图配词、故事线、平行场景和 AI 局部微调时自动注入。</p>
+            </div>
+          </div>
+          <form id="mem-add-form" class="inline-form">
+            <input type="text" id="mem-add-input" placeholder="添加一条长期约束（例如：保持闭嘴、不张嘴、不要多余手势）">
+            <button type="submit" class="primary">添加记忆</button>
+          </form>
+          <div id="mem-manage-list" class="memory-manage-list"></div>
+        </div>
+
+        <!-- 收藏与备份 -->
+
+      </div>
+    </section>
+
+    <section id="page-saved" class="assets-body lite-saved-page" hidden>
+        <div id="sub-saved" class="sub-panel saved-shell-inner">
+          <div class="sub-head saved-page-head">
+            <div>
+              <h1>收藏夹</h1>
+              <p class="muted">集中管理收藏的原图与提示词。收藏图片仅保留本地原图引用，不占双份磁盘空间。</p>
+            </div>
+            <div class="head-actions saved-head-actions">
+              <button type="button" id="btn-export-saved" class="ghost">导出收藏 JSON</button>
+              <input type="file" id="backup-import-file" accept=".json" hidden>
+              <button type="button" id="btn-import-backup" class="primary" hidden disabled>导入旧网页备份 JSON</button>
+            </div>
+          </div>
+          <div class="saved-section">
+            <div class="saved-sec-head">
+              <h2 class="saved-sec-title">
+                <svg class="saved-sec-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"></rect><circle cx="8.5" cy="9.5" r="1.5"></circle><path d="m21 15-4.5-4.5a1.5 1.5 0 0 0-2.1 0L7 18"></path></svg>
+                <span>收藏的图片</span>
+                <span id="cnt-saved-imgs" class="num">0</span>
+              </h2>
+              <span class="saved-sec-hint">点击缩略图可全屏查看原图</span>
+            </div>
+            <div id="saved-images-grid" class="saved-img-grid"></div>
+          </div>
+          <div class="saved-section">
+            <div class="saved-sec-head">
+              <h2 class="saved-sec-title">
+                <svg class="saved-sec-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+                <span>收藏的提示词</span>
+                <span id="cnt-saved-favs" class="num">0</span>
+              </h2>
+              <span class="saved-sec-hint">可一键复制回单图或分镜台使用</span>
+            </div>
+            <div id="fav-manage-list" class="fav-manage-list"></div>
+          </div>
+        </div>
+    </section>
+
+    <!-- 4. 工具（反推、逆向识别与翻译工具箱） -->
+    <section id="page-tools" class="tools-shell" hidden>
+      <div class="tools-shell-inner">
+        <div class="sub-head">
+          <div>
+            <h1>工具箱</h1>
+            <p class="muted">图片超分、提示词反推、标签识别和中英互译。</p>
+          </div>
+        </div>
+        <div class="tools-grid">
+          <div class="tool-card" id="tool-upscale">
+            <h2>图片超分</h2>
+            <p class="muted">放大现有图片，保留长宽比和透明背景，不裁切、不重绘。</p>
+            <button type="button" class="drop-zone" id="tool-up-drop">点击选择 / 拖入 PNG、JPG 或 WebP</button>
+            <input type="file" id="tool-up-file" accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp" hidden>
+            <div class="tool-up-options">
+              <label>输出大小 <select id="tool-up-size"><option value="2560">长边 2560 px</option><option value="3840">长边 3840 px</option><option value="double">原图 2 倍</option></select></label>
+              <button type="button" class="primary" id="tool-up-run" disabled>开始超分</button>
+            </div>
+            <p class="muted" id="tool-up-info" aria-live="polite">先选一张图片</p>
+            <p class="muted" id="tool-up-status" role="status"></p>
+            <div class="tool-up-previews" id="tool-up-previews" hidden>
+              <figure>
+                <button type="button" class="tool-up-thumb" id="tool-up-original-btn" title="点击放大并支持同位置对比原图与超分图"><img id="tool-up-original" alt="超分前原图"></button>
+                <figcaption><span>原图</span><span class="muted small">点击看大图</span></figcaption>
+              </figure>
+              <figure id="tool-up-output-box" hidden>
+                <button type="button" class="tool-up-thumb" id="tool-up-output-btn" title="点击放大并与原图同缩放同位置对比"><img id="tool-up-output" alt="放大结果"></button>
+                <figcaption><span>放大结果</span><a id="tool-up-download" class="mini-link" download="超分结果.png">下载 PNG</a></figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="tool-card">
+            <h2>📷 图片反推提示词</h2>
+            <p class="muted">拖入或粘贴图片：优先无损读取 ComfyUI/WebUI/NovelAI 内嵌参数；没有参数时自动走视觉模型（如 8788 wd-v3-tagger）。</p>
+            <div id="tool-img-drop" class="drop-zone" tabindex="0">点击选择 / 拖入图片 / Ctrl+V 粘贴</div>
+            <input type="file" id="tool-img-file" accept="image/*" hidden>
+            <label class="switch-row compact"><input type="checkbox" id="tool-img-force"><span>忽略元数据，强制走视觉模型</span></label>
+            <p id="tool-img-status" class="muted small" role="status"></p>
+            <div id="tool-img-result" hidden>
+              <div class="block-head"><strong>正向提示词</strong><button type="button" id="tool-img-copy" class="mini">复制正向</button></div>
+              <pre id="tool-img-out" class="code-out"></pre>
+              <div id="tool-img-negative" hidden>
+                <div class="block-head"><strong>负向提示词</strong><button type="button" id="tool-img-copy-neg" class="mini">复制负向</button></div>
+                <pre id="tool-img-neg-out" class="code-out"></pre>
+              </div>
+              <p id="tool-img-note" class="muted small" hidden></p>
+              <details id="tool-img-raw" hidden><summary>查看原始嵌入参数</summary><pre id="tool-img-raw-text" class="code-out"></pre></details>
+            </div>
+          </div>
+
+          <div class="tool-card">
+            <h2>📥 逆向识别提示词</h2>
+            <p class="muted">粘贴一段现成英文提示词，自动匹配本地标签库并标注中文释义。</p>
+            <textarea id="tool-parse-input" rows="4" placeholder="1girl, solo, silver hair, looking at viewer..."></textarea>
+            <button type="button" id="tool-parse-run" class="primary">识别对照</button>
+            <div id="tool-parse-out" class="parse-chips"></div>
+          </div>
+
+          <div class="tool-card">
+            <h2>🌐 中英提示词互译</h2>
+            <p class="muted">输入中文画面描述或英文标签，调用模型转成规范标签或中文解释。</p>
+            <textarea id="tool-trans-input" rows="4" placeholder="输入中文描述或英文提示词…"></textarea>
+            <button type="button" id="tool-trans-run" class="primary">开始翻译</button>
+            <pre id="tool-trans-out" class="code-out" hidden></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 大图灯箱预览（全高窗口 + 点击 2× + 滚轮缩放 + 拖拽平移） -->
+  <dialog id="lite-local-tagger" class="picker-dialog" aria-labelledby="lite-local-tagger-title">
+    <header class="dialog-head"><h2 id="lite-local-tagger-title">本机打标设置</h2><button type="button" class="mini" data-close-dialog>关闭</button></header>
+    <div class="lite-tagger-body">
+      <p class="muted">模型请从原作者页面自行下载。打开模型文件夹，在地址栏复制完整路径，再粘贴到下面。不配置也能读 PNG 内嵌提示词，不影响配词或出图。</p>
+      <label>打标器 <select id="lite-tagger-choice"></select></label>
+      <label>模型文件夹 <input id="lite-tagger-path" type="text" spellcheck="false" placeholder="D:\\AI\\taggers\\wd-vit-tagger-v3"></label>
+      <div class="head-actions"><a id="lite-tagger-download" href="#" target="_blank" rel="noopener">原作者下载页</a><button type="button" class="primary" id="lite-tagger-save">检查并保存</button><button type="button" class="mini" id="lite-tagger-unlink">移除此路径</button></div>
+      <p class="muted small" id="lite-tagger-message" role="status"></p>
+    </div>
+  </dialog>
+  <dialog id="sg-lite-history" class="picker-dialog" aria-labelledby="sg-lite-history-title">
+    <header class="dialog-head"><h2 id="sg-lite-history-title">&#21333;&#22270;&#21382;&#21490;</h2><button type="button" class="mini" data-close-dialog>&#20851;&#38381;</button></header>
+    <div id="sg-lite-history-list" class="hist-thumbs" style="padding:12px;max-height:65vh;overflow:auto"></div>
+  </dialog>
+  <dialog id="modal-lightbox" class="lightbox-dialog">
+    <header class="dialog-head">
+      <div class="lightbox-meta">
+        <strong id="lb-title">图片预览</strong>
+        <span id="lb-dim" class="muted num"></span>
+        <span id="lb-card-count" class="badge num" hidden></span>
+        <span id="lb-history-count" class="badge num" aria-live="polite" hidden></span>
+        <span id="lb-zoom-badge" class="badge num">适配</span>
+      </div>
+      <div class="head-actions lb-toolbar">
+        <div id="lb-nav-scope" class="lb-nav-scope" role="group" aria-label="浏览范围" hidden>
+          <button type="button" id="lb-mode-history" class="mini" aria-pressed="false">本卡历史</button>
+          <button type="button" id="lb-mode-cards" class="mini" aria-pressed="true">跨卡浏览</button>
+        </div>
+        <div class="lb-tool-group">
+          <label class="lb-wheel-toggle" title="勾选：滚轮放大/缩小；不勾选（默认）：放大后滚轮上下滑动查看全图细节">
+            <input type="checkbox" id="lb-wheel-zoom">
+            <span>滚轮缩放</span>
+          </label>
+          <button type="button" id="lb-zoom-out" class="mini" title="缩小图片">－</button>
+          <button type="button" id="lb-zoom-in" class="mini" title="放大图片">＋</button>
+          <button type="button" id="lb-zoom-reset" class="mini" title="重置为适配窗口">重置视图</button>
+        </div>
+        <div class="lb-tool-group">
+          <a id="lb-open-tab" class="mini-link" href="#" target="_blank" rel="noopener">新标签查看</a>
+          <button type="button" id="lb-fav-img" class="mini" title="收藏此 ComfyUI 原图（不占双倍硬盘）">☆ 收藏图片</button>
+          <button type="button" class="mini" data-close-dialog>关闭</button>
+        </div>
+      </div>
+    </header>
+    <div class="lightbox-picture-row">
+      <button type="button" id="lb-card-prev" class="base-history-arrow" aria-label="上一张卡片" title="上一张卡片（←）" hidden>‹</button>
+      <div class="lightbox-stage" id="lb-stage" title="点击图片放大/缩小；点击空白处关闭；放大后长按拖拽或按右上角切换滚轮模式">
+        <img id="lb-img" alt="高清预览" draggable="false">
+        <span id="lb-history-missing" class="muted" hidden>图片无法加载，可切换其他图片</span>
+      </div>
+      <button type="button" id="lb-card-next" class="base-history-arrow" aria-label="下一张卡片" title="下一张卡片（→）" hidden>›</button>
+    </div>
+  </dialog>
+
+  <!-- 选择弹窗（角色系列胶囊 + 星标、预设连选、画师） -->
+  <dialog id="modal-preset-groups" class="preset-groups-dialog" aria-labelledby="preset-groups-title">
+    <header class="dialog-head">
+      <h2 id="preset-groups-title">按组分配预设</h2>
+      <button type="button" class="mini" data-close-dialog>关闭</button>
+    </header>
+    <p id="preset-groups-help" class="muted"></p>
+    <div class="preset-groups-add">
+      <label>卡号 <input id="preset-group-card-number" type="number" min="1" max="99" value="1" inputmode="numeric"></label>
+      <button type="button" id="preset-group-add-card" class="soft-btn">＋ 添加这张</button>
+    </div>
+    <div id="preset-groups-list" class="preset-groups-list"></div>
+    <footer class="dialog-foot">
+      <span id="preset-groups-status" class="muted" role="status"></span>
+      <button type="button" class="soft-btn" data-close-dialog>取消</button>
+      <button type="button" id="preset-groups-save" class="primary">保存分组</button>
+    </footer>
+  </dialog>
+  <dialog id="modal-picker" class="picker-dialog">
+    <header class="dialog-head">
+      <h2 id="picker-title">选择</h2>
+      <div id="picker-head-actions" class="head-actions">
+        <button type="button" id="picker-quick-create" class="mini" hidden>＋ 新增</button>
+        <button type="button" class="mini" data-close-dialog>关闭</button>
+      </div>
+    </header>
+    <div id="director-tag-nav" hidden>
+      <div id="director-tag-groups" class="group-tabs" role="group" aria-label="标签大类"></div>
+      <div id="director-tag-categories" class="subcat-pills" role="group" aria-label="标签子类"></div>
+    </div>
+    <div class="picker-toolbar">
+      <input type="search" id="picker-search" placeholder="输入关键词搜索…">
+      <button type="button" id="picker-ai-char" class="soft-btn" hidden title="输入角色名，AI 自动识别并加入角色库">✨ AI 一键新增</button>
+      <button type="button" id="picker-ai-search" class="soft-btn" hidden title="用 AI 把口语描述转成关键词再检索">✨ AI 搜</button>
+      <label class="switch-row compact" id="picker-r18-wrap" hidden><input type="checkbox" id="picker-preset-r18" checked><span>显示 R18</span></label>
+    </div>
+    <div id="picker-series-pills" class="series-pills" hidden></div>
+    <div id="picker-preset-facets" class="preset-facets" hidden></div>
+    <div id="picker-list" class="picker-grid"></div>
+    <footer class="dialog-foot">
+      <span id="picker-stat" class="muted"></span>
+      <button type="button" class="primary" data-close-dialog>完成</button>
+    </footer>
+  </dialog>
+
+  <dialog id="modal-settings" class="settings-dialog">
+    <div class="lite-local-settings"><button type="button" class="mini" data-local-tagger-setup>本机打标设置</button></div>
+    <header class="dialog-head">
+      <h2>工作台与接口设置</h2>
+      <button type="button" class="mini" data-close-dialog>关闭</button>
+    </header>
+    <div class="settings-body">
+      <div class="settings-section">
+        <h3>AI 模型与外观偏好</h3>
+        <label class="set-field" title="选择出词接口">
+          <span>当前 AI 模型</span>
+          <select id="ai-model-picker" aria-label="切换 AI 模型">
+            <option value="api">出词接口（未配置）</option>
+          </select>
+        </label>
+        <div class="set-two">
+          <label class="set-field" title="仅调整文字字号，不缩放界面">
+            <span>文字字号</span>
+            <select id="font-size-picker" aria-label="文字大小">
+              <option value="13">13px 标准</option>
+              <option value="14">14px 偏大</option>
+              <option value="15">15px 大号</option>
+              <option value="16">16px 特大</option>
+            </select>
+          </label>
+          <div class="set-field">
+            <span>长期偏好记忆</span>
+            <button id="btn-memory-quick" type="button" class="ghost-btn mem-pill" title="查看或编辑长期偏好记忆">
+              <span class="state-dot"></span>管理记忆（<span id="mem-count" class="num">0</span> 条）
+            </button>
+          </div>
+        </div>
+        <div class="set-two">
+          <label class="set-field">
+            <span>打开软件默认页面</span>
+            <select id="set-startup">
+              <option value="last">记住上次页面</option>
+              <option value="single">单图生成</option>
+              <option value="story">故事线</option>
+              <option value="para">平行场景</option>
+              <option value="assets">素材库</option>
+              <option value="tools">工具</option>
+              <option value="saved">收藏与备份</option>
+            </select>
+          </label>
+          <label class="set-field">
+            <span>默认标签输出语法</span>
+            <select id="set-syntax">
+              <option value="sd">SD / WebUI</option>
+              <option value="nai">NovelAI</option>
+              <option value="plain">纯标签</option>
+            </select>
+          </label>
+        </div>
+        <div class="set-two">
+          <label class="set-field">
+            <span>卡片布局</span>
+            <select id="seq-card-layout" aria-label="卡片布局" title="卡片布局">
+              <option value="auto">自动</option>
+              <option value="list">列表</option>
+            </select>
+          </label>
+          <div class="set-field">
+            <span>出图默认显示</span>
+            <label class="switch-row compact settings-hide-toggle" title="关闭（默认）＝ 出图完成后自动显示图片；开启 ＝ 出的图默认收起，需手动点「🖼 预览」再展开">
+              <input type="checkbox" id="set-hide-images">
+              <span>出图默认收起（需点预览展开）</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <h3 id="lite-provider-heading">配置出词 AI</h3>
+        <p class="muted small">填服务商提供的接口地址、模型名称和 API Key，保存后即可在这里测试接口。无需 API Key 的本地模型可以留空。</p>
+        <label class="set-field"><span>接口地址（Base URL）</span><input type="text" id="set-ai-base" placeholder="填服务商提供的接口地址" aria-describedby="lite-provider-heading"></label>
+        <label class="set-field"><span>模型名称</span><input type="text" id="set-ai-model" placeholder="填服务商提供的模型名称"></label>
+        <label class="set-field"><span>API Key（留空保持已存密钥）</span><input type="password" id="set-ai-key" placeholder="需要密钥时填写"></label>
+        <div class="inline-row">
+          <button type="button" id="btn-test-ai" class="ghost-btn">测试当前选中 AI</button>
+          <span id="test-ai-msg" class="muted small"></span>
+        </div>
+      </div>
+
+      <div class="settings-section">
+        <h3>视觉反推接口 & ComfyUI 本地端口</h3>
+        <label class="set-field"><span>视觉/反推接口</span><input type="text" id="set-vis-base" placeholder="http://127.0.0.1:8788/v1"></label>
+        <label class="set-field"><span>视觉模型</span><input type="text" id="set-vis-model" placeholder="wd-v3-tagger"></label>
+        <label class="set-field"><span>视觉 Key（可选）</span><input type="password" id="set-vis-key" placeholder="可选"></label>
+        <label class="set-field"><span>ComfyUI 端口</span><input type="number" id="set-comfy-port" value="8188"></label>
+        <label class="set-field"><span>LoRA 目录</span><input type="text" id="set-lora-dir"></label>
+      </div>
+    </div>
+    <footer class="dialog-foot">
+      <button type="button" class="ghost-btn" data-close-dialog>取消</button>
+      <button type="button" id="btn-save-settings" class="primary">保存设置</button>
+    </footer>
+  </dialog>
+
+  <dialog id="modal-history" class="picker-dialog">
+    <header class="dialog-head">
+      <h2 id="hist-title">历史批次</h2>
+      <div class="head-actions">
+        <button type="button" id="hist-clear" class="mini danger-outline">清空</button>
+        <button type="button" class="mini" data-close-dialog>关闭</button>
+      </div>
+    </header>
+    <div id="hist-list" class="hist-list"></div>
+  </dialog>
+
+  <dialog id="modal-lora" class="picker-dialog lora-dialog">
+    <header class="dialog-head">
+      <div>
+        <h2>⚙ LoRA 触发词与画风强度配置</h2>
+        <p class="muted small">提示词中命中触发词才自动挂载角色 LoRA，未命中时自动将工作流内角色 LoRA 归零（多角色同时触发自动 ×0.75）。</p>
+      </div>
+      <div class="head-actions">
+        <button type="button" class="mini" data-close-dialog>关闭</button>
+      </div>
+    </header>
+    <div class="lora-family-bar" role="group" aria-label="按底模分区">
+      <button type="button" class="lora-tab" data-lora-family="anima" aria-pressed="true">Anima</button>
+      <button type="button" class="lora-tab" data-lora-family="illustrious" aria-pressed="false">光辉 / Illustrious</button>
+      <span class="custom-lora-tabs" id="custom-lora-tabs"></span>
+      <button type="button" class="lora-tab custom-lora-plus" id="custom-lora-add" aria-label="新建自定义 LoRA 分类" title="新建自定义 LoRA 分类">＋</button>
+      <span class="muted small" id="lora-family-hint"></span>
+      <datalist id="lora-family-files"></datalist>
+    </div>
+    <div class="lora-tabs" id="lora-display-group-bar" role="group" aria-label="LoRA 分类">
+      <button type="button" class="lora-tab" data-lora-tab="chars" aria-pressed="true">角色 LoRA <span id="lora-tab-char-cnt" class="num">0</span></button>
+      <button type="button" class="lora-tab" data-lora-tab="style" aria-pressed="false">画风 LoRA <span id="lora-tab-style-cnt" class="num">0</span></button>
+      <span id="lora-display-tabs"></span>
+      <button type="button" class="lora-tab" id="lora-display-add" aria-label="新建 LoRA 列表分类" title="新建 LoRA 列表分类">＋</button>
+    </div>
+    <div class="lora-dialog-body">
+      <section class="lora-section" id="custom-lora-panel" hidden><div class="lora-sec-head"><h3 id="custom-lora-heading"></h3><button type="button" class="mini primary" id="custom-lora-row-add">＋ 加一行</button></div><div id="custom-lora-rows" class="custom-lora-rows"></div></section>
+      <section class="lora-section lora-preset-section" aria-label="LoRA 配置预设">
+        <div class="lora-sec-head">
+          <div>
+            <h3>LoRA 配置预设</h3>
+            <p class="muted small">选择即生效。预设保存非角色 LoRA 的勾选、触发词和强度；不改角色 LoRA。</p>
+          </div>
+          <button type="button" id="lora-preset-save" class="mini primary">保存当前配置</button>
+        </div>
+        <div class="lora-preset-controls">
+          <select id="lora-preset-select" aria-label="选择 LoRA 配置预设"></select>
+          <button type="button" id="lora-preset-rename" class="mini">改名</button>
+          <button type="button" id="lora-preset-delete" class="mini">删除</button>
+        </div>
+      </section>
+      <div id="lora-panel-chars" class="lora-tab-panel">
+        <section class="lora-section">
+          <div class="lora-sec-head">
+            <div class="lora-search-wrap">
+              <input type="search" id="lora-char-search" placeholder="搜索角色名 / LoRA 文件 / 触发词…">
+            </div>
+            <div class="head-actions">
+              <button type="button" id="lora-char-add" class="mini primary">＋ 添加一行</button>
+              <button type="button" id="lora-scan-dir" class="mini">🔄 扫描 loras 目录</button>
+              <button type="button" id="lora-sync-chars" class="mini" title="将已填触发词的角色 LoRA 同步到角色库">📥 同步到角色库</button>
+              <label class="lora-num-pill" title="只改当前底模分区的角色 LoRA，不改 CLIP">
+                <span>批量强度</span>
+                <input id="lora-char-bulk-strength" type="number" min="0" max="1.5" step="0.05" value="0.85" aria-label="角色 LoRA 批量强度">
+              </label>
+              <button type="button" id="lora-char-bulk-apply" class="mini" title="将强度应用到当前分区的所有角色 LoRA，不受搜索或系列筛选限制">批量应用</button>
+              <button type="button" id="lora-char-reset" class="mini">↺ 恢复默认</button>
+            </div>
+          </div>
+          <div id="lora-char-series" class="lora-filter-pills"></div>
+          <div id="lora-char-rows" class="lora-char-list"></div>
+        </section>
+      </div>
+
+      <div id="lora-panel-style" class="lora-tab-panel" hidden>
+        <section class="lora-section">
+          <div class="lora-sec-head">
+            <div>
+              <h3 id="lora-cat-heading">画风 LoRA 列表（勾选＝按设定强度生效并自动写触发词）</h3>
+              <p id="lora-cat-desc" class="muted small">导入时会自动过滤角色 LoRA，防止误关角色权重。</p>
+            </div>
+            <div class="head-actions">
+              <button type="button" id="lora-style-import" class="mini" title="读取当前选中工作流里的非角色 LoRA">⬇ 从当前工作流导入</button>
+              <button type="button" id="lora-style-add" class="mini">＋ 加一行</button>
+              <button type="button" id="lora-style-reset" class="mini">↺ 恢复默认</button>
+            </div>
+          </div>
+          <div class="lora-grid-head lora-grid-style muted small">
+            <span>启用</span><span>LoRA 文件名与说明</span><span>触发词（可留空）</span><span>分类</span><span>强度</span><span></span>
+          </div>
+          <div id="lora-style-rows" class="lora-rows"></div>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="modal-char-edit" class="settings-dialog">
+    <header class="dialog-head">
+      <h2 id="char-edit-title">新增自定义角色</h2>
+      <button type="button" class="mini" data-close-dialog>关闭</button>
+    </header>
+    <div class="settings-body">
+      <div class="char-ai-bar">
+        <input type="text" id="ce-ai-query" placeholder="输入角色名，或填写「角色名 / 作品名」（中 / 日 / 英）" autocomplete="off">
+        <button type="button" id="ce-ai-fill" class="soft-btn">✨ AI 自动补全</button>
+      </div>
+      <p id="ce-ai-hint" class="muted small" hidden></p>
+      <label class="set-field"><span>角色名称（中文）</span><input type="text" id="ce-name" placeholder="例如：星屿旅人"></label>
+      <label class="set-field"><span>所属作品 / 分类</span><input type="text" id="ce-game" value="自定义"></label>
+      <label class="set-field"><span>英文 Tag / 触发词</span><input type="text" id="ce-tag" placeholder="例如：star_island_traveler"></label>
+      <div class="set-two">
+        <label class="set-field"><span>关联 LoRA 文件（可选）</span><input type="text" id="ce-lora-file" placeholder="例如：star_island_traveler_v1.safetensors"></label>
+        <p class="muted small">这里只绑定 LoRA 文件。出图强度请到「LoRA → 角色 LoRA」的对应底模分区设置。</p>
+      </div>
+      <label class="set-field"><span>身体 / 固有外貌标签（分号分隔，支持 英文|中文）</span><textarea id="ce-auto" rows="3" placeholder="short hair|短发;brown eyes|棕色眼睛"></textarea></label>
+      <div class="ce-outfits-section">
+        <div class="ce-outfits-head">
+          <span>多套服装（可选 · 工作台点胶囊切换）</span>
+          <div class="head-actions">
+            <button type="button" id="ce-outfit-paste-toggle" class="mini">📋 粘贴拆行</button>
+            <button type="button" id="ce-outfit-add" class="mini primary">＋ 加一套</button>
+          </div>
+        </div>
+        <div id="ce-outfit-paste-box" class="ce-outfit-paste-wrap" hidden>
+          <textarea id="ce-outfit-paste-text" rows="3" placeholder="每行一套，例如：&#10;原皮    black jacket, collared shirt, black necktie&#10;学院    school uniform, black pleated skirt, black socks"></textarea>
+          <button type="button" id="ce-outfit-paste-apply" class="mini soft-btn">识别填入下方服装</button>
+        </div>
+        <div id="ce-outfits-rows" class="ce-outfits-rows"></div>
+      </div>
+    </div>
+    <footer class="dialog-foot">
+      <button type="button" class="ghost-btn" data-close-dialog>取消</button>
+      <button type="button" id="ce-save" class="primary">保存角色</button>
+    </footer>
+  </dialog>
+
+  <dialog id="modal-char-ai" class="settings-dialog char-ai-dialog">
+    <header class="dialog-head">
+      <h2>✨ AI 一键识别新增角色</h2>
+      <button type="button" class="mini" data-close-dialog>关闭</button>
+    </header>
+    <div class="settings-body">
+      <p class="muted small">输入角色名（中文 / 日文 / 英文均可，可附带作品名），AI 会自动查出 Danbooru 角色 tag 与外貌/服装标签。</p>
+      <label class="set-field">
+        <span>角色名称</span>
+        <input type="text" id="char-ai-query" placeholder="输入角色名，或填写「角色名 / 作品名」" autocomplete="off">
+      </label>
+      <p id="char-ai-status" class="muted small" hidden></p>
+    </div>
+    <footer class="dialog-foot">
+      <button type="button" class="ghost-btn" data-close-dialog>取消</button>
+      <div class="head-actions">
+        <button type="button" id="char-ai-to-edit" class="soft-btn">识别并微调</button>
+        <button type="button" id="char-ai-submit" class="primary">✨ 识别并入库</button>
+      </div>
+    </footer>
+  </dialog>
+
+  <dialog id="modal-preset-edit" class="settings-dialog">
+    <header class="dialog-head">
+      <h2 id="preset-edit-title">新增自定义预设</h2>
+      <button type="button" class="mini" data-close-dialog>关闭</button>
+    </header>
+    <div class="settings-body">
+      <div class="set-two">
+        <label class="set-field"><span>预设名称</span><input type="text" id="pe-name" placeholder="例如：雨夜天台霓虹"></label>
+        <label class="set-field"><span>分类（可选）</span><input type="text" id="pe-cat" value="自定义" placeholder="例如：自定义 / 动作服装"></label>
+      </div>
+      <label class="set-field"><span>简介说明</span><input type="text" id="pe-desc" placeholder="简短描述用途"></label>
+      <label class="set-field"><span>英文标签列表（分号分隔，支持 英文|中文）</span><textarea id="pe-tags" rows="4" placeholder="rooftop|天台;rain|下雨;neon lights|霓虹灯"></textarea></label>
+      <div class="set-two">
+        <label class="set-field"><span>绑定姿势 LoRA</span><select id="pe-pose-lora"><option value="">不绑定</option></select></label>
+        <label class="set-field"><span>绑定强度</span><input id="pe-pose-lora-strength" type="number" min="0" max="2" step="0.05" value="0.75" disabled></label>
+      </div>
+      <small id="pe-pose-lora-status" class="muted">单图目前只使用预设动作词；姿势 LoRA 绑定用于故事线和平行场景。</small>
+    </div>
+    <footer class="dialog-foot">
+      <button type="button" class="ghost-btn" data-close-dialog>取消</button>
+      <button type="button" id="pe-save" class="primary">保存预设</button>
+    </footer>
+  </dialog>
+
+  <dialog id="modal-confirm" class="confirm-dialog" aria-labelledby="confirm-title">
+    <header class="dialog-head">
+      <h2 id="confirm-title">确认操作</h2>
+      <button type="button" class="mini" data-close-dialog>关闭</button>
+    </header>
+    <div class="confirm-body">
+      <p id="confirm-message" class="confirm-msg"></p>
+      <p id="confirm-sub" class="confirm-sub muted" hidden></p>
+      <input type="text" id="confirm-input" class="confirm-input" hidden>
+    </div>
+    <footer class="dialog-foot">
+      <button type="button" id="confirm-cancel" class="ghost-btn">取消</button>
+      <button type="button" id="confirm-ok" class="danger-stop-btn">确认删除</button>
+    </footer>
+  </dialog>
+
+  <div id="wf-picker-pop" class="wf-picker-pop" role="listbox" hidden></div>
+  <div id="ps-select-pop" class="ps-select-pop" role="listbox" hidden></div>
+
+  <div id="notice" role="status" aria-live="polite" hidden></div>
+
+  <dialog id="global-negative-dialog" class="global-negative-dialog" aria-labelledby="global-negative-title">
+    <form class="global-negative-form">
+      <div class="global-negative-head"><strong id="global-negative-title">固定负面提示词</strong><button type="button" class="mini" id="global-negative-cancel" aria-label="关闭">×</button></div>
+      <p class="muted small">保存后与卡片负面词合并，在出图时压低出现概率。完全同名的词会从最终正面词移除，不改原工作流。</p>
+      <textarea id="global-negative-text" aria-labelledby="global-negative-title" maxlength="12000" rows="5" placeholder="例如：text, logo, 3d, realistic"></textarea>
+      <div class="global-negative-actions"><button type="button" class="mini" id="global-negative-clear">清空</button><button type="submit" class="primary">保存并应用</button></div>
+      <p class="small" id="global-negative-error" role="alert" hidden></p>
+    </form>
+  </dialog>
+  <dialog id="global-positive-dialog" class="global-negative-dialog" aria-labelledby="global-positive-title">
+    <form class="global-negative-form">
+      <div class="global-negative-head"><strong id="global-positive-title">固定正面提示词</strong><button type="button" class="mini" id="global-positive-cancel" aria-label="关闭">×</button></div>
+      <p class="muted small">保存后加到每张图的最终正面词，不占词数，不加入词库。与负面词完全同名时，以负面为准。</p>
+      <textarea id="global-positive-text" aria-labelledby="global-positive-title" maxlength="12000" rows="5" placeholder="例如：soft highlights, matte woven fabric"></textarea>
+      <div class="global-negative-actions"><button type="button" class="mini" id="global-positive-clear">清空</button><button type="submit" class="primary">保存并应用</button></div>
+      <p class="small" id="global-positive-error" role="alert" hidden></p>
+    </form>
+  </dialog>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
