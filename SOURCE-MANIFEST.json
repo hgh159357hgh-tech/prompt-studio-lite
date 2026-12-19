@@ -1,0 +1,248 @@
+{
+  "status": "audit-only; not released",
+  "starter": {
+    "basis": "internal RC1 original examples",
+    "roles": 3,
+    "presets": 6,
+    "tags": 41
+  },
+  "ffdkj": {
+    "commit": "b6f9dd330a514511ba46c01b82897e6a4ab23ed3",
+    "release": "v2026-12-01",
+    "file": "tags.csv",
+    "sha256": "59c68c039198b936778469afb8e61153f1ec4f08dbe9eb997c9c1da45d39742d",
+    "licenseSha256": "014b110a69780163b0a0a2ed87465d950dc3841694342115aab0db49fc2f3ccc",
+    "source": "https://github.com/ffdkj/ffdkj-Danbooru_Tag-Chinese-English-Translation-Table/releases/download/v2026-12-01/tags.csv",
+    "rows": [
+      {
+        "en": "flower",
+        "zh": "花",
+        "csvName": "flower",
+        "csvCategory": 0
+      },
+      {
+        "en": "tree",
+        "zh": "树",
+        "csvName": "tree",
+        "csvCategory": 0
+      },
+      {
+        "en": "ocean",
+        "zh": "海洋",
+        "csvName": "ocean",
+        "csvCategory": 0
+      },
+      {
+        "en": "beach",
+        "zh": "海滩",
+        "csvName": "beach",
+        "csvCategory": 0
+      },
+      {
+        "en": "grass",
+        "zh": "草地",
+        "csvName": "grass",
+        "csvCategory": 0
+      },
+      {
+        "en": "cloudy sky",
+        "zh": "多云天空",
+        "csvName": "cloudy_sky",
+        "csvCategory": 0
+      },
+      {
+        "en": "snow",
+        "zh": "积雪",
+        "csvName": "snow",
+        "csvCategory": 0
+      },
+      {
+        "en": "starry sky",
+        "zh": "星空",
+        "csvName": "starry_sky",
+        "csvCategory": 0
+      },
+      {
+        "en": "forest",
+        "zh": "森林",
+        "csvName": "forest",
+        "csvCategory": 0
+      },
+      {
+        "en": "rain",
+        "zh": "雨",
+        "csvName": "rain",
+        "csvCategory": 0
+      },
+      {
+        "en": "sunset",
+        "zh": "日落",
+        "csvName": "sunset",
+        "csvCategory": 0
+      },
+      {
+        "en": "mountain",
+        "zh": "山岳",
+        "csvName": "mountain",
+        "csvCategory": 0
+      },
+      {
+        "en": "cityscape",
+        "zh": "城市景观",
+        "csvName": "cityscape",
+        "csvCategory": 0
+      },
+      {
+        "en": "lineart",
+        "zh": "线稿",
+        "csvName": "lineart",
+        "csvCategory": 0
+      },
+      {
+        "en": "rainbow",
+        "zh": "彩虹",
+        "csvName": "rainbow",
+        "csvCategory": 0
+      },
+      {
+        "en": "bridge",
+        "zh": "桥",
+        "csvName": "bridge",
+        "csvCategory": 0
+      },
+      {
+        "en": "river",
+        "zh": "河流",
+        "csvName": "river",
+        "csvCategory": 0
+      },
+      {
+        "en": "lake",
+        "zh": "湖泊",
+        "csvName": "lake",
+        "csvCategory": 0
+      },
+      {
+        "en": "waterfall",
+        "zh": "瀑布",
+        "csvName": "waterfall",
+        "csvCategory": 0
+      },
+      {
+        "en": "desert",
+        "zh": "沙漠",
+        "csvName": "desert",
+        "csvCategory": 0
+      },
+      {
+        "en": "sunrise",
+        "zh": "日出",
+        "csvName": "sunrise",
+        "csvCategory": 0
+      },
+      {
+        "en": "cave",
+        "zh": "洞穴",
+        "csvName": "cave",
+        "csvCategory": 0
+      },
+      {
+        "en": "pond",
+        "zh": "池塘",
+        "csvName": "pond",
+        "csvCategory": 0
+      },
+      {
+        "en": "park",
+        "zh": "公园",
+        "csvName": "park",
+        "csvCategory": 0
+      },
+      {
+        "en": "garden",
+        "zh": "花园",
+        "csvName": "garden",
+        "csvCategory": 0
+      }
+    ]
+  },
+  "twri": {
+    "commit": "51068179927f79dce14f38c6b1984390ab242be2",
+    "licenseSha256": "e14f9a1824d21f443a31c2b28af0b1c0d7d20d566ad3f6a0f030b517b5323d8d",
+    "materials": {
+      "base": "138cf5702fe5e530f51c033df49e51450e2abb8040a3e5ba647401227033b3cc",
+      "twri": "3296a6a0b0572924e792dd330b374e12900f18deae05bf9158b9295ec2a96761"
+    },
+    "rows": [
+      {
+        "id": "verified_twri_artstyle_art_deco",
+        "sourceName": "artstyle-art deco",
+        "file": "sdxl_styles_twri.json",
+        "index": 11,
+        "transform": "removed {prompt}; split commas into semicolon tags; negative prompt omitted"
+      },
+      {
+        "id": "verified_twri_artstyle_art_nouveau",
+        "sourceName": "artstyle-art nouveau",
+        "file": "sdxl_styles_twri.json",
+        "index": 12,
+        "transform": "removed {prompt}; split commas into semicolon tags; negative prompt omitted"
+      },
+      {
+        "id": "verified_twri_artstyle_constructivist",
+        "sourceName": "artstyle-constructivist",
+        "file": "sdxl_styles_twri.json",
+        "index": 13,
+        "transform": "removed {prompt}; split commas into semicolon tags; negative prompt omitted"
+      },
+      {
+        "id": "verified_twri_artstyle_cubist",
+        "sourceName": "artstyle-cubist",
+        "file": "sdxl_styles_twri.json",
+        "index": 14,
+        "transform": "removed {prompt}; split commas into semicolon tags; negative prompt omitted"
+      },
+      {
+        "id": "verified_twri_artstyle_hyperrealism",
+        "sourceName": "artstyle-hyperrealism",
+        "file": "sdxl_styles_twri.json",
+        "index": 17,
+        "transform": "removed {prompt}; split commas into semicolon tags; negative prompt omitted"
+      },
+      {
+        "id": "verified_twri_artstyle_impressionist",
+        "sourceName": "artstyle-impressionist",
+        "file": "sdxl_styles_twri.json",
+        "index": 18,
+        "transform": "removed {prompt}; split commas into semicolon tags; negative prompt omitted"
+      },
+      {
+        "id": "verified_twri_artstyle_pop_art",
+        "sourceName": "artstyle-pop art",
+        "file": "sdxl_styles_twri.json",
+        "index": 20,
+        "transform": "removed {prompt}; split commas into semicolon tags; negative prompt omitted"
+      },
+      {
+        "id": "verified_twri_artstyle_surrealist",
+        "sourceName": "artstyle-surrealist",
+        "file": "sdxl_styles_twri.json",
+        "index": 24,
+        "transform": "removed {prompt}; split commas into semicolon tags; negative prompt omitted"
+      },
+      {
+        "id": "verified_twri_artstyle_typography",
+        "sourceName": "artstyle-typography",
+        "file": "sdxl_styles_twri.json",
+        "index": 25,
+        "transform": "removed {prompt}; split commas into semicolon tags; negative prompt omitted"
+      }
+    ]
+  },
+  "withheld": [
+    "bulk franchise characters",
+    "official_sfw-style rows without per-row rights",
+    "unmatched/non-unique/non-neutral presets and tags",
+    "all SAI templates"
+  ]
+}

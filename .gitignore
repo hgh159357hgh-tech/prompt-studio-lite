@@ -1,0 +1,7 @@
+/lite-data/
+/desktop-local/
+/backups-local/
+/node_modules/
+/*.log
+/*.zip
+/*.lnk
