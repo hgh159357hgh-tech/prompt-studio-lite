@@ -1,0 +1,109 @@
+{
+  "presets": [
+    {
+      "id": "lite-demo-rain-platform",
+      "name": "雨后站台",
+      "desc": "站台地面映着灯光，适合安静的回头镜头。",
+      "tags": "train platform, after the rain, puddle reflections, soft light",
+      "cat": "场景"
+    },
+    {
+      "id": "lite-demo-bookshop-window",
+      "name": "书店窗边",
+      "desc": "陈列与窗光提供室内层次。",
+      "tags": "bookshop, wooden shelves, window light",
+      "cat": "场景"
+    },
+    {
+      "id": "lite-demo-roof-garden",
+      "name": "屋顶花园",
+      "desc": "从花盆和城市远景起笔。",
+      "tags": "rooftop garden, potted plants, wide shot, overcast daylight",
+      "cat": "场景"
+    },
+    {
+      "id": "lite-demo-opens-notebook",
+      "name": "翻开笔记本",
+      "desc": "用一个单人动作清楚交代画面。",
+      "tags": "opening a notebook, upper body",
+      "cat": "动作"
+    },
+    {
+      "id": "lite-demo-hands-book",
+      "name": "递出一本书",
+      "desc": "拿同一本书构成双人动作。",
+      "tags": "two people, handing over a book, eye level",
+      "cat": "动作"
+    },
+    {
+      "id": "lite-demo-ink-study",
+      "name": "简线平涂",
+      "desc": "线稿清楚，限制配色。",
+      "tags": "clean lineart, flat colors, limited palette",
+      "cat": "画风"
+    },
+    {
+      "id": "verified_twri_artstyle_art_deco",
+      "name": "artstyle-art deco",
+      "desc": "Upstream style preset (MIT)",
+      "tags": "art deco style  . geometric shapes; bold colors; luxurious; elegant; decorative; symmetrical; ornate; detailed",
+      "cat": "Style"
+    },
+    {
+      "id": "verified_twri_artstyle_art_nouveau",
+      "name": "artstyle-art nouveau",
+      "desc": "Upstream style preset (MIT)",
+      "tags": "art nouveau style  . elegant; decorative; curvilinear forms; nature-inspired; ornate; detailed",
+      "cat": "Style"
+    },
+    {
+      "id": "verified_twri_artstyle_constructivist",
+      "name": "artstyle-constructivist",
+      "desc": "Upstream style preset (MIT)",
+      "tags": "constructivist style  . geometric shapes; bold colors; dynamic composition; propaganda art style",
+      "cat": "Style"
+    },
+    {
+      "id": "verified_twri_artstyle_cubist",
+      "name": "artstyle-cubist",
+      "desc": "Upstream style preset (MIT)",
+      "tags": "cubist artwork  . geometric shapes; abstract; innovative; revolutionary",
+      "cat": "Style"
+    },
+    {
+      "id": "verified_twri_artstyle_hyperrealism",
+      "name": "artstyle-hyperrealism",
+      "desc": "Upstream style preset (MIT)",
+      "tags": "hyperrealistic art  . extremely high-resolution details; photographic; realism pushed to extreme; fine texture; incredibly lifelike",
+      "cat": "Style"
+    },
+    {
+      "id": "verified_twri_artstyle_impressionist",
+      "name": "artstyle-impressionist",
+      "desc": "Upstream style preset (MIT)",
+      "tags": "impressionist painting  . loose brushwork; vibrant color; light and shadow play; captures feeling over form",
+      "cat": "Style"
+    },
+    {
+      "id": "verified_twri_artstyle_pop_art",
+      "name": "artstyle-pop art",
+      "desc": "Upstream style preset (MIT)",
+      "tags": "pop Art style  . bright colors; bold outlines; popular culture themes; ironic or kitsch",
+      "cat": "Style"
+    },
+    {
+      "id": "verified_twri_artstyle_surrealist",
+      "name": "artstyle-surrealist",
+      "desc": "Upstream style preset (MIT)",
+      "tags": "surrealist art  . dreamlike; mysterious; provocative; symbolic; intricate; detailed",
+      "cat": "Style"
+    },
+    {
+      "id": "verified_twri_artstyle_typography",
+      "name": "artstyle-typography",
+      "desc": "Upstream style preset (MIT)",
+      "tags": "typographic art  . stylized; intricate; detailed; artistic; text-based",
+      "cat": "Style"
+    }
+  ]
+}

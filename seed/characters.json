@@ -1,0 +1,34 @@
+{
+  "characters": [
+    {
+      "id": "lite-demo-island-traveler",
+      "game": "原创示例",
+      "gameTag": "",
+      "name": "星屿旅人",
+      "tag": "island traveler",
+      "charZh": "星屿旅人",
+      "auto": "short hair, brown eyes",
+      "custom": false
+    },
+    {
+      "id": "lite-demo-paper-archivist",
+      "game": "原创示例",
+      "gameTag": "",
+      "name": "纸页管理员",
+      "tag": "paper archivist",
+      "charZh": "纸页管理员",
+      "auto": "round glasses, wavy hair",
+      "custom": false
+    },
+    {
+      "id": "lite-demo-roof-gardener",
+      "game": "原创示例",
+      "gameTag": "",
+      "name": "天台园丁",
+      "tag": "rooftop gardener",
+      "charZh": "天台园丁",
+      "auto": "brown hair, freckles",
+      "custom": false
+    }
+  ]
+}

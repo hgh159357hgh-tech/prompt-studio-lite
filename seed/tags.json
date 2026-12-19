@@ -1,0 +1,324 @@
+{
+  "categories": [
+    {
+      "id": "subject",
+      "name": "主体",
+      "icon": "👤",
+      "items": [
+        {
+          "en": "person",
+          "zh": "人物"
+        },
+        {
+          "en": "solo",
+          "zh": "单人"
+        },
+        {
+          "en": "two people",
+          "zh": "两人"
+        },
+        {
+          "en": "traveler",
+          "zh": "旅人"
+        },
+        {
+          "en": "librarian",
+          "zh": "图书管理员"
+        },
+        {
+          "en": "street musician",
+          "zh": "街头乐手"
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "环境",
+      "icon": "🏞️",
+      "items": [
+        {
+          "en": "train platform",
+          "zh": "站台"
+        },
+        {
+          "en": "bookshop",
+          "zh": "书店"
+        },
+        {
+          "en": "rooftop garden",
+          "zh": "屋顶花园"
+        },
+        {
+          "en": "harbor",
+          "zh": "港口"
+        },
+        {
+          "en": "quiet street",
+          "zh": "安静街道"
+        },
+        {
+          "en": "workshop",
+          "zh": "工作室"
+        }
+      ]
+    },
+    {
+      "id": "composition",
+      "name": "构图",
+      "icon": "🎬",
+      "items": [
+        {
+          "en": "full body",
+          "zh": "全身"
+        },
+        {
+          "en": "upper body",
+          "zh": "上半身"
+        },
+        {
+          "en": "close-up",
+          "zh": "特写"
+        },
+        {
+          "en": "wide shot",
+          "zh": "远景"
+        },
+        {
+          "en": "from side",
+          "zh": "侧视"
+        },
+        {
+          "en": "eye level",
+          "zh": "平视"
+        }
+      ]
+    },
+    {
+      "id": "action",
+      "name": "动作",
+      "icon": "🚶",
+      "items": [
+        {
+          "en": "holding an umbrella",
+          "zh": "撑伞"
+        },
+        {
+          "en": "opening a notebook",
+          "zh": "翻开笔记本"
+        },
+        {
+          "en": "looking back",
+          "zh": "回头"
+        },
+        {
+          "en": "watering plants",
+          "zh": "给植物浇水"
+        },
+        {
+          "en": "handing over a book",
+          "zh": "递书"
+        },
+        {
+          "en": "standing by a window",
+          "zh": "站在窗边"
+        }
+      ]
+    },
+    {
+      "id": "lighting",
+      "name": "光线",
+      "icon": "💡",
+      "items": [
+        {
+          "en": "soft light",
+          "zh": "柔光"
+        },
+        {
+          "en": "overcast daylight",
+          "zh": "阴天日光"
+        },
+        {
+          "en": "window light",
+          "zh": "窗光"
+        },
+        {
+          "en": "blue hour",
+          "zh": "蓝调时刻"
+        },
+        {
+          "en": "warm lamp light",
+          "zh": "暖灯光"
+        },
+        {
+          "en": "backlighting",
+          "zh": "逆光"
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "name": "画风",
+      "icon": "🎨",
+      "items": [
+        {
+          "en": "clean lineart",
+          "zh": "清晰线稿"
+        },
+        {
+          "en": "flat colors",
+          "zh": "平涂色块"
+        },
+        {
+          "en": "limited palette",
+          "zh": "有限配色"
+        },
+        {
+          "en": "gentle shading",
+          "zh": "柔和明暗"
+        },
+        {
+          "en": "paper texture",
+          "zh": "纸张纹理"
+        },
+        {
+          "en": "hand-drawn illustration",
+          "zh": "手绘插画"
+        }
+      ]
+    },
+    {
+      "id": "clothes",
+      "name": "服装",
+      "icon": "👕",
+      "items": [
+        {
+          "en": "raincoat",
+          "zh": "雨衣"
+        },
+        {
+          "en": "knit cardigan",
+          "zh": "针织开衫"
+        },
+        {
+          "en": "linen shirt",
+          "zh": "亚麻衬衫"
+        },
+        {
+          "en": "canvas sneakers",
+          "zh": "帆布鞋"
+        },
+        {
+          "en": "wide-brim hat",
+          "zh": "宽檐帽"
+        }
+      ]
+    },
+    {
+      "id": "neutral_verified",
+      "name": "通用场景与画面",
+      "icon": "☆",
+      "items": [
+        {
+          "en": "flower",
+          "zh": "花"
+        },
+        {
+          "en": "tree",
+          "zh": "树"
+        },
+        {
+          "en": "ocean",
+          "zh": "海洋"
+        },
+        {
+          "en": "beach",
+          "zh": "海滩"
+        },
+        {
+          "en": "grass",
+          "zh": "草地"
+        },
+        {
+          "en": "cloudy sky",
+          "zh": "多云天空"
+        },
+        {
+          "en": "snow",
+          "zh": "积雪"
+        },
+        {
+          "en": "starry sky",
+          "zh": "星空"
+        },
+        {
+          "en": "forest",
+          "zh": "森林"
+        },
+        {
+          "en": "rain",
+          "zh": "雨"
+        },
+        {
+          "en": "sunset",
+          "zh": "日落"
+        },
+        {
+          "en": "mountain",
+          "zh": "山岳"
+        },
+        {
+          "en": "cityscape",
+          "zh": "城市景观"
+        },
+        {
+          "en": "lineart",
+          "zh": "线稿"
+        },
+        {
+          "en": "rainbow",
+          "zh": "彩虹"
+        },
+        {
+          "en": "bridge",
+          "zh": "桥"
+        },
+        {
+          "en": "river",
+          "zh": "河流"
+        },
+        {
+          "en": "lake",
+          "zh": "湖泊"
+        },
+        {
+          "en": "waterfall",
+          "zh": "瀑布"
+        },
+        {
+          "en": "desert",
+          "zh": "沙漠"
+        },
+        {
+          "en": "sunrise",
+          "zh": "日出"
+        },
+        {
+          "en": "cave",
+          "zh": "洞穴"
+        },
+        {
+          "en": "pond",
+          "zh": "池塘"
+        },
+        {
+          "en": "park",
+          "zh": "公园"
+        },
+        {
+          "en": "garden",
+          "zh": "花园"
+        }
+      ]
+    }
+  ]
+}
