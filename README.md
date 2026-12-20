@@ -6,17 +6,17 @@
 
 [下载最新 Windows 源码包](https://github.com/hgh159357hgh-tech/prompt-studio-lite/releases/latest)
 
-## 界面预览（v0.1.0）
+## 界面预览（v0.1.1）
 
-下图是首发版的界面，左上角的 66 条是当时的数量。新版标签数量见下方「随包初始素材」。
+新版开箱内置 **1,006 个中英双语标签**，不用另行导入。下图为 v0.1.1 实际运行界面。
 
 **单图生成**：按分类挑选标签、预览组装后的提示词，再交给本地 ComfyUI 出图。
 
-![Prompt Studio Lite v0.1.0 单图生成：标签选择、提示词预览与 ComfyUI 出图](lite-v010-single.png)
+![Prompt Studio Lite v0.1.1 单图生成：标签选择、提示词预览与 ComfyUI 出图](lite-v011-single.png)
 
 **平行场景**：从一个构思生成多张变体卡，分别调整构图、画幅和工作流，再选择出图。
 
-![Prompt Studio Lite v0.1.0 平行场景：变体卡、角色分配与生成参数](lite-v010-parallel.png)
+![Prompt Studio Lite v0.1.1 平行场景：变体卡、角色分配与生成参数](lite-v011-parallel.png)
 
 ## 能做什么
 
