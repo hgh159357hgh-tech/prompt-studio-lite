@@ -4,6 +4,18 @@
 
 **手写提示词出图不需要 AI API Key。** 只要 ComfyUI、工作流和模型准备好，就能生成。需要自动出词等 AI 功能时，再配置对应接口。
 
+[下载最新 Windows 源码包](https://github.com/hgh159357hgh-tech/prompt-studio-lite/releases/latest)
+
+## 界面预览（v0.1.0）
+
+**单图生成**：按分类挑选标签、预览组装后的提示词，再交给本地 ComfyUI 出图。
+
+![Prompt Studio Lite v0.1.0 单图生成：标签选择、提示词预览与 ComfyUI 出图](lite-v010-single.png)
+
+**平行场景**：从一个构思生成多张变体卡，分别调整构图、画幅和工作流，再选择出图。
+
+![Prompt Studio Lite v0.1.0 平行场景：变体卡、角色分配与生成参数](lite-v010-parallel.png)
+
 ## 能做什么
 
 - **单图生成**：手写标签或自然语言，选好工作流，让 ComfyUI 出图。可以保存固定正面词和固定负面词。
