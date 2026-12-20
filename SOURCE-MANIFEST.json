@@ -1,5 +1,5 @@
 {
-  "status": "audit-only; not released",
+  "status": "released seed provenance; expanded for v0.1.1",
   "starter": {
     "basis": "internal RC1 original examples",
     "roles": 3,
@@ -163,8 +163,6592 @@
         "zh": "花园",
         "csvName": "garden",
         "csvCategory": 0
+      },
+      {
+        "en": "retro artstyle",
+        "zh": "复古画风",
+        "csvName": "retro_artstyle",
+        "csvCategory": 0,
+        "collection": "style"
+      },
+      {
+        "en": "1990s (style)",
+        "zh": "90年代风格",
+        "csvName": "1990s_(style)",
+        "csvCategory": 0,
+        "collection": "style"
+      },
+      {
+        "en": "monochrome",
+        "zh": "单色",
+        "csvName": "monochrome",
+        "csvCategory": 0,
+        "collection": "style"
+      },
+      {
+        "en": "greyscale",
+        "zh": "灰度",
+        "csvName": "greyscale",
+        "csvCategory": 0,
+        "collection": "style"
+      },
+      {
+        "en": "chibi only",
+        "zh": "全员Q版",
+        "csvName": "chibi_only",
+        "csvCategory": 0,
+        "collection": "style"
+      },
+      {
+        "en": "no lineart",
+        "zh": "无线稿",
+        "csvName": "no_lineart",
+        "csvCategory": 0,
+        "collection": "style"
+      },
+      {
+        "en": "faux traditional media",
+        "zh": "仿手绘风格",
+        "csvName": "faux_traditional_media",
+        "csvCategory": 0,
+        "collection": "style"
+      },
+      {
+        "en": "faux retro artstyle",
+        "zh": "伪复古画风",
+        "csvName": "faux_retro_artstyle",
+        "csvCategory": 0,
+        "collection": "style"
+      },
+      {
+        "en": "art nouveau",
+        "zh": "新艺术运动",
+        "csvName": "art_nouveau",
+        "csvCategory": 0,
+        "collection": "style"
+      },
+      {
+        "en": "thick lineart",
+        "zh": "粗线稿",
+        "csvName": "thick_lineart",
+        "csvCategory": 0,
+        "collection": "style"
+      },
+      {
+        "en": "long hair",
+        "zh": "长发",
+        "csvName": "long_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "short hair",
+        "zh": "短发",
+        "csvName": "short_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "black hair",
+        "zh": "黑发",
+        "csvName": "black_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "blonde hair",
+        "zh": "金发",
+        "csvName": "blonde_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "brown hair",
+        "zh": "棕发",
+        "csvName": "brown_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair ornament",
+        "zh": "发饰",
+        "csvName": "hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair between eyes",
+        "zh": "发丝垂于眼间",
+        "csvName": "hair_between_eyes",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "very long hair",
+        "zh": "超长发",
+        "csvName": "very_long_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "twintails",
+        "zh": "双马尾",
+        "csvName": "twintails",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "multicolored hair",
+        "zh": "多色发",
+        "csvName": "multicolored_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "blue hair",
+        "zh": "蓝发",
+        "csvName": "blue_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "pink hair",
+        "zh": "粉发",
+        "csvName": "pink_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "white hair",
+        "zh": "白发",
+        "csvName": "white_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "grey hair",
+        "zh": "灰发",
+        "csvName": "grey_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "ahoge",
+        "zh": "呆毛",
+        "csvName": "ahoge",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "ponytail",
+        "zh": "马尾",
+        "csvName": "ponytail",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "sidelocks",
+        "zh": "鬓发",
+        "csvName": "sidelocks",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "braid",
+        "zh": "辫子",
+        "csvName": "braid",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "purple hair",
+        "zh": "紫发",
+        "csvName": "purple_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair ribbon",
+        "zh": "发带",
+        "csvName": "hair_ribbon",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair bow",
+        "zh": "蝴蝶结发饰",
+        "csvName": "hair_bow",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "red hair",
+        "zh": "红发",
+        "csvName": "red_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "medium hair",
+        "zh": "中长发",
+        "csvName": "medium_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "green hair",
+        "zh": "绿发",
+        "csvName": "green_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "streaked hair",
+        "zh": "挑染",
+        "csvName": "streaked_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "blunt bangs",
+        "zh": "齐刘海",
+        "csvName": "blunt_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "two-tone hair",
+        "zh": "双色发",
+        "csvName": "two-tone_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair flower",
+        "zh": "头花",
+        "csvName": "hair_flower",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair over one eye",
+        "zh": "单眼被头发遮住",
+        "csvName": "hair_over_one_eye",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair bun",
+        "zh": "丸子头",
+        "csvName": "hair_bun",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "orange hair",
+        "zh": "橙发",
+        "csvName": "orange_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "parted bangs",
+        "zh": "中分刘海",
+        "csvName": "parted_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair intakes",
+        "zh": "进气口发型",
+        "csvName": "hair_intakes",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "twin braids",
+        "zh": "双麻花辫",
+        "csvName": "twin_braids",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "side ponytail",
+        "zh": "侧马尾",
+        "csvName": "side_ponytail",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "gradient hair",
+        "zh": "渐变色头发",
+        "csvName": "gradient_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "floating hair",
+        "zh": "飘浮发丝",
+        "csvName": "floating_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "single braid",
+        "zh": "单麻花辫",
+        "csvName": "single_braid",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "aqua hair",
+        "zh": "水色头发",
+        "csvName": "aqua_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "double bun",
+        "zh": "双丸子头",
+        "csvName": "double_bun",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "facial hair",
+        "zh": "面部毛发",
+        "csvName": "facial_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "colored inner hair",
+        "zh": "挂耳染",
+        "csvName": "colored_inner_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "low twintails",
+        "zh": "低双马尾",
+        "csvName": "low_twintails",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "swept bangs",
+        "zh": "侧分刘海",
+        "csvName": "swept_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "wavy hair",
+        "zh": "波浪卷发",
+        "csvName": "wavy_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "bob cut",
+        "zh": "波波头",
+        "csvName": "bob_cut",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "drill hair",
+        "zh": "钻头卷发",
+        "csvName": "drill_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "high ponytail",
+        "zh": "高马尾",
+        "csvName": "high_ponytail",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "antenna hair",
+        "zh": "触角呆毛",
+        "csvName": "antenna_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "x hair ornament",
+        "zh": "X形发饰",
+        "csvName": "x_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "double-parted bangs",
+        "zh": "双分刘海",
+        "csvName": "double-parted_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "crossed bangs",
+        "zh": "交叉刘海",
+        "csvName": "crossed_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "spiked hair",
+        "zh": "刺猬头",
+        "csvName": "spiked_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair tubes",
+        "zh": "发筒",
+        "csvName": "hair_tubes",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "eyes visible through hair",
+        "zh": "透过头发可见双眼",
+        "csvName": "eyes_visible_through_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "straight hair",
+        "zh": "直发",
+        "csvName": "straight_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "single hair bun",
+        "zh": "单发髻",
+        "csvName": "single_hair_bun",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "messy hair",
+        "zh": "乱发",
+        "csvName": "messy_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "side braid",
+        "zh": "单侧发辫",
+        "csvName": "side_braid",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "short twintails",
+        "zh": "短双马尾",
+        "csvName": "short_twintails",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "low ponytail",
+        "zh": "低马尾",
+        "csvName": "low_ponytail",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair over shoulder",
+        "zh": "搭肩发",
+        "csvName": "hair_over_shoulder",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair rings",
+        "zh": "环形发髻",
+        "csvName": "hair_rings",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "short hair with long locks",
+        "zh": "短发带长鬓角",
+        "csvName": "short_hair_with_long_locks",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair bobbles",
+        "zh": "球形发圈",
+        "csvName": "hair_bobbles",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "low-tied long hair",
+        "zh": "低扎长发",
+        "csvName": "low-tied_long_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair scrunchie",
+        "zh": "发圈",
+        "csvName": "hair_scrunchie",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair flaps",
+        "zh": "侧翘发",
+        "csvName": "hair_flaps",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "star hair ornament",
+        "zh": "星星发饰",
+        "csvName": "star_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "curtained hair",
+        "zh": "窗帘式刘海",
+        "csvName": "curtained_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "braided ponytail",
+        "zh": "麻花辫马尾",
+        "csvName": "braided_ponytail",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair behind ear",
+        "zh": "头发别耳后",
+        "csvName": "hair_behind_ear",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "short ponytail",
+        "zh": "短马尾",
+        "csvName": "short_ponytail",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "asymmetrical bangs",
+        "zh": "不对称刘海",
+        "csvName": "asymmetrical_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair spread out",
+        "zh": "头发散开",
+        "csvName": "hair_spread_out",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "long bangs",
+        "zh": "长刘海",
+        "csvName": "long_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hand in own hair",
+        "zh": "手插头发",
+        "csvName": "hand_in_own_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "heart hair ornament",
+        "zh": "心形发饰",
+        "csvName": "heart_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair down",
+        "zh": "披发",
+        "csvName": "hair_down",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "flipped hair",
+        "zh": "外翘发",
+        "csvName": "flipped_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "very short hair",
+        "zh": "极短发",
+        "csvName": "very_short_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "long sidelocks",
+        "zh": "长鬓发",
+        "csvName": "long_sidelocks",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "half up braid",
+        "zh": "半扎编发",
+        "csvName": "half_up_braid",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "butterfly hair ornament",
+        "zh": "蝴蝶发饰",
+        "csvName": "butterfly_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "crown braid",
+        "zh": "冠冕发辫",
+        "csvName": "crown_braid",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "asymmetrical hair",
+        "zh": "不对称发型",
+        "csvName": "asymmetrical_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "eyebrows hidden by hair",
+        "zh": "刘海遮眉",
+        "csvName": "eyebrows_hidden_by_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair tie",
+        "zh": "发绳",
+        "csvName": "hair_tie",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair over eyes",
+        "zh": "遮眼发",
+        "csvName": "hair_over_eyes",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hime cut",
+        "zh": "姬发式",
+        "csvName": "hime_cut",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair bell",
+        "zh": "铃铛发饰",
+        "csvName": "hair_bell",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "absurdly long hair",
+        "zh": "超长发",
+        "csvName": "absurdly_long_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "food-themed hair ornament",
+        "zh": "食物主题发饰",
+        "csvName": "food-themed_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair stick",
+        "zh": "发簪",
+        "csvName": "hair_stick",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "adjusting hair",
+        "zh": "整理头发",
+        "csvName": "adjusting_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "feather hair ornament",
+        "zh": "羽毛发饰",
+        "csvName": "feather_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "long hair between eyes",
+        "zh": "长刘海遮眼",
+        "csvName": "long_hair_between_eyes",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "low twin braids",
+        "zh": "低双麻花辫",
+        "csvName": "low_twin_braids",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "folded ponytail",
+        "zh": "折叠马尾",
+        "csvName": "folded_ponytail",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "frilled hair tubes",
+        "zh": "荷叶边发筒",
+        "csvName": "frilled_hair_tubes",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "huge ahoge",
+        "zh": "巨型呆毛",
+        "csvName": "huge_ahoge",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair slicked back",
+        "zh": "大背头",
+        "csvName": "hair_slicked_back",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "frog hair ornament",
+        "zh": "青蛙发饰",
+        "csvName": "frog_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "rabbit hair ornament",
+        "zh": "兔子发饰",
+        "csvName": "rabbit_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "cone hair bun",
+        "zh": "锥形发髻",
+        "csvName": "cone_hair_bun",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "leaf hair ornament",
+        "zh": "叶子发饰",
+        "csvName": "leaf_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "wet hair",
+        "zh": "湿发",
+        "csvName": "wet_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "holding own hair",
+        "zh": "抓着自己的头发",
+        "csvName": "holding_own_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "heart ahoge",
+        "zh": "爱心呆毛",
+        "csvName": "heart_ahoge",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "cross hair ornament",
+        "zh": "十字发饰",
+        "csvName": "cross_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "snake hair ornament",
+        "zh": "蛇形发饰",
+        "csvName": "snake_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "braided bangs",
+        "zh": "编发刘海",
+        "csvName": "braided_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "multiple hair bows",
+        "zh": "多个蝴蝶结",
+        "csvName": "multiple_hair_bows",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "crescent hair ornament",
+        "zh": "月牙发饰",
+        "csvName": "crescent_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "side braids",
+        "zh": "双侧发辫",
+        "csvName": "side_braids",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "sphere hair ornament",
+        "zh": "球形发饰",
+        "csvName": "sphere_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "alternate hair color",
+        "zh": "异色发",
+        "csvName": "alternate_hair_color",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair up",
+        "zh": "扎发",
+        "csvName": "hair_up",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "braided hair rings",
+        "zh": "编发圆环",
+        "csvName": "braided_hair_rings",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "very long braid",
+        "zh": "超长辫子",
+        "csvName": "very_long_braid",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "wing hair ornament",
+        "zh": "翅膀发饰",
+        "csvName": "wing_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "cube hair ornament",
+        "zh": "方块发饰",
+        "csvName": "cube_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "single hair intake",
+        "zh": "单侧发束",
+        "csvName": "single_hair_intake",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "big hair",
+        "zh": "蓬松发",
+        "csvName": "big_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "pom pom hair ornament",
+        "zh": "绒球发饰",
+        "csvName": "pom_pom_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "tying hair",
+        "zh": "扎头发",
+        "csvName": "tying_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "tassel hair ornament",
+        "zh": "流苏发饰",
+        "csvName": "tassel_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "skull hair ornament",
+        "zh": "骷髅发饰",
+        "csvName": "skull_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "center-flap bangs",
+        "zh": "中分帘状刘海",
+        "csvName": "center-flap_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "convenient hair",
+        "zh": "头发遮羞",
+        "csvName": "convenient_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "parted hair",
+        "zh": "头发分缝",
+        "csvName": "parted_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair pulled back",
+        "zh": "后梳发型",
+        "csvName": "hair_pulled_back",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "multi-tied hair",
+        "zh": "分段式束发",
+        "csvName": "multi-tied_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "bow-shaped hair",
+        "zh": "蝴蝶结发型",
+        "csvName": "bow-shaped_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "low-braided long hair",
+        "zh": "低位麻花辫长发",
+        "csvName": "low-braided_long_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "loose hair strand",
+        "zh": "散乱发丝",
+        "csvName": "loose_hair_strand",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "choppy bangs",
+        "zh": "碎刘海",
+        "csvName": "choppy_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "wispy bangs",
+        "zh": "空气刘海",
+        "csvName": "wispy_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "drill sidelocks",
+        "zh": "螺旋鬓发",
+        "csvName": "drill_sidelocks",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "cat hair ornament",
+        "zh": "猫形发饰",
+        "csvName": "cat_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "single hair streak",
+        "zh": "单束挑染",
+        "csvName": "single_hair_streak",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "musical note hair ornament",
+        "zh": "音符发饰",
+        "csvName": "musical_note_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair beads",
+        "zh": "发珠",
+        "csvName": "hair_beads",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "diagonal bangs",
+        "zh": "斜刘海",
+        "csvName": "diagonal_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "front ponytail",
+        "zh": "前马尾",
+        "csvName": "front_ponytail",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "ringlets",
+        "zh": "环状卷发",
+        "csvName": "ringlets",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "arm hair",
+        "zh": "臂毛",
+        "csvName": "arm_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "anchor hair ornament",
+        "zh": "锚形发饰",
+        "csvName": "anchor_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hands in own hair",
+        "zh": "双手插入自己头发中",
+        "csvName": "hands_in_own_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "pointy hair",
+        "zh": "尖刺发型",
+        "csvName": "pointy_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "feather hair",
+        "zh": "羽毛发",
+        "csvName": "feather_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "alternate hair length",
+        "zh": "异长发型",
+        "csvName": "alternate_hair_length",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "low-tied sidelocks",
+        "zh": "低扎鬓发",
+        "csvName": "low-tied_sidelocks",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "triangle hair ornament",
+        "zh": "三角形发饰",
+        "csvName": "triangle_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "bangs pinned back",
+        "zh": "刘海别起",
+        "csvName": "bangs_pinned_back",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "short bangs",
+        "zh": "短刘海",
+        "csvName": "short_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "bone hair ornament",
+        "zh": "骨头发饰",
+        "csvName": "bone_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair horns",
+        "zh": "发角",
+        "csvName": "hair_horns",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "carrot hair ornament",
+        "zh": "胡萝卜发饰",
+        "csvName": "carrot_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair flowing over",
+        "zh": "头发垂落",
+        "csvName": "hair_flowing_over",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "single hair ring",
+        "zh": "单发环",
+        "csvName": "single_hair_ring",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair tie in mouth",
+        "zh": "嘴叼发圈",
+        "csvName": "hair_tie_in_mouth",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "multiple braids",
+        "zh": "多股辫",
+        "csvName": "multiple_braids",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair ears",
+        "zh": "发耳",
+        "csvName": "hair_ears",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "clover hair ornament",
+        "zh": "三叶草发饰",
+        "csvName": "clover_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "bandaid hair ornament",
+        "zh": "创可贴发饰",
+        "csvName": "bandaid_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "colored bangs",
+        "zh": "异色刘海",
+        "csvName": "colored_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "shark hair ornament",
+        "zh": "鲨鱼发饰",
+        "csvName": "shark_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "fluffy hair",
+        "zh": "蓬松头发",
+        "csvName": "fluffy_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "bat hair ornament",
+        "zh": "蝙蝠发饰",
+        "csvName": "bat_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "high side ponytail",
+        "zh": "高侧马尾",
+        "csvName": "high_side_ponytail",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "tucking hair",
+        "zh": "撩发",
+        "csvName": "tucking_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "single hair tube",
+        "zh": "单发筒",
+        "csvName": "single_hair_tube",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "arched bangs",
+        "zh": "拱形刘海",
+        "csvName": "arched_bangs",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "braided twintails",
+        "zh": "编发双马尾",
+        "csvName": "braided_twintails",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "twirling hair",
+        "zh": "卷弄头发",
+        "csvName": "twirling_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "fish hair ornament",
+        "zh": "鱼形发饰",
+        "csvName": "fish_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "snowflake hair ornament",
+        "zh": "雪花发饰",
+        "csvName": "snowflake_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "asymmetrical sidelocks",
+        "zh": "不对称鬓发",
+        "csvName": "asymmetrical_sidelocks",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "playing with own hair",
+        "zh": "玩弄自己头发",
+        "csvName": "playing_with_own_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "wide ponytail",
+        "zh": "宽马尾",
+        "csvName": "wide_ponytail",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "braided sidelocks",
+        "zh": "编织侧鬓",
+        "csvName": "braided_sidelocks",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "bowl cut",
+        "zh": "锅盖头",
+        "csvName": "bowl_cut",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "fiery hair",
+        "zh": "火焰发",
+        "csvName": "fiery_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "bear hair ornament",
+        "zh": "熊形发饰",
+        "csvName": "bear_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "side ahoge",
+        "zh": "侧边呆毛",
+        "csvName": "side_ahoge",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "long braid",
+        "zh": "长麻花辫",
+        "csvName": "long_braid",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "nape braid",
+        "zh": "后颈辫",
+        "csvName": "nape_braid",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "brushing hair",
+        "zh": "梳头",
+        "csvName": "brushing_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair extensions",
+        "zh": "接发",
+        "csvName": "hair_extensions",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "donut hair bun",
+        "zh": "甜甜圈发髻",
+        "csvName": "donut_hair_bun",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair lift",
+        "zh": "撩起头发",
+        "csvName": "hair_lift",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "letter hair ornament",
+        "zh": "字母发饰",
+        "csvName": "letter_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair brush",
+        "zh": "发刷",
+        "csvName": "hair_brush",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair on horn",
+        "zh": "发丝缠角",
+        "csvName": "hair_on_horn",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "sunflower hair ornament",
+        "zh": "向日葵发饰",
+        "csvName": "sunflower_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "ribbon in braid",
+        "zh": "编发丝带",
+        "csvName": "ribbon_in_braid",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "fake facial hair",
+        "zh": "假胡须",
+        "csvName": "fake_facial_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "low side ponytail",
+        "zh": "低侧马尾",
+        "csvName": "low_side_ponytail",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "hair through headwear",
+        "zh": "发丝穿过头饰",
+        "csvName": "hair_through_headwear",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "half up half down braid",
+        "zh": "半扎编发",
+        "csvName": "half_up_half_down_braid",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "patterned hair",
+        "zh": "花纹发色",
+        "csvName": "patterned_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "ring hair extensions",
+        "zh": "环形接发",
+        "csvName": "ring_hair_extensions",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "diamond hair ornament",
+        "zh": "菱形发饰",
+        "csvName": "diamond_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "kinky hair",
+        "zh": "卷曲发质",
+        "csvName": "kinky_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "split ponytail",
+        "zh": "分叉马尾",
+        "csvName": "split_ponytail",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "drill ponytail",
+        "zh": "螺旋马尾",
+        "csvName": "drill_ponytail",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "d-pad hair ornament",
+        "zh": "十字键发饰",
+        "csvName": "d-pad_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "blunt sidelocks",
+        "zh": "齐切鬓角",
+        "csvName": "blunt_sidelocks",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "prehensile hair",
+        "zh": "可动发丝",
+        "csvName": "prehensile_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "ring hair ornament",
+        "zh": "环状发饰",
+        "csvName": "ring_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "expressive hair",
+        "zh": "表情发",
+        "csvName": "expressive_hair",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "pearl hair ornament",
+        "zh": "珍珠发饰",
+        "csvName": "pearl_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "strawberry hair ornament",
+        "zh": "草莓发饰",
+        "csvName": "strawberry_hair_ornament",
+        "csvCategory": 0,
+        "collection": "hair"
+      },
+      {
+        "en": "shirt",
+        "zh": "上衣",
+        "csvName": "shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "long sleeves",
+        "zh": "长袖",
+        "csvName": "long_sleeves",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "skirt",
+        "zh": "裙子",
+        "csvName": "skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "dress",
+        "zh": "连衣裙",
+        "csvName": "dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "jacket",
+        "zh": "夹克",
+        "csvName": "jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white shirt",
+        "zh": "白衬衫",
+        "csvName": "white_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "school uniform",
+        "zh": "校服",
+        "csvName": "school_uniform",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "short sleeves",
+        "zh": "短袖",
+        "csvName": "short_sleeves",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "shoes",
+        "zh": "鞋子",
+        "csvName": "shoes",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "frills",
+        "zh": "荷叶边",
+        "csvName": "frills",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "collared shirt",
+        "zh": "翻领衬衫",
+        "csvName": "collared_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "pants",
+        "zh": "长裤",
+        "csvName": "pants",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "pleated skirt",
+        "zh": "百褶裙",
+        "csvName": "pleated_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "boots",
+        "zh": "靴子",
+        "csvName": "boots",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "shorts",
+        "zh": "短裤",
+        "csvName": "shorts",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "detached sleeves",
+        "zh": "分离袖",
+        "csvName": "detached_sleeves",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "socks",
+        "zh": "袜子",
+        "csvName": "socks",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "puffy sleeves",
+        "zh": "泡泡袖",
+        "csvName": "puffy_sleeves",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black skirt",
+        "zh": "黑色裙子",
+        "csvName": "black_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white dress",
+        "zh": "白色连衣裙",
+        "csvName": "white_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black jacket",
+        "zh": "黑色夹克",
+        "csvName": "black_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "serafuku",
+        "zh": "水手服",
+        "csvName": "serafuku",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "miniskirt",
+        "zh": "迷你裙",
+        "csvName": "miniskirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "coat",
+        "zh": "大衣",
+        "csvName": "coat",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black dress",
+        "zh": "黑色连衣裙",
+        "csvName": "black_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black shirt",
+        "zh": "黑衬衫",
+        "csvName": "black_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "wide sleeves",
+        "zh": "宽袖",
+        "csvName": "wide_sleeves",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "striped clothes",
+        "zh": "条纹衣物",
+        "csvName": "striped_clothes",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "kimono",
+        "zh": "和服",
+        "csvName": "kimono",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "vest",
+        "zh": "马甲",
+        "csvName": "vest",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "apron",
+        "zh": "围裙",
+        "csvName": "apron",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "sweater",
+        "zh": "毛衣",
+        "csvName": "sweater",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "armor",
+        "zh": "铠甲",
+        "csvName": "armor",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "cape",
+        "zh": "披风",
+        "csvName": "cape",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "high heels",
+        "zh": "高跟鞋",
+        "csvName": "high_heels",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black shoes",
+        "zh": "黑色鞋子",
+        "csvName": "black_shoes",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "blue skirt",
+        "zh": "蓝色裙子",
+        "csvName": "blue_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "puffy short sleeves",
+        "zh": "泡泡短袖",
+        "csvName": "puffy_short_sleeves",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black pants",
+        "zh": "黑裤",
+        "csvName": "black_pants",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "sleeves past wrists",
+        "zh": "萌袖",
+        "csvName": "sleeves_past_wrists",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "sleeveless dress",
+        "zh": "无袖连衣裙",
+        "csvName": "sleeveless_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "sleeveless shirt",
+        "zh": "无袖衬衫",
+        "csvName": "sleeveless_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white socks",
+        "zh": "白袜子",
+        "csvName": "white_socks",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white jacket",
+        "zh": "白色夹克",
+        "csvName": "white_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "hoodie",
+        "zh": "连帽衫",
+        "csvName": "hoodie",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "plaid clothes",
+        "zh": "格子服饰",
+        "csvName": "plaid_clothes",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black shorts",
+        "zh": "黑色短裤",
+        "csvName": "black_shorts",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "short shorts",
+        "zh": "超短裤",
+        "csvName": "short_shorts",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "blue dress",
+        "zh": "蓝色连衣裙",
+        "csvName": "blue_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black boots",
+        "zh": "黑色靴子",
+        "csvName": "black_boots",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "turtleneck",
+        "zh": "高领衫",
+        "csvName": "turtleneck",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "blue shirt",
+        "zh": "蓝色衬衫",
+        "csvName": "blue_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "red skirt",
+        "zh": "红裙",
+        "csvName": "red_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "dress shirt",
+        "zh": "正装衬衫",
+        "csvName": "dress_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "blue jacket",
+        "zh": "蓝色夹克",
+        "csvName": "blue_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "sandals",
+        "zh": "凉鞋",
+        "csvName": "sandals",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "frilled dress",
+        "zh": "荷叶边连衣裙",
+        "csvName": "frilled_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black socks",
+        "zh": "黑袜",
+        "csvName": "black_socks",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "red dress",
+        "zh": "红色连衣裙",
+        "csvName": "red_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white skirt",
+        "zh": "白色裙子",
+        "csvName": "white_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "plaid skirt",
+        "zh": "格纹裙",
+        "csvName": "plaid_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "short dress",
+        "zh": "短连衣裙",
+        "csvName": "short_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "cardigan",
+        "zh": "开襟衫",
+        "csvName": "cardigan",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white apron",
+        "zh": "白色围裙",
+        "csvName": "white_apron",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "no shoes",
+        "zh": "未穿鞋",
+        "csvName": "no_shoes",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "frilled sleeves",
+        "zh": "荷叶边袖",
+        "csvName": "frilled_sleeves",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "frilled skirt",
+        "zh": "荷叶边裙",
+        "csvName": "frilled_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "military uniform",
+        "zh": "军装",
+        "csvName": "military_uniform",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "red shirt",
+        "zh": "红衬衫",
+        "csvName": "red_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "grey shirt",
+        "zh": "灰色衬衫",
+        "csvName": "grey_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "denim",
+        "zh": "牛仔布",
+        "csvName": "denim",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "suit",
+        "zh": "西装",
+        "csvName": "suit",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "shoulder armor",
+        "zh": "肩部护甲",
+        "csvName": "shoulder_armor",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "juliet sleeves",
+        "zh": "朱丽叶袖",
+        "csvName": "juliet_sleeves",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black coat",
+        "zh": "黑色大衣",
+        "csvName": "black_coat",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "t-shirt",
+        "zh": "T恤",
+        "csvName": "t-shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "pink dress",
+        "zh": "粉色连衣裙",
+        "csvName": "pink_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "puffy long sleeves",
+        "zh": "泡泡长袖",
+        "csvName": "puffy_long_sleeves",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "blazer",
+        "zh": "休闲西装外套",
+        "csvName": "blazer",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white shoes",
+        "zh": "白鞋",
+        "csvName": "white_shoes",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "sneakers",
+        "zh": "运动鞋",
+        "csvName": "sneakers",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "red jacket",
+        "zh": "红色夹克",
+        "csvName": "red_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "brown shoes",
+        "zh": "棕色鞋子",
+        "csvName": "brown_shoes",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "hooded jacket",
+        "zh": "连帽夹克",
+        "csvName": "hooded_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "green skirt",
+        "zh": "绿色裙子",
+        "csvName": "green_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white sleeves",
+        "zh": "白色袖子",
+        "csvName": "white_sleeves",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "loafers",
+        "zh": "乐福鞋",
+        "csvName": "loafers",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "polka dot",
+        "zh": "圆点花纹",
+        "csvName": "polka_dot",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "knee boots",
+        "zh": "及膝靴",
+        "csvName": "knee_boots",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "grey skirt",
+        "zh": "灰色裙子",
+        "csvName": "grey_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "maid apron",
+        "zh": "女仆围裙",
+        "csvName": "maid_apron",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "open coat",
+        "zh": "敞开的外套",
+        "csvName": "open_coat",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "cloak",
+        "zh": "斗篷",
+        "csvName": "cloak",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "purple dress",
+        "zh": "紫色连衣裙",
+        "csvName": "purple_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "cropped jacket",
+        "zh": "短款夹克",
+        "csvName": "cropped_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "sleeves past fingers",
+        "zh": "过指袖",
+        "csvName": "sleeves_past_fingers",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "brown boots",
+        "zh": "棕色靴子",
+        "csvName": "brown_boots",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black vest",
+        "zh": "黑色马甲",
+        "csvName": "black_vest",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "pink shirt",
+        "zh": "粉色衬衫",
+        "csvName": "pink_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white coat",
+        "zh": "白色外套",
+        "csvName": "white_coat",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "bridal gauntlets",
+        "zh": "新娘手套",
+        "csvName": "bridal_gauntlets",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "china dress",
+        "zh": "中式连衣裙",
+        "csvName": "china_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white pants",
+        "zh": "白色长裤",
+        "csvName": "white_pants",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "robe",
+        "zh": "长袍",
+        "csvName": "robe",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "lace trim",
+        "zh": "蕾丝花边",
+        "csvName": "lace_trim",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "winter uniform",
+        "zh": "冬季制服",
+        "csvName": "winter_uniform",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "blue shorts",
+        "zh": "蓝色短裤",
+        "csvName": "blue_shorts",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "sweater vest",
+        "zh": "针织背心",
+        "csvName": "sweater_vest",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "gauntlets",
+        "zh": "护手",
+        "csvName": "gauntlets",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "pink skirt",
+        "zh": "粉色裙子",
+        "csvName": "pink_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "red shoes",
+        "zh": "红鞋",
+        "csvName": "red_shoes",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "skirt set",
+        "zh": "裙装套装",
+        "csvName": "skirt_set",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "frilled apron",
+        "zh": "荷叶边围裙",
+        "csvName": "frilled_apron",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "yellow shirt",
+        "zh": "黄色衬衫",
+        "csvName": "yellow_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "grey jacket",
+        "zh": "灰色夹克",
+        "csvName": "grey_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "green jacket",
+        "zh": "绿色夹克",
+        "csvName": "green_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "vertical-striped clothes",
+        "zh": "竖条纹服饰",
+        "csvName": "vertical-striped_clothes",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "brown jacket",
+        "zh": "棕色夹克",
+        "csvName": "brown_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "purple shirt",
+        "zh": "紫色衬衫",
+        "csvName": "purple_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black sleeves",
+        "zh": "黑色袖子",
+        "csvName": "black_sleeves",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "bike shorts",
+        "zh": "骑行裤",
+        "csvName": "bike_shorts",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white boots",
+        "zh": "白色靴子",
+        "csvName": "white_boots",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "blue pants",
+        "zh": "蓝色裤子",
+        "csvName": "blue_pants",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "green dress",
+        "zh": "绿色连衣裙",
+        "csvName": "green_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "turtleneck sweater",
+        "zh": "高领毛衣",
+        "csvName": "turtleneck_sweater",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "purple skirt",
+        "zh": "紫色裙子",
+        "csvName": "purple_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "sleeves rolled up",
+        "zh": "卷袖子",
+        "csvName": "sleeves_rolled_up",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white kimono",
+        "zh": "白色和服",
+        "csvName": "white_kimono",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "high heel boots",
+        "zh": "高跟靴",
+        "csvName": "high_heel_boots",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "shirt tucked in",
+        "zh": "塞衣角",
+        "csvName": "shirt_tucked_in",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "green shirt",
+        "zh": "绿色衬衫",
+        "csvName": "green_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "track jacket",
+        "zh": "运动夹克",
+        "csvName": "track_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "mary janes",
+        "zh": "玛丽珍鞋",
+        "csvName": "mary_janes",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white shorts",
+        "zh": "白色短裤",
+        "csvName": "white_shorts",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "long skirt",
+        "zh": "长裙",
+        "csvName": "long_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "pencil skirt",
+        "zh": "铅笔裙",
+        "csvName": "pencil_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "pauldrons",
+        "zh": "肩甲",
+        "csvName": "pauldrons",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "summer uniform",
+        "zh": "夏季制服",
+        "csvName": "summer_uniform",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "long dress",
+        "zh": "长连衣裙",
+        "csvName": "long_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "brown skirt",
+        "zh": "棕色裙子",
+        "csvName": "brown_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "collared dress",
+        "zh": "翻领连衣裙",
+        "csvName": "collared_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "striped shirt",
+        "zh": "条纹衬衫",
+        "csvName": "striped_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "denim shorts",
+        "zh": "牛仔短裤",
+        "csvName": "denim_shorts",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "layered sleeves",
+        "zh": "多层袖",
+        "csvName": "layered_sleeves",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "lace",
+        "zh": "蕾丝",
+        "csvName": "lace",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "sailor dress",
+        "zh": "水手连衣裙",
+        "csvName": "sailor_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "blouse",
+        "zh": "女衬衫",
+        "csvName": "blouse",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "ribbed sweater",
+        "zh": "罗纹毛衣",
+        "csvName": "ribbed_sweater",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "cropped shirt",
+        "zh": "露脐上衣",
+        "csvName": "cropped_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "pink jacket",
+        "zh": "粉色夹克",
+        "csvName": "pink_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "hakama skirt",
+        "zh": "袴裙",
+        "csvName": "hakama_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "off-shoulder dress",
+        "zh": "露肩连衣裙",
+        "csvName": "off-shoulder_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "red cape",
+        "zh": "红色披风",
+        "csvName": "red_cape",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "jeans",
+        "zh": "牛仔裤",
+        "csvName": "jeans",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "grey pants",
+        "zh": "灰色裤子",
+        "csvName": "grey_pants",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "lab coat",
+        "zh": "白大褂",
+        "csvName": "lab_coat",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "gym uniform",
+        "zh": "体操服",
+        "csvName": "gym_uniform",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white sweater",
+        "zh": "白色毛衣",
+        "csvName": "white_sweater",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "pajamas",
+        "zh": "睡衣套装",
+        "csvName": "pajamas",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "yellow jacket",
+        "zh": "黄色夹克",
+        "csvName": "yellow_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "brown dress",
+        "zh": "棕色连衣裙",
+        "csvName": "brown_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black serafuku",
+        "zh": "黑色水手服",
+        "csvName": "black_serafuku",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "blue kimono",
+        "zh": "蓝色和服",
+        "csvName": "blue_kimono",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black cape",
+        "zh": "黑色披风",
+        "csvName": "black_cape",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "fur-trimmed jacket",
+        "zh": "毛皮镶边夹克",
+        "csvName": "fur-trimmed_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "sailor shirt",
+        "zh": "水手衫",
+        "csvName": "sailor_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "center frills",
+        "zh": "中央荷叶边",
+        "csvName": "center_frills",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "brown shirt",
+        "zh": "棕色衬衫",
+        "csvName": "brown_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "lace-up boots",
+        "zh": "系带靴",
+        "csvName": "lace-up_boots",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "pinafore dress",
+        "zh": "背心裙",
+        "csvName": "pinafore_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "frilled shirt",
+        "zh": "荷叶边衬衫",
+        "csvName": "frilled_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "red vest",
+        "zh": "红色马甲",
+        "csvName": "red_vest",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black sweater",
+        "zh": "黑色毛衣",
+        "csvName": "black_sweater",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "off-shoulder shirt",
+        "zh": "露肩衬衫",
+        "csvName": "off-shoulder_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "brown pants",
+        "zh": "棕色裤子",
+        "csvName": "brown_pants",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "two-tone dress",
+        "zh": "双色连衣裙",
+        "csvName": "two-tone_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "blue shoes",
+        "zh": "蓝色鞋子",
+        "csvName": "blue_shoes",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "print kimono",
+        "zh": "印花和服",
+        "csvName": "print_kimono",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "jacket on shoulders",
+        "zh": "披夹克",
+        "csvName": "jacket_on_shoulders",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "grey dress",
+        "zh": "灰色连衣裙",
+        "csvName": "grey_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "pleated dress",
+        "zh": "百褶连衣裙",
+        "csvName": "pleated_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "purple jacket",
+        "zh": "紫色夹克",
+        "csvName": "purple_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black kimono",
+        "zh": "黑色和服",
+        "csvName": "black_kimono",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "yukata",
+        "zh": "浴衣",
+        "csvName": "yukata",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "wedding dress",
+        "zh": "婚纱",
+        "csvName": "wedding_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white cape",
+        "zh": "白色披风",
+        "csvName": "white_cape",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "black hoodie",
+        "zh": "黑色连帽衫",
+        "csvName": "black_hoodie",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "open cardigan",
+        "zh": "敞开的开襟衫",
+        "csvName": "open_cardigan",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "blue cape",
+        "zh": "蓝色披风",
+        "csvName": "blue_cape",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "multicolored jacket",
+        "zh": "多色夹克",
+        "csvName": "multicolored_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "print shirt",
+        "zh": "印花衬衫",
+        "csvName": "print_shirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "suspender skirt",
+        "zh": "吊带半裙",
+        "csvName": "suspender_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "blue vest",
+        "zh": "蓝色马甲",
+        "csvName": "blue_vest",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "red kimono",
+        "zh": "红色和服",
+        "csvName": "red_kimono",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "mecha pilot suit",
+        "zh": "机甲驾驶服",
+        "csvName": "mecha_pilot_suit",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "yellow dress",
+        "zh": "黄色连衣裙",
+        "csvName": "yellow_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "red boots",
+        "zh": "红色靴子",
+        "csvName": "red_boots",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "japanese armor",
+        "zh": "日式铠甲",
+        "csvName": "japanese_armor",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "brown coat",
+        "zh": "棕色外套",
+        "csvName": "brown_coat",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "red coat",
+        "zh": "红色大衣",
+        "csvName": "red_coat",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "white hoodie",
+        "zh": "白色连帽衫",
+        "csvName": "white_hoodie",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "fur-trimmed coat",
+        "zh": "毛皮镶边外套",
+        "csvName": "fur-trimmed_coat",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "hanfu",
+        "zh": "汉服",
+        "csvName": "hanfu",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "pink shoes",
+        "zh": "粉色鞋",
+        "csvName": "pink_shoes",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "ankle boots",
+        "zh": "踝靴",
+        "csvName": "ankle_boots",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "armored boots",
+        "zh": "铠甲靴",
+        "csvName": "armored_boots",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "collared jacket",
+        "zh": "有领夹克",
+        "csvName": "collared_jacket",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "red pants",
+        "zh": "红色长裤",
+        "csvName": "red_pants",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "layered dress",
+        "zh": "多层连衣裙",
+        "csvName": "layered_dress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "uniform",
+        "zh": "制服",
+        "csvName": "uniform",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "sundress",
+        "zh": "夏日连衣裙",
+        "csvName": "sundress",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "short over long sleeves",
+        "zh": "短袖叠穿长袖",
+        "csvName": "short_over_long_sleeves",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "layered skirt",
+        "zh": "层叠裙",
+        "csvName": "layered_skirt",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "loose socks",
+        "zh": "泡泡袜",
+        "csvName": "loose_socks",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "blue coat",
+        "zh": "蓝色大衣",
+        "csvName": "blue_coat",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "sleeveless turtleneck",
+        "zh": "无袖高领衫",
+        "csvName": "sleeveless_turtleneck",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "blue boots",
+        "zh": "蓝色靴子",
+        "csvName": "blue_boots",
+        "csvCategory": 0,
+        "collection": "clothing"
+      },
+      {
+        "en": "sword",
+        "zh": "剑",
+        "csvName": "sword",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "cup",
+        "zh": "杯子",
+        "csvName": "cup",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "book",
+        "zh": "书",
+        "csvName": "book",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding sword",
+        "zh": "持剑",
+        "csvName": "holding_sword",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "phone",
+        "zh": "电话",
+        "csvName": "phone",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "white flower",
+        "zh": "白花",
+        "csvName": "white_flower",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "bird",
+        "zh": "鸟",
+        "csvName": "bird",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "rose",
+        "zh": "玫瑰",
+        "csvName": "rose",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "stuffed toy",
+        "zh": "毛绒玩具",
+        "csvName": "stuffed_toy",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "umbrella",
+        "zh": "雨伞",
+        "csvName": "umbrella",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "cat",
+        "zh": "猫",
+        "csvName": "cat",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "smartphone",
+        "zh": "智能手机",
+        "csvName": "smartphone",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "red flower",
+        "zh": "红花",
+        "csvName": "red_flower",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding cup",
+        "zh": "手持杯子",
+        "csvName": "holding_cup",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding phone",
+        "zh": "手持手机",
+        "csvName": "holding_phone",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "bottle",
+        "zh": "瓶子",
+        "csvName": "bottle",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "pink flower",
+        "zh": "粉色花朵",
+        "csvName": "pink_flower",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "staff",
+        "zh": "长杖",
+        "csvName": "staff",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "katana",
+        "zh": "武士刀",
+        "csvName": "katana",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "butterfly",
+        "zh": "蝴蝶",
+        "csvName": "butterfly",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "candy",
+        "zh": "糖果",
+        "csvName": "candy",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding book",
+        "zh": "手持书本",
+        "csvName": "holding_book",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "microphone",
+        "zh": "麦克风",
+        "csvName": "microphone",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "blue flower",
+        "zh": "蓝花",
+        "csvName": "blue_flower",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "plate",
+        "zh": "盘子",
+        "csvName": "plate",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "rabbit girl",
+        "zh": "兔娘",
+        "csvName": "rabbit_girl",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "hand fan",
+        "zh": "扇子",
+        "csvName": "hand_fan",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "cake",
+        "zh": "蛋糕",
+        "csvName": "cake",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "drinking glass",
+        "zh": "玻璃杯",
+        "csvName": "drinking_glass",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "yellow flower",
+        "zh": "黄色花朵",
+        "csvName": "yellow_flower",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "purple flower",
+        "zh": "紫色花朵",
+        "csvName": "purple_flower",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding umbrella",
+        "zh": "撑伞",
+        "csvName": "holding_umbrella",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "dog girl",
+        "zh": "犬娘",
+        "csvName": "dog_girl",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding staff",
+        "zh": "持杖",
+        "csvName": "holding_staff",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "red rose",
+        "zh": "红玫瑰",
+        "csvName": "red_rose",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "teacup",
+        "zh": "茶杯",
+        "csvName": "teacup",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "dog",
+        "zh": "狗",
+        "csvName": "dog",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "bowl",
+        "zh": "碗",
+        "csvName": "bowl",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding flower",
+        "zh": "持花",
+        "csvName": "holding_flower",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "bouquet",
+        "zh": "花束",
+        "csvName": "bouquet",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "mug",
+        "zh": "马克杯（通用）",
+        "csvName": "mug",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "open book",
+        "zh": "打开的书",
+        "csvName": "open_book",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "mirror",
+        "zh": "镜子",
+        "csvName": "mirror",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "lantern",
+        "zh": "灯笼",
+        "csvName": "lantern",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "rabbit",
+        "zh": "兔子",
+        "csvName": "rabbit",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "shield",
+        "zh": "盾牌",
+        "csvName": "shield",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "ice cream",
+        "zh": "冰淇淋",
+        "csvName": "ice_cream",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "teddy bear",
+        "zh": "泰迪熊",
+        "csvName": "teddy_bear",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "strawberry",
+        "zh": "草莓",
+        "csvName": "strawberry",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "spoon",
+        "zh": "勺子",
+        "csvName": "spoon",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "fork",
+        "zh": "叉子",
+        "csvName": "fork",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "chopsticks",
+        "zh": "筷子",
+        "csvName": "chopsticks",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding bottle",
+        "zh": "手持瓶子",
+        "csvName": "holding_bottle",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding fan",
+        "zh": "手持扇子",
+        "csvName": "holding_fan",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "chocolate",
+        "zh": "巧克力",
+        "csvName": "chocolate",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding microphone",
+        "zh": "手持麦克风",
+        "csvName": "holding_microphone",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "apple",
+        "zh": "苹果",
+        "csvName": "apple",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "camera",
+        "zh": "照相机",
+        "csvName": "camera",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "sunflower",
+        "zh": "向日葵",
+        "csvName": "sunflower",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "pen",
+        "zh": "笔",
+        "csvName": "pen",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "balloon",
+        "zh": "气球",
+        "csvName": "balloon",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "wand",
+        "zh": "魔杖",
+        "csvName": "wand",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "spear",
+        "zh": "长矛",
+        "csvName": "spear",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "guitar",
+        "zh": "吉他",
+        "csvName": "guitar",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "candle",
+        "zh": "蜡烛",
+        "csvName": "candle",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "folding fan",
+        "zh": "折扇",
+        "csvName": "folding_fan",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "clock",
+        "zh": "时钟",
+        "csvName": "clock",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding bouquet",
+        "zh": "手持花束",
+        "csvName": "holding_bouquet",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "blue rose",
+        "zh": "蓝玫瑰",
+        "csvName": "blue_rose",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "disposable cup",
+        "zh": "一次性杯子",
+        "csvName": "disposable_cup",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding stuffed toy",
+        "zh": "抱着毛绒玩具",
+        "csvName": "holding_stuffed_toy",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "glass",
+        "zh": "玻璃",
+        "csvName": "glass",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding plate",
+        "zh": "端盘子",
+        "csvName": "holding_plate",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "lamp",
+        "zh": "灯具",
+        "csvName": "lamp",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "white rose",
+        "zh": "白玫瑰",
+        "csvName": "white_rose",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "key",
+        "zh": "钥匙",
+        "csvName": "key",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "stuffed rabbit",
+        "zh": "兔子玩偶",
+        "csvName": "stuffed_rabbit",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "bread",
+        "zh": "面包",
+        "csvName": "bread",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "black cat",
+        "zh": "黑猫",
+        "csvName": "black_cat",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "computer",
+        "zh": "电脑",
+        "csvName": "computer",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "cat boy",
+        "zh": "猫少年",
+        "csvName": "cat_boy",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "pink rose",
+        "zh": "粉色玫瑰",
+        "csvName": "pink_rose",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "paintbrush",
+        "zh": "画笔（统称）",
+        "csvName": "paintbrush",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding fork",
+        "zh": "手持叉子",
+        "csvName": "holding_fork",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "oil-paper umbrella",
+        "zh": "油纸伞",
+        "csvName": "oil-paper_umbrella",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding spoon",
+        "zh": "手持汤勺",
+        "csvName": "holding_spoon",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding candy",
+        "zh": "手持糖果",
+        "csvName": "holding_candy",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding wand",
+        "zh": "手持魔杖",
+        "csvName": "holding_wand",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding chopsticks",
+        "zh": "手持筷子",
+        "csvName": "holding_chopsticks",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "electric guitar",
+        "zh": "电吉他",
+        "csvName": "electric_guitar",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "tea",
+        "zh": "茶",
+        "csvName": "tea",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "pencil",
+        "zh": "铅笔",
+        "csvName": "pencil",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "parasol",
+        "zh": "遮阳伞",
+        "csvName": "parasol",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding camera",
+        "zh": "手持相机",
+        "csvName": "holding_camera",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "water bottle",
+        "zh": "水瓶",
+        "csvName": "water_bottle",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "cookie",
+        "zh": "曲奇",
+        "csvName": "cookie",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding pen",
+        "zh": "持笔",
+        "csvName": "holding_pen",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "black flower",
+        "zh": "黑花",
+        "csvName": "black_flower",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "orange flower",
+        "zh": "橙色花朵",
+        "csvName": "orange_flower",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "cake slice",
+        "zh": "切块蛋糕",
+        "csvName": "cake_slice",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "dog boy",
+        "zh": "犬耳少年",
+        "csvName": "dog_boy",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "blue butterfly",
+        "zh": "蓝蝴蝶",
+        "csvName": "blue_butterfly",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "coffee",
+        "zh": "咖啡",
+        "csvName": "coffee",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "flower field",
+        "zh": "花田",
+        "csvName": "flower_field",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "book stack",
+        "zh": "书堆",
+        "csvName": "book_stack",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "scroll",
+        "zh": "卷轴",
+        "csvName": "scroll",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "ice cream cone",
+        "zh": "冰淇淋蛋筒",
+        "csvName": "ice_cream_cone",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "fox shadow puppet",
+        "zh": "狐狸手影",
+        "csvName": "fox_shadow_puppet",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding shield",
+        "zh": "手持盾牌",
+        "csvName": "holding_shield",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "suitcase",
+        "zh": "行李箱",
+        "csvName": "suitcase",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "beach umbrella",
+        "zh": "沙滩伞",
+        "csvName": "beach_umbrella",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "dog tags",
+        "zh": "军牌",
+        "csvName": "dog_tags",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding bowl",
+        "zh": "手持碗",
+        "csvName": "holding_bowl",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "paper lantern",
+        "zh": "纸灯笼",
+        "csvName": "paper_lantern",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "flower knot",
+        "zh": "花结",
+        "csvName": "flower_knot",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "fox",
+        "zh": "狐狸",
+        "csvName": "fox",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "laptop",
+        "zh": "笔记本电脑",
+        "csvName": "laptop",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "train interior",
+        "zh": "列车车厢内部",
+        "csvName": "train_interior",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "coffee mug",
+        "zh": "咖啡马克杯",
+        "csvName": "coffee_mug",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "flower wreath",
+        "zh": "花环",
+        "csvName": "flower_wreath",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "notebook",
+        "zh": "笔记本",
+        "csvName": "notebook",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "bird ears",
+        "zh": "鸟耳",
+        "csvName": "bird_ears",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "fox boy",
+        "zh": "狐耳少年",
+        "csvName": "fox_boy",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "against glass",
+        "zh": "贴在玻璃上",
+        "csvName": "against_glass",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "white cat",
+        "zh": "白猫",
+        "csvName": "white_cat",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "purple rose",
+        "zh": "紫玫瑰",
+        "csvName": "purple_rose",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "microphone stand",
+        "zh": "麦克风支架",
+        "csvName": "microphone_stand",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "flip phone",
+        "zh": "翻盖手机",
+        "csvName": "flip_phone",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "onigiri",
+        "zh": "饭团",
+        "csvName": "onigiri",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "computer keyboard",
+        "zh": "电脑键盘",
+        "csvName": "computer_keyboard",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "bird girl",
+        "zh": "鸟娘",
+        "csvName": "bird_girl",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "looking at phone",
+        "zh": "看手机",
+        "csvName": "looking_at_phone",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "heart-shaped chocolate",
+        "zh": "心形巧克力",
+        "csvName": "heart-shaped_chocolate",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "energy sword",
+        "zh": "能量剑",
+        "csvName": "energy_sword",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "bicycle",
+        "zh": "自行车",
+        "csvName": "bicycle",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "paper fan",
+        "zh": "纸扇",
+        "csvName": "paper_fan",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "planted sword",
+        "zh": "插地之剑",
+        "csvName": "planted_sword",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "spider lily",
+        "zh": "彼岸花",
+        "csvName": "spider_lily",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "letter",
+        "zh": "信件",
+        "csvName": "letter",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "rose petals",
+        "zh": "玫瑰花瓣",
+        "csvName": "rose_petals",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "yellow rose",
+        "zh": "黄玫瑰",
+        "csvName": "yellow_rose",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding paintbrush",
+        "zh": "手持画笔",
+        "csvName": "holding_paintbrush",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "hydrangea",
+        "zh": "绣球花",
+        "csvName": "hydrangea",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "macaron",
+        "zh": "马卡龙",
+        "csvName": "macaron",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "rabbit pose",
+        "zh": "兔耳手势",
+        "csvName": "rabbit_pose",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "envelope",
+        "zh": "信封",
+        "csvName": "envelope",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "closed umbrella",
+        "zh": "收起的伞",
+        "csvName": "closed_umbrella",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "sword on back",
+        "zh": "背剑",
+        "csvName": "sword_on_back",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "folded fan",
+        "zh": "收拢的折扇",
+        "csvName": "folded_fan",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "cat paws",
+        "zh": "猫爪",
+        "csvName": "cat_paws",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "cat hood",
+        "zh": "猫耳兜帽",
+        "csvName": "cat_hood",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "cat cutout",
+        "zh": "猫形镂空",
+        "csvName": "cat_cutout",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding cat",
+        "zh": "抱猫",
+        "csvName": "holding_cat",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "birthday cake",
+        "zh": "生日蛋糕",
+        "csvName": "birthday_cake",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "violin",
+        "zh": "小提琴",
+        "csvName": "violin",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding guitar",
+        "zh": "持吉他",
+        "csvName": "holding_guitar",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "heart balloon",
+        "zh": "心形气球",
+        "csvName": "heart_balloon",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "mage staff",
+        "zh": "法杖",
+        "csvName": "mage_staff",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding lantern",
+        "zh": "手拿灯笼",
+        "csvName": "holding_lantern",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "flower pot",
+        "zh": "花盆",
+        "csvName": "flower_pot",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "candy apple",
+        "zh": "糖苹果",
+        "csvName": "candy_apple",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "stuffed cat",
+        "zh": "猫咪玩偶",
+        "csvName": "stuffed_cat",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding arrow",
+        "zh": "手持箭矢",
+        "csvName": "holding_arrow",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "flute",
+        "zh": "长笛",
+        "csvName": "flute",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "broken glass",
+        "zh": "碎裂玻璃",
+        "csvName": "broken_glass",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "bass guitar",
+        "zh": "贝斯",
+        "csvName": "bass_guitar",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "lily pad",
+        "zh": "睡莲叶",
+        "csvName": "lily_pad",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "white bird",
+        "zh": "白鸟",
+        "csvName": "white_bird",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "train",
+        "zh": "火车",
+        "csvName": "train",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "flower ornament",
+        "zh": "花卉饰品",
+        "csvName": "flower_ornament",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "map",
+        "zh": "地图",
+        "csvName": "map",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "disposable coffee cup",
+        "zh": "一次性咖啡杯",
+        "csvName": "disposable_coffee_cup",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "piano",
+        "zh": "钢琴",
+        "csvName": "piano",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "bubble tea",
+        "zh": "珍珠奶茶",
+        "csvName": "bubble_tea",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "electric fan",
+        "zh": "电风扇",
+        "csvName": "electric_fan",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "bird on head",
+        "zh": "头顶小鸟",
+        "csvName": "bird_on_head",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "flower symbol",
+        "zh": "花朵符号",
+        "csvName": "flower_symbol",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "stained glass",
+        "zh": "彩绘玻璃",
+        "csvName": "stained_glass",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "basketball (object)",
+        "zh": "篮球（物体）",
+        "csvName": "basketball_(object)",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "red umbrella",
+        "zh": "红伞",
+        "csvName": "red_umbrella",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "ramen",
+        "zh": "拉面",
+        "csvName": "ramen",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding ice cream",
+        "zh": "手持冰淇淋",
+        "csvName": "holding_ice_cream",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "black rose",
+        "zh": "黑玫瑰",
+        "csvName": "black_rose",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "rabbit boy",
+        "zh": "兔耳少年",
+        "csvName": "rabbit_boy",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "looking at mirror",
+        "zh": "照镜子",
+        "csvName": "looking_at_mirror",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "tulip",
+        "zh": "郁金香",
+        "csvName": "tulip",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "computer mouse",
+        "zh": "鼠标",
+        "csvName": "computer_mouse",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding pencil",
+        "zh": "手持铅笔",
+        "csvName": "holding_pencil",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "bread slice",
+        "zh": "面包片",
+        "csvName": "bread_slice",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "rabbit hood",
+        "zh": "兔耳兜帽",
+        "csvName": "rabbit_hood",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "candy cane",
+        "zh": "拐杖糖",
+        "csvName": "candy_cane",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "musical staff",
+        "zh": "五线谱",
+        "csvName": "musical_staff",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "sake bottle",
+        "zh": "清酒瓶",
+        "csvName": "sake_bottle",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "corded phone",
+        "zh": "有线电话",
+        "csvName": "corded_phone",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "purple umbrella",
+        "zh": "紫色雨伞",
+        "csvName": "purple_umbrella",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "milk bottle",
+        "zh": "牛奶瓶",
+        "csvName": "milk_bottle",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "champagne flute",
+        "zh": "香槟杯",
+        "csvName": "champagne_flute",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "bento",
+        "zh": "便当",
+        "csvName": "bento",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "cocktail glass",
+        "zh": "鸡尾酒杯",
+        "csvName": "cocktail_glass",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "winding key",
+        "zh": "发条钥匙",
+        "csvName": "winding_key",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "strawberry shortcake",
+        "zh": "草莓奶油蛋糕",
+        "csvName": "strawberry_shortcake",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "transparent umbrella",
+        "zh": "透明雨伞",
+        "csvName": "transparent_umbrella",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "flower tattoo",
+        "zh": "花朵纹身",
+        "csvName": "flower_tattoo",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "bird on hand",
+        "zh": "手上的鸟",
+        "csvName": "bird_on_hand",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "holding balloon",
+        "zh": "手持气球",
+        "csvName": "holding_balloon",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "mirror selfie",
+        "zh": "对镜自拍",
+        "csvName": "mirror_selfie",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "glowing sword",
+        "zh": "发光剑",
+        "csvName": "glowing_sword",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "neck flower",
+        "zh": "颈部花饰",
+        "csvName": "neck_flower",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "talking on phone",
+        "zh": "通话中",
+        "csvName": "talking_on_phone",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "magnifying glass",
+        "zh": "放大镜",
+        "csvName": "magnifying_glass",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "butterfly on hand",
+        "zh": "手上的蝴蝶",
+        "csvName": "butterfly_on_hand",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "keyboard (instrument)",
+        "zh": "键盘乐器",
+        "csvName": "keyboard_(instrument)",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "rice bowl",
+        "zh": "饭碗",
+        "csvName": "rice_bowl",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "guitar case",
+        "zh": "吉他盒",
+        "csvName": "guitar_case",
+        "csvCategory": 0,
+        "collection": "props"
+      },
+      {
+        "en": "smile",
+        "zh": "微笑",
+        "csvName": "smile",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "open mouth",
+        "zh": "张嘴",
+        "csvName": "open_mouth",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "closed mouth",
+        "zh": "闭嘴",
+        "csvName": "closed_mouth",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "parted lips",
+        "zh": "微张嘴",
+        "csvName": "parted_lips",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "grin",
+        "zh": "露齿笑",
+        "csvName": "grin",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "expressionless",
+        "zh": "无表情",
+        "csvName": "expressionless",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "frown",
+        "zh": "皱眉",
+        "csvName": "frown",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "happy",
+        "zh": "开心",
+        "csvName": "happy",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "light smile",
+        "zh": "浅笑",
+        "csvName": "light_smile",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "surprised",
+        "zh": "惊讶",
+        "csvName": "surprised",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "happy birthday",
+        "zh": "生日快乐",
+        "csvName": "happy_birthday",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "angry",
+        "zh": "愤怒",
+        "csvName": "angry",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "serious",
+        "zh": "严肃",
+        "csvName": "serious",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "pout",
+        "zh": "嘟嘴",
+        "csvName": "pout",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "smirk",
+        "zh": "得意笑",
+        "csvName": "smirk",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "smug",
+        "zh": "得意",
+        "csvName": "smug",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "light frown",
+        "zh": "微皱眉",
+        "csvName": "light_frown",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "evil smile",
+        "zh": "邪恶的笑",
+        "csvName": "evil_smile",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "laughing",
+        "zh": "大笑",
+        "csvName": "laughing",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "happy new year",
+        "zh": "新年快乐",
+        "csvName": "happy_new_year",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "annoyed",
+        "zh": "恼火",
+        "csvName": "annoyed",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "nervous",
+        "zh": "紧张",
+        "csvName": "nervous",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "sad",
+        "zh": "悲伤",
+        "csvName": "sad",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "shy",
+        "zh": "害羞",
+        "csvName": "shy",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "yawning",
+        "zh": "打哈欠",
+        "csvName": "yawning",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "sleepy",
+        "zh": "困倦",
+        "csvName": "sleepy",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "nervous smile",
+        "zh": "紧张的笑",
+        "csvName": "nervous_smile",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "evil grin",
+        "zh": "狞笑",
+        "csvName": "evil_grin",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "thinking",
+        "zh": "思考",
+        "csvName": "thinking",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "worried",
+        "zh": "忧虑",
+        "csvName": "worried",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "confused",
+        "zh": "困惑",
+        "csvName": "confused",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "crazy smile",
+        "zh": "狂气笑容",
+        "csvName": "crazy_smile",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "false smile",
+        "zh": "假笑",
+        "csvName": "false_smile",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "excited",
+        "zh": "兴奋",
+        "csvName": "excited",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "determined",
+        "zh": "坚毅",
+        "csvName": "determined",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "bored",
+        "zh": "无聊",
+        "csvName": "bored",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "happy aura",
+        "zh": "快乐气场",
+        "csvName": "happy_aura",
+        "csvCategory": 0,
+        "collection": "expression"
+      },
+      {
+        "en": "simple background",
+        "zh": "简单背景",
+        "csvName": "simple_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "white background",
+        "zh": "白色背景",
+        "csvName": "white_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "outdoors",
+        "zh": "户外",
+        "csvName": "outdoors",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "indoors",
+        "zh": "室内",
+        "csvName": "indoors",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "grey background",
+        "zh": "灰色背景",
+        "csvName": "grey_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "blue background",
+        "zh": "蓝色背景",
+        "csvName": "blue_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "gradient background",
+        "zh": "渐变背景",
+        "csvName": "gradient_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "window",
+        "zh": "窗户",
+        "csvName": "window",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "transparent background",
+        "zh": "透明背景",
+        "csvName": "transparent_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "pink background",
+        "zh": "粉色背景",
+        "csvName": "pink_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "black background",
+        "zh": "黑色背景",
+        "csvName": "black_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "yellow background",
+        "zh": "黄色背景",
+        "csvName": "yellow_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "red background",
+        "zh": "红色背景",
+        "csvName": "red_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "building",
+        "zh": "建筑物",
+        "csvName": "building",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "purple background",
+        "zh": "紫色背景",
+        "csvName": "purple_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "green background",
+        "zh": "绿色背景",
+        "csvName": "green_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "two-tone background",
+        "zh": "双色背景",
+        "csvName": "two-tone_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "brown background",
+        "zh": "棕色背景",
+        "csvName": "brown_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "orange background",
+        "zh": "橙色背景",
+        "csvName": "orange_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "stairs",
+        "zh": "楼梯",
+        "csvName": "stairs",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "city",
+        "zh": "城市",
+        "csvName": "city",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "palm tree",
+        "zh": "棕榈树",
+        "csvName": "palm_tree",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "floral background",
+        "zh": "花卉背景",
+        "csvName": "floral_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "door",
+        "zh": "门",
+        "csvName": "door",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "classroom",
+        "zh": "教室",
+        "csvName": "classroom",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "school desk",
+        "zh": "课桌",
+        "csvName": "school_desk",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "space",
+        "zh": "太空",
+        "csvName": "space",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "road",
+        "zh": "道路",
+        "csvName": "road",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "polka dot background",
+        "zh": "波点背景",
+        "csvName": "polka_dot_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "field",
+        "zh": "田野",
+        "csvName": "field",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "bedroom",
+        "zh": "卧室",
+        "csvName": "bedroom",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "aqua background",
+        "zh": "水色背景",
+        "csvName": "aqua_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "grid background",
+        "zh": "网格背景",
+        "csvName": "grid_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "striped background",
+        "zh": "条纹背景",
+        "csvName": "striped_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "dark background",
+        "zh": "暗色背景",
+        "csvName": "dark_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "torii",
+        "zh": "鸟居",
+        "csvName": "torii",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "christmas tree",
+        "zh": "圣诞树",
+        "csvName": "christmas_tree",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "ruins",
+        "zh": "废墟",
+        "csvName": "ruins",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "planet",
+        "zh": "行星",
+        "csvName": "planet",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "bare tree",
+        "zh": "枯树",
+        "csvName": "bare_tree",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "bamboo",
+        "zh": "竹子",
+        "csvName": "bamboo",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "greyscale with colored background",
+        "zh": "灰度主体彩色背景",
+        "csvName": "greyscale_with_colored_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "checkered background",
+        "zh": "棋盘格背景",
+        "csvName": "checkered_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "multicolored background",
+        "zh": "多色背景",
+        "csvName": "multicolored_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "street",
+        "zh": "街道",
+        "csvName": "street",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "skyscraper",
+        "zh": "摩天大楼",
+        "csvName": "skyscraper",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "school chair",
+        "zh": "学校课椅",
+        "csvName": "school_chair",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "on grass",
+        "zh": "草地上",
+        "csvName": "on_grass",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "star symbol background",
+        "zh": "星星符号背景",
+        "csvName": "star_symbol_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "waves",
+        "zh": "波浪",
+        "csvName": "waves",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "abstract background",
+        "zh": "抽象背景",
+        "csvName": "abstract_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "castle",
+        "zh": "城堡",
+        "csvName": "castle",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "kitchen",
+        "zh": "厨房",
+        "csvName": "kitchen",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "stage",
+        "zh": "舞台",
+        "csvName": "stage",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "open door",
+        "zh": "开着的门",
+        "csvName": "open_door",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "heart background",
+        "zh": "心形背景",
+        "csvName": "heart_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "road sign",
+        "zh": "交通标志",
+        "csvName": "road_sign",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "halftone background",
+        "zh": "网点背景",
+        "csvName": "halftone_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "school",
+        "zh": "学校",
+        "csvName": "school",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "argyle background",
+        "zh": "菱格纹背景",
+        "csvName": "argyle_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "text background",
+        "zh": "文字背景",
+        "csvName": "text_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "library",
+        "zh": "图书馆",
+        "csvName": "library",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "rooftop",
+        "zh": "屋顶",
+        "csvName": "rooftop",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "city lights",
+        "zh": "城市灯光",
+        "csvName": "city_lights",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "sparkle background",
+        "zh": "闪耀背景",
+        "csvName": "sparkle_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "hallway",
+        "zh": "走廊",
+        "csvName": "hallway",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "shrine",
+        "zh": "神社",
+        "csvName": "shrine",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "school emblem",
+        "zh": "校徽",
+        "csvName": "school_emblem",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "hill",
+        "zh": "山丘",
+        "csvName": "hill",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "beach towel",
+        "zh": "沙滩巾",
+        "csvName": "beach_towel",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "restaurant",
+        "zh": "餐厅",
+        "csvName": "restaurant",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "church",
+        "zh": "教堂",
+        "csvName": "church",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "space helmet",
+        "zh": "宇航头盔",
+        "csvName": "space_helmet",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "in tree",
+        "zh": "树上",
+        "csvName": "in_tree",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "patterned background",
+        "zh": "花纹背景",
+        "csvName": "patterned_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "cliff",
+        "zh": "悬崖",
+        "csvName": "cliff",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "balcony",
+        "zh": "阳台",
+        "csvName": "balcony",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "town",
+        "zh": "城镇",
+        "csvName": "town",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "bamboo forest",
+        "zh": "竹林",
+        "csvName": "bamboo_forest",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "cyberpunk",
+        "zh": "赛博朋克",
+        "csvName": "cyberpunk",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "cafe",
+        "zh": "咖啡馆",
+        "csvName": "cafe",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "alley",
+        "zh": "小巷",
+        "csvName": "alley",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "plaid background",
+        "zh": "格子背景",
+        "csvName": "plaid_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "starry sky background",
+        "zh": "星空背景",
+        "csvName": "starry_sky_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "window blinds",
+        "zh": "百叶窗",
+        "csvName": "window_blinds",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "3d background",
+        "zh": "3D背景",
+        "csvName": "3d_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "park bench",
+        "zh": "公园长椅",
+        "csvName": "park_bench",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "opening door",
+        "zh": "开门中",
+        "csvName": "opening_door",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "crosswalk",
+        "zh": "人行横道",
+        "csvName": "crosswalk",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "concert",
+        "zh": "演唱会",
+        "csvName": "concert",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "open window",
+        "zh": "开着的窗户",
+        "csvName": "open_window",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "pine tree",
+        "zh": "松树",
+        "csvName": "pine_tree",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "vertical-striped background",
+        "zh": "竖条纹背景",
+        "csvName": "vertical-striped_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "against tree",
+        "zh": "靠树",
+        "csvName": "against_tree",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "diagonal-striped background",
+        "zh": "斜条纹背景",
+        "csvName": "diagonal-striped_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "sunburst background",
+        "zh": "放射状背景",
+        "csvName": "sunburst_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "tree stump",
+        "zh": "树桩",
+        "csvName": "tree_stump",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "ferris wheel",
+        "zh": "摩天轮",
+        "csvName": "ferris_wheel",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "sidewalk",
+        "zh": "人行道",
+        "csvName": "sidewalk",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "paw print background",
+        "zh": "爪印背景",
+        "csvName": "paw_print_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "colorful background",
+        "zh": "彩色背景",
+        "csvName": "colorful_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "school briefcase",
+        "zh": "学生公文包",
+        "csvName": "school_briefcase",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "round window",
+        "zh": "圆窗",
+        "csvName": "round_window",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "bamboo steamer",
+        "zh": "蒸笼",
+        "csvName": "bamboo_steamer",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "aquarium",
+        "zh": "水族馆",
+        "csvName": "aquarium",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "dotted background",
+        "zh": "点状背景",
+        "csvName": "dotted_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "bamboo broom",
+        "zh": "竹扫帚",
+        "csvName": "bamboo_broom",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "under tree",
+        "zh": "树下",
+        "csvName": "under_tree",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "steampunk",
+        "zh": "蒸汽朋克",
+        "csvName": "steampunk",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "galaxy",
+        "zh": "星系",
+        "csvName": "galaxy",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "stone stairs",
+        "zh": "石阶",
+        "csvName": "stone_stairs",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "monochrome background",
+        "zh": "单色背景",
+        "csvName": "monochrome_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "wheat field",
+        "zh": "麦田",
+        "csvName": "wheat_field",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "floating island",
+        "zh": "浮空岛",
+        "csvName": "floating_island",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "sand castle",
+        "zh": "沙堡",
+        "csvName": "sand_castle",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "running track",
+        "zh": "塑胶跑道",
+        "csvName": "running_track",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "windowsill",
+        "zh": "窗台",
+        "csvName": "windowsill",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "meadow",
+        "zh": "草甸",
+        "csvName": "meadow",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "broken window",
+        "zh": "破损的窗户",
+        "csvName": "broken_window",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "food-themed background",
+        "zh": "食物主题背景",
+        "csvName": "food-themed_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "milky way",
+        "zh": "银河",
+        "csvName": "milky_way",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "snowflake background",
+        "zh": "雪花背景",
+        "csvName": "snowflake_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "flag background",
+        "zh": "旗帜背景",
+        "csvName": "flag_background",
+        "csvCategory": 0,
+        "collection": "environment"
+      },
+      {
+        "en": "sky",
+        "zh": "天空",
+        "csvName": "sky",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "blue sky",
+        "zh": "蓝天",
+        "csvName": "blue_sky",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "star (sky)",
+        "zh": "星星",
+        "csvName": "star_(sky)",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "snowing",
+        "zh": "降雪",
+        "csvName": "snowing",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "autumn leaves",
+        "zh": "秋叶",
+        "csvName": "autumn_leaves",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "snowflakes",
+        "zh": "雪花",
+        "csvName": "snowflakes",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "winter",
+        "zh": "冬季",
+        "csvName": "winter",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "summer",
+        "zh": "夏天",
+        "csvName": "summer",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "lightning bolt symbol",
+        "zh": "闪电符号",
+        "csvName": "lightning_bolt_symbol",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "gradient sky",
+        "zh": "渐变色天空",
+        "csvName": "gradient_sky",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "autumn",
+        "zh": "秋季",
+        "csvName": "autumn",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "orange sky",
+        "zh": "橙色天空",
+        "csvName": "orange_sky",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "grey sky",
+        "zh": "灰色的天空",
+        "csvName": "grey_sky",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "fog",
+        "zh": "雾",
+        "csvName": "fog",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "purple sky",
+        "zh": "紫色天空",
+        "csvName": "purple_sky",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "cumulonimbus cloud",
+        "zh": "积雨云",
+        "csvName": "cumulonimbus_cloud",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "red sky",
+        "zh": "红色天空",
+        "csvName": "red_sky",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "wind chime",
+        "zh": "风铃",
+        "csvName": "wind_chime",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "yellow sky",
+        "zh": "黄色天空",
+        "csvName": "yellow_sky",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "pink sky",
+        "zh": "粉色天空",
+        "csvName": "pink_sky",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "rainbow gradient",
+        "zh": "彩虹渐变",
+        "csvName": "rainbow_gradient",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "black sky",
+        "zh": "黑色天空",
+        "csvName": "black_sky",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "clear sky",
+        "zh": "晴空",
+        "csvName": "clear_sky",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "summer festival",
+        "zh": "夏日祭",
+        "csvName": "summer_festival",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "colorful clouds",
+        "zh": "彩云",
+        "csvName": "colorful_clouds",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "white sky",
+        "zh": "白色天空",
+        "csvName": "white_sky",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "above clouds",
+        "zh": "云端之上",
+        "csvName": "above_clouds",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "storm",
+        "zh": "风暴",
+        "csvName": "storm",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "meteor shower",
+        "zh": "流星雨",
+        "csvName": "meteor_shower",
+        "csvCategory": 0,
+        "collection": "weather"
+      },
+      {
+        "en": "sunlight",
+        "zh": "阳光",
+        "csvName": "sunlight",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "dappled sunlight",
+        "zh": "斑驳阳光",
+        "csvName": "dappled_sunlight",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "golden hour",
+        "zh": "黄金时刻",
+        "csvName": "golden_hour",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "dusk",
+        "zh": "黄昏",
+        "csvName": "dusk",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "evening",
+        "zh": "傍晚",
+        "csvName": "evening",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "night",
+        "zh": "夜晚",
+        "csvName": "night",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "moonlight",
+        "zh": "月光",
+        "csvName": "moonlight",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "spotlight",
+        "zh": "聚光灯",
+        "csvName": "spotlight",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "stage lights",
+        "zh": "舞台灯光",
+        "csvName": "stage_lights",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "candlelight",
+        "zh": "烛光",
+        "csvName": "candlelight",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "high contrast",
+        "zh": "高对比度",
+        "csvName": "high_contrast",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "glowing",
+        "zh": "发光",
+        "csvName": "glowing",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "lens flare",
+        "zh": "镜头光晕",
+        "csvName": "lens_flare",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "light rays",
+        "zh": "光束",
+        "csvName": "light_rays",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "drop shadow",
+        "zh": "投影",
+        "csvName": "drop_shadow",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "glowing eye",
+        "zh": "单眼发光",
+        "csvName": "glowing_eye",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "light",
+        "zh": "光",
+        "csvName": "light",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "ceiling light",
+        "zh": "吸顶灯",
+        "csvName": "ceiling_light",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "light trail",
+        "zh": "光轨",
+        "csvName": "light_trail",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "light bulb",
+        "zh": "灯泡",
+        "csvName": "light_bulb",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "neon trim",
+        "zh": "霓虹饰边",
+        "csvName": "neon_trim",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "darkness",
+        "zh": "黑暗",
+        "csvName": "darkness",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "window shadow",
+        "zh": "窗影",
+        "csvName": "window_shadow",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "tree shade",
+        "zh": "树荫",
+        "csvName": "tree_shade",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "traffic light",
+        "zh": "红绿灯",
+        "csvName": "traffic_light",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "glowing tattoo",
+        "zh": "发光纹身",
+        "csvName": "glowing_tattoo",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "hanging light",
+        "zh": "吊灯",
+        "csvName": "hanging_light",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "night vision device",
+        "zh": "夜视仪",
+        "csvName": "night_vision_device",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "different shadow",
+        "zh": "异样影子",
+        "csvName": "different_shadow",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "dim lighting",
+        "zh": "昏暗光线",
+        "csvName": "dim_lighting",
+        "csvCategory": 0,
+        "collection": "lighting"
+      },
+      {
+        "en": "light particles",
+        "zh": "光粒子",
+        "csvName": "light_particles",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "falling leaves",
+        "zh": "落叶",
+        "csvName": "falling_leaves",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "soap bubbles",
+        "zh": "肥皂泡",
+        "csvName": "soap_bubbles",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "magic circle",
+        "zh": "魔法阵",
+        "csvName": "magic_circle",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "sparks",
+        "zh": "火花",
+        "csvName": "sparks",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "embers",
+        "zh": "余烬",
+        "csvName": "embers",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "water drop",
+        "zh": "水滴",
+        "csvName": "water_drop",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "lightning",
+        "zh": "闪电",
+        "csvName": "lightning",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "steam",
+        "zh": "蒸汽",
+        "csvName": "steam",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "speed lines",
+        "zh": "速度线",
+        "csvName": "speed_lines",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "aurora",
+        "zh": "极光",
+        "csvName": "aurora",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "petals",
+        "zh": "花瓣",
+        "csvName": "petals",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "blue fire",
+        "zh": "蓝火",
+        "csvName": "blue_fire",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "white feathers",
+        "zh": "白羽毛",
+        "csvName": "white_feathers",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "pink petals",
+        "zh": "粉色花瓣",
+        "csvName": "pink_petals",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "black feathers",
+        "zh": "黑羽毛",
+        "csvName": "black_feathers",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "ice cube",
+        "zh": "冰块",
+        "csvName": "ice_cube",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "shaved ice",
+        "zh": "刨冰",
+        "csvName": "shaved_ice",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "red petals",
+        "zh": "红色花瓣",
+        "csvName": "red_petals",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "yellow feathers",
+        "zh": "黄色羽毛",
+        "csvName": "yellow_feathers",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "smoke trail",
+        "zh": "烟雾拖尾",
+        "csvName": "smoke_trail",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "purple fire",
+        "zh": "紫火",
+        "csvName": "purple_fire",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "energy ball",
+        "zh": "能量球",
+        "csvName": "energy_ball",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "blue feathers",
+        "zh": "蓝色羽毛",
+        "csvName": "blue_feathers",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "dark aura",
+        "zh": "暗黑气场",
+        "csvName": "dark_aura",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "sparkling aura",
+        "zh": "闪烁光环",
+        "csvName": "sparkling_aura",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "breathing fire",
+        "zh": "吐火",
+        "csvName": "breathing_fire",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "loving aura",
+        "zh": "爱心气场",
+        "csvName": "loving_aura",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "energy drink",
+        "zh": "能量饮料",
+        "csvName": "energy_drink",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "red feathers",
+        "zh": "红羽毛",
+        "csvName": "red_feathers",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "ice skates",
+        "zh": "冰鞋",
+        "csvName": "ice_skates",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "petals on liquid",
+        "zh": "水面花瓣",
+        "csvName": "petals_on_liquid",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "energy beam",
+        "zh": "能量光束",
+        "csvName": "energy_beam",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "blowing bubbles",
+        "zh": "吹泡泡",
+        "csvName": "blowing_bubbles",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "green feathers",
+        "zh": "绿色羽毛",
+        "csvName": "green_feathers",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "blue petals",
+        "zh": "蓝色花瓣",
+        "csvName": "blue_petals",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "white petals",
+        "zh": "白色花瓣",
+        "csvName": "white_petals",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "head steam",
+        "zh": "头顶冒蒸汽",
+        "csvName": "head_steam",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "glitter",
+        "zh": "闪粉",
+        "csvName": "glitter",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "yellow petals",
+        "zh": "黄色花瓣",
+        "csvName": "yellow_petals",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "green fire",
+        "zh": "绿火",
+        "csvName": "green_fire",
+        "csvCategory": 0,
+        "collection": "effects"
+      },
+      {
+        "en": "from behind",
+        "zh": "背面视角",
+        "csvName": "from_behind",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "pov",
+        "zh": "第一人称视角",
+        "csvName": "pov",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "silhouette",
+        "zh": "剪影",
+        "csvName": "silhouette",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "reflection",
+        "zh": "倒影",
+        "csvName": "reflection",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "solo focus",
+        "zh": "单人焦点",
+        "csvName": "solo_focus",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "pov hands",
+        "zh": "第一视角手部",
+        "csvName": "pov_hands",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "upside-down",
+        "zh": "上下颠倒",
+        "csvName": "upside-down",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "female pov",
+        "zh": "女性视角",
+        "csvName": "female_pov",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "lower body",
+        "zh": "下半身",
+        "csvName": "lower_body",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "reflection focus",
+        "zh": "反射聚焦",
+        "csvName": "reflection_focus",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "different reflection",
+        "zh": "异象镜像",
+        "csvName": "different_reflection",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "pov doorway",
+        "zh": "门口视角",
+        "csvName": "pov_doorway",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "pov across table",
+        "zh": "隔桌视点",
+        "csvName": "pov_across_table",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "rotational symmetry",
+        "zh": "旋转对称",
+        "csvName": "rotational_symmetry",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "portrait (object)",
+        "zh": "肖像画（物体）",
+        "csvName": "portrait_(object)",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "eye reflection",
+        "zh": "瞳孔倒影",
+        "csvName": "eye_reflection",
+        "csvCategory": 0,
+        "collection": "composition"
+      },
+      {
+        "en": "blurry foreground",
+        "zh": "前景虚化",
+        "csvName": "blurry_foreground",
+        "csvCategory": 0,
+        "collection": "camera"
+      },
+      {
+        "en": "soft focus",
+        "zh": "柔焦",
+        "csvName": "soft_focus",
+        "csvCategory": 0,
+        "collection": "camera"
+      },
+      {
+        "en": "fisheye",
+        "zh": "鱼眼镜头",
+        "csvName": "fisheye",
+        "csvCategory": 0,
+        "collection": "camera"
+      },
+      {
+        "en": "motion blur",
+        "zh": "动态模糊",
+        "csvName": "motion_blur",
+        "csvCategory": 0,
+        "collection": "camera"
+      },
+      {
+        "en": "film grain",
+        "zh": "胶片颗粒",
+        "csvName": "film_grain",
+        "csvCategory": 0,
+        "collection": "camera"
+      },
+      {
+        "en": "bloom",
+        "zh": "泛光",
+        "csvName": "bloom",
+        "csvCategory": 0,
+        "collection": "camera"
+      },
+      {
+        "en": "warm colors",
+        "zh": "暖色调",
+        "csvName": "warm_colors",
+        "csvCategory": 0,
+        "collection": "camera"
+      },
+      {
+        "en": "cool colors",
+        "zh": "冷色调",
+        "csvName": "cool_colors",
+        "csvCategory": 0,
+        "collection": "camera"
+      },
+      {
+        "en": "multiple monochrome",
+        "zh": "多色单色画",
+        "csvName": "multiple_monochrome",
+        "csvCategory": 0,
+        "collection": "camera"
       }
-    ]
+    ],
+    "v0_1_1_selection": {
+      "added": 940,
+      "criterion": "Unique exact normalized bilingual pair present in the former Lite test seed and in upstream tags.csv category 0; scoped to ordinary visual collections and reviewed exclusions. Uses upstream names and Chinese text, not the test file."
+    }
   },
   "twri": {
     "commit": "51068179927f79dce14f38c6b1984390ab242be2",
