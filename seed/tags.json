@@ -59,6 +59,498 @@
         {
           "en": "workshop",
           "zh": "工作室"
+        },
+        {
+          "en": "simple background",
+          "zh": "简单背景"
+        },
+        {
+          "en": "white background",
+          "zh": "白色背景"
+        },
+        {
+          "en": "outdoors",
+          "zh": "户外"
+        },
+        {
+          "en": "indoors",
+          "zh": "室内"
+        },
+        {
+          "en": "grey background",
+          "zh": "灰色背景"
+        },
+        {
+          "en": "blue background",
+          "zh": "蓝色背景"
+        },
+        {
+          "en": "gradient background",
+          "zh": "渐变背景"
+        },
+        {
+          "en": "window",
+          "zh": "窗户"
+        },
+        {
+          "en": "transparent background",
+          "zh": "透明背景"
+        },
+        {
+          "en": "pink background",
+          "zh": "粉色背景"
+        },
+        {
+          "en": "black background",
+          "zh": "黑色背景"
+        },
+        {
+          "en": "yellow background",
+          "zh": "黄色背景"
+        },
+        {
+          "en": "red background",
+          "zh": "红色背景"
+        },
+        {
+          "en": "building",
+          "zh": "建筑物"
+        },
+        {
+          "en": "purple background",
+          "zh": "紫色背景"
+        },
+        {
+          "en": "green background",
+          "zh": "绿色背景"
+        },
+        {
+          "en": "two-tone background",
+          "zh": "双色背景"
+        },
+        {
+          "en": "brown background",
+          "zh": "棕色背景"
+        },
+        {
+          "en": "orange background",
+          "zh": "橙色背景"
+        },
+        {
+          "en": "stairs",
+          "zh": "楼梯"
+        },
+        {
+          "en": "city",
+          "zh": "城市"
+        },
+        {
+          "en": "palm tree",
+          "zh": "棕榈树"
+        },
+        {
+          "en": "floral background",
+          "zh": "花卉背景"
+        },
+        {
+          "en": "door",
+          "zh": "门"
+        },
+        {
+          "en": "classroom",
+          "zh": "教室"
+        },
+        {
+          "en": "school desk",
+          "zh": "课桌"
+        },
+        {
+          "en": "space",
+          "zh": "太空"
+        },
+        {
+          "en": "road",
+          "zh": "道路"
+        },
+        {
+          "en": "polka dot background",
+          "zh": "波点背景"
+        },
+        {
+          "en": "field",
+          "zh": "田野"
+        },
+        {
+          "en": "bedroom",
+          "zh": "卧室"
+        },
+        {
+          "en": "aqua background",
+          "zh": "水色背景"
+        },
+        {
+          "en": "grid background",
+          "zh": "网格背景"
+        },
+        {
+          "en": "striped background",
+          "zh": "条纹背景"
+        },
+        {
+          "en": "dark background",
+          "zh": "暗色背景"
+        },
+        {
+          "en": "torii",
+          "zh": "鸟居"
+        },
+        {
+          "en": "christmas tree",
+          "zh": "圣诞树"
+        },
+        {
+          "en": "ruins",
+          "zh": "废墟"
+        },
+        {
+          "en": "planet",
+          "zh": "行星"
+        },
+        {
+          "en": "bare tree",
+          "zh": "枯树"
+        },
+        {
+          "en": "bamboo",
+          "zh": "竹子"
+        },
+        {
+          "en": "greyscale with colored background",
+          "zh": "灰度主体彩色背景"
+        },
+        {
+          "en": "checkered background",
+          "zh": "棋盘格背景"
+        },
+        {
+          "en": "multicolored background",
+          "zh": "多色背景"
+        },
+        {
+          "en": "street",
+          "zh": "街道"
+        },
+        {
+          "en": "skyscraper",
+          "zh": "摩天大楼"
+        },
+        {
+          "en": "school chair",
+          "zh": "学校课椅"
+        },
+        {
+          "en": "on grass",
+          "zh": "草地上"
+        },
+        {
+          "en": "star symbol background",
+          "zh": "星星符号背景"
+        },
+        {
+          "en": "waves",
+          "zh": "波浪"
+        },
+        {
+          "en": "abstract background",
+          "zh": "抽象背景"
+        },
+        {
+          "en": "castle",
+          "zh": "城堡"
+        },
+        {
+          "en": "kitchen",
+          "zh": "厨房"
+        },
+        {
+          "en": "stage",
+          "zh": "舞台"
+        },
+        {
+          "en": "open door",
+          "zh": "开着的门"
+        },
+        {
+          "en": "heart background",
+          "zh": "心形背景"
+        },
+        {
+          "en": "road sign",
+          "zh": "交通标志"
+        },
+        {
+          "en": "halftone background",
+          "zh": "网点背景"
+        },
+        {
+          "en": "school",
+          "zh": "学校"
+        },
+        {
+          "en": "argyle background",
+          "zh": "菱格纹背景"
+        },
+        {
+          "en": "text background",
+          "zh": "文字背景"
+        },
+        {
+          "en": "library",
+          "zh": "图书馆"
+        },
+        {
+          "en": "rooftop",
+          "zh": "屋顶"
+        },
+        {
+          "en": "city lights",
+          "zh": "城市灯光"
+        },
+        {
+          "en": "sparkle background",
+          "zh": "闪耀背景"
+        },
+        {
+          "en": "hallway",
+          "zh": "走廊"
+        },
+        {
+          "en": "shrine",
+          "zh": "神社"
+        },
+        {
+          "en": "school emblem",
+          "zh": "校徽"
+        },
+        {
+          "en": "hill",
+          "zh": "山丘"
+        },
+        {
+          "en": "beach towel",
+          "zh": "沙滩巾"
+        },
+        {
+          "en": "restaurant",
+          "zh": "餐厅"
+        },
+        {
+          "en": "church",
+          "zh": "教堂"
+        },
+        {
+          "en": "space helmet",
+          "zh": "宇航头盔"
+        },
+        {
+          "en": "in tree",
+          "zh": "树上"
+        },
+        {
+          "en": "patterned background",
+          "zh": "花纹背景"
+        },
+        {
+          "en": "cliff",
+          "zh": "悬崖"
+        },
+        {
+          "en": "balcony",
+          "zh": "阳台"
+        },
+        {
+          "en": "town",
+          "zh": "城镇"
+        },
+        {
+          "en": "bamboo forest",
+          "zh": "竹林"
+        },
+        {
+          "en": "cyberpunk",
+          "zh": "赛博朋克"
+        },
+        {
+          "en": "cafe",
+          "zh": "咖啡馆"
+        },
+        {
+          "en": "alley",
+          "zh": "小巷"
+        },
+        {
+          "en": "plaid background",
+          "zh": "格子背景"
+        },
+        {
+          "en": "starry sky background",
+          "zh": "星空背景"
+        },
+        {
+          "en": "window blinds",
+          "zh": "百叶窗"
+        },
+        {
+          "en": "3d background",
+          "zh": "3D背景"
+        },
+        {
+          "en": "park bench",
+          "zh": "公园长椅"
+        },
+        {
+          "en": "opening door",
+          "zh": "开门中"
+        },
+        {
+          "en": "crosswalk",
+          "zh": "人行横道"
+        },
+        {
+          "en": "concert",
+          "zh": "演唱会"
+        },
+        {
+          "en": "open window",
+          "zh": "开着的窗户"
+        },
+        {
+          "en": "pine tree",
+          "zh": "松树"
+        },
+        {
+          "en": "vertical-striped background",
+          "zh": "竖条纹背景"
+        },
+        {
+          "en": "against tree",
+          "zh": "靠树"
+        },
+        {
+          "en": "diagonal-striped background",
+          "zh": "斜条纹背景"
+        },
+        {
+          "en": "sunburst background",
+          "zh": "放射状背景"
+        },
+        {
+          "en": "tree stump",
+          "zh": "树桩"
+        },
+        {
+          "en": "ferris wheel",
+          "zh": "摩天轮"
+        },
+        {
+          "en": "sidewalk",
+          "zh": "人行道"
+        },
+        {
+          "en": "paw print background",
+          "zh": "爪印背景"
+        },
+        {
+          "en": "colorful background",
+          "zh": "彩色背景"
+        },
+        {
+          "en": "school briefcase",
+          "zh": "学生公文包"
+        },
+        {
+          "en": "round window",
+          "zh": "圆窗"
+        },
+        {
+          "en": "bamboo steamer",
+          "zh": "蒸笼"
+        },
+        {
+          "en": "aquarium",
+          "zh": "水族馆"
+        },
+        {
+          "en": "dotted background",
+          "zh": "点状背景"
+        },
+        {
+          "en": "bamboo broom",
+          "zh": "竹扫帚"
+        },
+        {
+          "en": "under tree",
+          "zh": "树下"
+        },
+        {
+          "en": "steampunk",
+          "zh": "蒸汽朋克"
+        },
+        {
+          "en": "galaxy",
+          "zh": "星系"
+        },
+        {
+          "en": "stone stairs",
+          "zh": "石阶"
+        },
+        {
+          "en": "monochrome background",
+          "zh": "单色背景"
+        },
+        {
+          "en": "wheat field",
+          "zh": "麦田"
+        },
+        {
+          "en": "floating island",
+          "zh": "浮空岛"
+        },
+        {
+          "en": "sand castle",
+          "zh": "沙堡"
+        },
+        {
+          "en": "running track",
+          "zh": "塑胶跑道"
+        },
+        {
+          "en": "windowsill",
+          "zh": "窗台"
+        },
+        {
+          "en": "meadow",
+          "zh": "草甸"
+        },
+        {
+          "en": "broken window",
+          "zh": "破损的窗户"
+        },
+        {
+          "en": "food-themed background",
+          "zh": "食物主题背景"
+        },
+        {
+          "en": "milky way",
+          "zh": "银河"
+        },
+        {
+          "en": "snowflake background",
+          "zh": "雪花背景"
+        },
+        {
+          "en": "flag background",
+          "zh": "旗帜背景"
         }
       ]
     },
@@ -90,6 +582,70 @@
         {
           "en": "eye level",
           "zh": "平视"
+        },
+        {
+          "en": "from behind",
+          "zh": "背面视角"
+        },
+        {
+          "en": "pov",
+          "zh": "第一人称视角"
+        },
+        {
+          "en": "silhouette",
+          "zh": "剪影"
+        },
+        {
+          "en": "reflection",
+          "zh": "倒影"
+        },
+        {
+          "en": "solo focus",
+          "zh": "单人焦点"
+        },
+        {
+          "en": "pov hands",
+          "zh": "第一视角手部"
+        },
+        {
+          "en": "upside-down",
+          "zh": "上下颠倒"
+        },
+        {
+          "en": "female pov",
+          "zh": "女性视角"
+        },
+        {
+          "en": "lower body",
+          "zh": "下半身"
+        },
+        {
+          "en": "reflection focus",
+          "zh": "反射聚焦"
+        },
+        {
+          "en": "different reflection",
+          "zh": "异象镜像"
+        },
+        {
+          "en": "pov doorway",
+          "zh": "门口视角"
+        },
+        {
+          "en": "pov across table",
+          "zh": "隔桌视点"
+        },
+        {
+          "en": "rotational symmetry",
+          "zh": "旋转对称"
+        },
+        {
+          "en": "portrait (object)",
+          "zh": "肖像画（物体）"
+        },
+        {
+          "en": "eye reflection",
+          "zh": "瞳孔倒影"
         }
       ]
     },
@@ -152,6 +708,126 @@
         {
           "en": "backlighting",
           "zh": "逆光"
+        },
+        {
+          "en": "sunlight",
+          "zh": "阳光"
+        },
+        {
+          "en": "dappled sunlight",
+          "zh": "斑驳阳光"
+        },
+        {
+          "en": "golden hour",
+          "zh": "黄金时刻"
+        },
+        {
+          "en": "dusk",
+          "zh": "黄昏"
+        },
+        {
+          "en": "evening",
+          "zh": "傍晚"
+        },
+        {
+          "en": "night",
+          "zh": "夜晚"
+        },
+        {
+          "en": "moonlight",
+          "zh": "月光"
+        },
+        {
+          "en": "spotlight",
+          "zh": "聚光灯"
+        },
+        {
+          "en": "stage lights",
+          "zh": "舞台灯光"
+        },
+        {
+          "en": "candlelight",
+          "zh": "烛光"
+        },
+        {
+          "en": "high contrast",
+          "zh": "高对比度"
+        },
+        {
+          "en": "glowing",
+          "zh": "发光"
+        },
+        {
+          "en": "lens flare",
+          "zh": "镜头光晕"
+        },
+        {
+          "en": "light rays",
+          "zh": "光束"
+        },
+        {
+          "en": "drop shadow",
+          "zh": "投影"
+        },
+        {
+          "en": "glowing eye",
+          "zh": "单眼发光"
+        },
+        {
+          "en": "light",
+          "zh": "光"
+        },
+        {
+          "en": "ceiling light",
+          "zh": "吸顶灯"
+        },
+        {
+          "en": "light trail",
+          "zh": "光轨"
+        },
+        {
+          "en": "light bulb",
+          "zh": "灯泡"
+        },
+        {
+          "en": "neon trim",
+          "zh": "霓虹饰边"
+        },
+        {
+          "en": "darkness",
+          "zh": "黑暗"
+        },
+        {
+          "en": "window shadow",
+          "zh": "窗影"
+        },
+        {
+          "en": "tree shade",
+          "zh": "树荫"
+        },
+        {
+          "en": "traffic light",
+          "zh": "红绿灯"
+        },
+        {
+          "en": "glowing tattoo",
+          "zh": "发光纹身"
+        },
+        {
+          "en": "hanging light",
+          "zh": "吊灯"
+        },
+        {
+          "en": "night vision device",
+          "zh": "夜视仪"
+        },
+        {
+          "en": "different shadow",
+          "zh": "异样影子"
+        },
+        {
+          "en": "dim lighting",
+          "zh": "昏暗光线"
         }
       ]
     },
@@ -183,6 +859,46 @@
         {
           "en": "hand-drawn illustration",
           "zh": "手绘插画"
+        },
+        {
+          "en": "retro artstyle",
+          "zh": "复古画风"
+        },
+        {
+          "en": "1990s (style)",
+          "zh": "90年代风格"
+        },
+        {
+          "en": "monochrome",
+          "zh": "单色"
+        },
+        {
+          "en": "greyscale",
+          "zh": "灰度"
+        },
+        {
+          "en": "chibi only",
+          "zh": "全员Q版"
+        },
+        {
+          "en": "no lineart",
+          "zh": "无线稿"
+        },
+        {
+          "en": "faux traditional media",
+          "zh": "仿手绘风格"
+        },
+        {
+          "en": "faux retro artstyle",
+          "zh": "伪复古画风"
+        },
+        {
+          "en": "art nouveau",
+          "zh": "新艺术运动"
+        },
+        {
+          "en": "thick lineart",
+          "zh": "粗线稿"
         }
       ]
     },
@@ -317,6 +1033,3099 @@
         {
           "en": "garden",
           "zh": "花园"
+        }
+      ]
+    },
+    {
+      "id": "hair",
+      "name": "发型与发色",
+      "icon": "💇",
+      "items": [
+        {
+          "en": "long hair",
+          "zh": "长发"
+        },
+        {
+          "en": "short hair",
+          "zh": "短发"
+        },
+        {
+          "en": "black hair",
+          "zh": "黑发"
+        },
+        {
+          "en": "blonde hair",
+          "zh": "金发"
+        },
+        {
+          "en": "brown hair",
+          "zh": "棕发"
+        },
+        {
+          "en": "hair ornament",
+          "zh": "发饰"
+        },
+        {
+          "en": "hair between eyes",
+          "zh": "发丝垂于眼间"
+        },
+        {
+          "en": "very long hair",
+          "zh": "超长发"
+        },
+        {
+          "en": "twintails",
+          "zh": "双马尾"
+        },
+        {
+          "en": "multicolored hair",
+          "zh": "多色发"
+        },
+        {
+          "en": "blue hair",
+          "zh": "蓝发"
+        },
+        {
+          "en": "pink hair",
+          "zh": "粉发"
+        },
+        {
+          "en": "white hair",
+          "zh": "白发"
+        },
+        {
+          "en": "grey hair",
+          "zh": "灰发"
+        },
+        {
+          "en": "ahoge",
+          "zh": "呆毛"
+        },
+        {
+          "en": "ponytail",
+          "zh": "马尾"
+        },
+        {
+          "en": "sidelocks",
+          "zh": "鬓发"
+        },
+        {
+          "en": "braid",
+          "zh": "辫子"
+        },
+        {
+          "en": "purple hair",
+          "zh": "紫发"
+        },
+        {
+          "en": "hair ribbon",
+          "zh": "发带"
+        },
+        {
+          "en": "hair bow",
+          "zh": "蝴蝶结发饰"
+        },
+        {
+          "en": "red hair",
+          "zh": "红发"
+        },
+        {
+          "en": "medium hair",
+          "zh": "中长发"
+        },
+        {
+          "en": "green hair",
+          "zh": "绿发"
+        },
+        {
+          "en": "streaked hair",
+          "zh": "挑染"
+        },
+        {
+          "en": "blunt bangs",
+          "zh": "齐刘海"
+        },
+        {
+          "en": "two-tone hair",
+          "zh": "双色发"
+        },
+        {
+          "en": "hair flower",
+          "zh": "头花"
+        },
+        {
+          "en": "hair over one eye",
+          "zh": "单眼被头发遮住"
+        },
+        {
+          "en": "hair bun",
+          "zh": "丸子头"
+        },
+        {
+          "en": "orange hair",
+          "zh": "橙发"
+        },
+        {
+          "en": "parted bangs",
+          "zh": "中分刘海"
+        },
+        {
+          "en": "hair intakes",
+          "zh": "进气口发型"
+        },
+        {
+          "en": "twin braids",
+          "zh": "双麻花辫"
+        },
+        {
+          "en": "side ponytail",
+          "zh": "侧马尾"
+        },
+        {
+          "en": "gradient hair",
+          "zh": "渐变色头发"
+        },
+        {
+          "en": "floating hair",
+          "zh": "飘浮发丝"
+        },
+        {
+          "en": "single braid",
+          "zh": "单麻花辫"
+        },
+        {
+          "en": "aqua hair",
+          "zh": "水色头发"
+        },
+        {
+          "en": "double bun",
+          "zh": "双丸子头"
+        },
+        {
+          "en": "facial hair",
+          "zh": "面部毛发"
+        },
+        {
+          "en": "colored inner hair",
+          "zh": "挂耳染"
+        },
+        {
+          "en": "low twintails",
+          "zh": "低双马尾"
+        },
+        {
+          "en": "swept bangs",
+          "zh": "侧分刘海"
+        },
+        {
+          "en": "wavy hair",
+          "zh": "波浪卷发"
+        },
+        {
+          "en": "bob cut",
+          "zh": "波波头"
+        },
+        {
+          "en": "drill hair",
+          "zh": "钻头卷发"
+        },
+        {
+          "en": "high ponytail",
+          "zh": "高马尾"
+        },
+        {
+          "en": "antenna hair",
+          "zh": "触角呆毛"
+        },
+        {
+          "en": "x hair ornament",
+          "zh": "X形发饰"
+        },
+        {
+          "en": "double-parted bangs",
+          "zh": "双分刘海"
+        },
+        {
+          "en": "crossed bangs",
+          "zh": "交叉刘海"
+        },
+        {
+          "en": "spiked hair",
+          "zh": "刺猬头"
+        },
+        {
+          "en": "hair tubes",
+          "zh": "发筒"
+        },
+        {
+          "en": "eyes visible through hair",
+          "zh": "透过头发可见双眼"
+        },
+        {
+          "en": "straight hair",
+          "zh": "直发"
+        },
+        {
+          "en": "single hair bun",
+          "zh": "单发髻"
+        },
+        {
+          "en": "messy hair",
+          "zh": "乱发"
+        },
+        {
+          "en": "side braid",
+          "zh": "单侧发辫"
+        },
+        {
+          "en": "short twintails",
+          "zh": "短双马尾"
+        },
+        {
+          "en": "low ponytail",
+          "zh": "低马尾"
+        },
+        {
+          "en": "hair over shoulder",
+          "zh": "搭肩发"
+        },
+        {
+          "en": "hair rings",
+          "zh": "环形发髻"
+        },
+        {
+          "en": "short hair with long locks",
+          "zh": "短发带长鬓角"
+        },
+        {
+          "en": "hair bobbles",
+          "zh": "球形发圈"
+        },
+        {
+          "en": "low-tied long hair",
+          "zh": "低扎长发"
+        },
+        {
+          "en": "hair scrunchie",
+          "zh": "发圈"
+        },
+        {
+          "en": "hair flaps",
+          "zh": "侧翘发"
+        },
+        {
+          "en": "star hair ornament",
+          "zh": "星星发饰"
+        },
+        {
+          "en": "curtained hair",
+          "zh": "窗帘式刘海"
+        },
+        {
+          "en": "braided ponytail",
+          "zh": "麻花辫马尾"
+        },
+        {
+          "en": "hair behind ear",
+          "zh": "头发别耳后"
+        },
+        {
+          "en": "short ponytail",
+          "zh": "短马尾"
+        },
+        {
+          "en": "asymmetrical bangs",
+          "zh": "不对称刘海"
+        },
+        {
+          "en": "hair spread out",
+          "zh": "头发散开"
+        },
+        {
+          "en": "long bangs",
+          "zh": "长刘海"
+        },
+        {
+          "en": "hand in own hair",
+          "zh": "手插头发"
+        },
+        {
+          "en": "heart hair ornament",
+          "zh": "心形发饰"
+        },
+        {
+          "en": "hair down",
+          "zh": "披发"
+        },
+        {
+          "en": "flipped hair",
+          "zh": "外翘发"
+        },
+        {
+          "en": "very short hair",
+          "zh": "极短发"
+        },
+        {
+          "en": "long sidelocks",
+          "zh": "长鬓发"
+        },
+        {
+          "en": "half up braid",
+          "zh": "半扎编发"
+        },
+        {
+          "en": "butterfly hair ornament",
+          "zh": "蝴蝶发饰"
+        },
+        {
+          "en": "crown braid",
+          "zh": "冠冕发辫"
+        },
+        {
+          "en": "asymmetrical hair",
+          "zh": "不对称发型"
+        },
+        {
+          "en": "eyebrows hidden by hair",
+          "zh": "刘海遮眉"
+        },
+        {
+          "en": "hair tie",
+          "zh": "发绳"
+        },
+        {
+          "en": "hair over eyes",
+          "zh": "遮眼发"
+        },
+        {
+          "en": "hime cut",
+          "zh": "姬发式"
+        },
+        {
+          "en": "hair bell",
+          "zh": "铃铛发饰"
+        },
+        {
+          "en": "absurdly long hair",
+          "zh": "超长发"
+        },
+        {
+          "en": "food-themed hair ornament",
+          "zh": "食物主题发饰"
+        },
+        {
+          "en": "hair stick",
+          "zh": "发簪"
+        },
+        {
+          "en": "adjusting hair",
+          "zh": "整理头发"
+        },
+        {
+          "en": "feather hair ornament",
+          "zh": "羽毛发饰"
+        },
+        {
+          "en": "long hair between eyes",
+          "zh": "长刘海遮眼"
+        },
+        {
+          "en": "low twin braids",
+          "zh": "低双麻花辫"
+        },
+        {
+          "en": "folded ponytail",
+          "zh": "折叠马尾"
+        },
+        {
+          "en": "frilled hair tubes",
+          "zh": "荷叶边发筒"
+        },
+        {
+          "en": "huge ahoge",
+          "zh": "巨型呆毛"
+        },
+        {
+          "en": "hair slicked back",
+          "zh": "大背头"
+        },
+        {
+          "en": "frog hair ornament",
+          "zh": "青蛙发饰"
+        },
+        {
+          "en": "rabbit hair ornament",
+          "zh": "兔子发饰"
+        },
+        {
+          "en": "cone hair bun",
+          "zh": "锥形发髻"
+        },
+        {
+          "en": "leaf hair ornament",
+          "zh": "叶子发饰"
+        },
+        {
+          "en": "wet hair",
+          "zh": "湿发"
+        },
+        {
+          "en": "holding own hair",
+          "zh": "抓着自己的头发"
+        },
+        {
+          "en": "heart ahoge",
+          "zh": "爱心呆毛"
+        },
+        {
+          "en": "cross hair ornament",
+          "zh": "十字发饰"
+        },
+        {
+          "en": "snake hair ornament",
+          "zh": "蛇形发饰"
+        },
+        {
+          "en": "braided bangs",
+          "zh": "编发刘海"
+        },
+        {
+          "en": "multiple hair bows",
+          "zh": "多个蝴蝶结"
+        },
+        {
+          "en": "crescent hair ornament",
+          "zh": "月牙发饰"
+        },
+        {
+          "en": "side braids",
+          "zh": "双侧发辫"
+        },
+        {
+          "en": "sphere hair ornament",
+          "zh": "球形发饰"
+        },
+        {
+          "en": "alternate hair color",
+          "zh": "异色发"
+        },
+        {
+          "en": "hair up",
+          "zh": "扎发"
+        },
+        {
+          "en": "braided hair rings",
+          "zh": "编发圆环"
+        },
+        {
+          "en": "very long braid",
+          "zh": "超长辫子"
+        },
+        {
+          "en": "wing hair ornament",
+          "zh": "翅膀发饰"
+        },
+        {
+          "en": "cube hair ornament",
+          "zh": "方块发饰"
+        },
+        {
+          "en": "single hair intake",
+          "zh": "单侧发束"
+        },
+        {
+          "en": "big hair",
+          "zh": "蓬松发"
+        },
+        {
+          "en": "pom pom hair ornament",
+          "zh": "绒球发饰"
+        },
+        {
+          "en": "tying hair",
+          "zh": "扎头发"
+        },
+        {
+          "en": "tassel hair ornament",
+          "zh": "流苏发饰"
+        },
+        {
+          "en": "skull hair ornament",
+          "zh": "骷髅发饰"
+        },
+        {
+          "en": "center-flap bangs",
+          "zh": "中分帘状刘海"
+        },
+        {
+          "en": "convenient hair",
+          "zh": "头发遮羞"
+        },
+        {
+          "en": "parted hair",
+          "zh": "头发分缝"
+        },
+        {
+          "en": "hair pulled back",
+          "zh": "后梳发型"
+        },
+        {
+          "en": "multi-tied hair",
+          "zh": "分段式束发"
+        },
+        {
+          "en": "bow-shaped hair",
+          "zh": "蝴蝶结发型"
+        },
+        {
+          "en": "low-braided long hair",
+          "zh": "低位麻花辫长发"
+        },
+        {
+          "en": "loose hair strand",
+          "zh": "散乱发丝"
+        },
+        {
+          "en": "choppy bangs",
+          "zh": "碎刘海"
+        },
+        {
+          "en": "wispy bangs",
+          "zh": "空气刘海"
+        },
+        {
+          "en": "drill sidelocks",
+          "zh": "螺旋鬓发"
+        },
+        {
+          "en": "cat hair ornament",
+          "zh": "猫形发饰"
+        },
+        {
+          "en": "single hair streak",
+          "zh": "单束挑染"
+        },
+        {
+          "en": "musical note hair ornament",
+          "zh": "音符发饰"
+        },
+        {
+          "en": "hair beads",
+          "zh": "发珠"
+        },
+        {
+          "en": "diagonal bangs",
+          "zh": "斜刘海"
+        },
+        {
+          "en": "front ponytail",
+          "zh": "前马尾"
+        },
+        {
+          "en": "ringlets",
+          "zh": "环状卷发"
+        },
+        {
+          "en": "arm hair",
+          "zh": "臂毛"
+        },
+        {
+          "en": "anchor hair ornament",
+          "zh": "锚形发饰"
+        },
+        {
+          "en": "hands in own hair",
+          "zh": "双手插入自己头发中"
+        },
+        {
+          "en": "pointy hair",
+          "zh": "尖刺发型"
+        },
+        {
+          "en": "feather hair",
+          "zh": "羽毛发"
+        },
+        {
+          "en": "alternate hair length",
+          "zh": "异长发型"
+        },
+        {
+          "en": "low-tied sidelocks",
+          "zh": "低扎鬓发"
+        },
+        {
+          "en": "triangle hair ornament",
+          "zh": "三角形发饰"
+        },
+        {
+          "en": "bangs pinned back",
+          "zh": "刘海别起"
+        },
+        {
+          "en": "short bangs",
+          "zh": "短刘海"
+        },
+        {
+          "en": "bone hair ornament",
+          "zh": "骨头发饰"
+        },
+        {
+          "en": "hair horns",
+          "zh": "发角"
+        },
+        {
+          "en": "carrot hair ornament",
+          "zh": "胡萝卜发饰"
+        },
+        {
+          "en": "hair flowing over",
+          "zh": "头发垂落"
+        },
+        {
+          "en": "single hair ring",
+          "zh": "单发环"
+        },
+        {
+          "en": "hair tie in mouth",
+          "zh": "嘴叼发圈"
+        },
+        {
+          "en": "multiple braids",
+          "zh": "多股辫"
+        },
+        {
+          "en": "hair ears",
+          "zh": "发耳"
+        },
+        {
+          "en": "clover hair ornament",
+          "zh": "三叶草发饰"
+        },
+        {
+          "en": "bandaid hair ornament",
+          "zh": "创可贴发饰"
+        },
+        {
+          "en": "colored bangs",
+          "zh": "异色刘海"
+        },
+        {
+          "en": "shark hair ornament",
+          "zh": "鲨鱼发饰"
+        },
+        {
+          "en": "fluffy hair",
+          "zh": "蓬松头发"
+        },
+        {
+          "en": "bat hair ornament",
+          "zh": "蝙蝠发饰"
+        },
+        {
+          "en": "high side ponytail",
+          "zh": "高侧马尾"
+        },
+        {
+          "en": "tucking hair",
+          "zh": "撩发"
+        },
+        {
+          "en": "single hair tube",
+          "zh": "单发筒"
+        },
+        {
+          "en": "arched bangs",
+          "zh": "拱形刘海"
+        },
+        {
+          "en": "braided twintails",
+          "zh": "编发双马尾"
+        },
+        {
+          "en": "twirling hair",
+          "zh": "卷弄头发"
+        },
+        {
+          "en": "fish hair ornament",
+          "zh": "鱼形发饰"
+        },
+        {
+          "en": "snowflake hair ornament",
+          "zh": "雪花发饰"
+        },
+        {
+          "en": "asymmetrical sidelocks",
+          "zh": "不对称鬓发"
+        },
+        {
+          "en": "playing with own hair",
+          "zh": "玩弄自己头发"
+        },
+        {
+          "en": "wide ponytail",
+          "zh": "宽马尾"
+        },
+        {
+          "en": "braided sidelocks",
+          "zh": "编织侧鬓"
+        },
+        {
+          "en": "bowl cut",
+          "zh": "锅盖头"
+        },
+        {
+          "en": "fiery hair",
+          "zh": "火焰发"
+        },
+        {
+          "en": "bear hair ornament",
+          "zh": "熊形发饰"
+        },
+        {
+          "en": "side ahoge",
+          "zh": "侧边呆毛"
+        },
+        {
+          "en": "long braid",
+          "zh": "长麻花辫"
+        },
+        {
+          "en": "nape braid",
+          "zh": "后颈辫"
+        },
+        {
+          "en": "brushing hair",
+          "zh": "梳头"
+        },
+        {
+          "en": "hair extensions",
+          "zh": "接发"
+        },
+        {
+          "en": "donut hair bun",
+          "zh": "甜甜圈发髻"
+        },
+        {
+          "en": "hair lift",
+          "zh": "撩起头发"
+        },
+        {
+          "en": "letter hair ornament",
+          "zh": "字母发饰"
+        },
+        {
+          "en": "hair brush",
+          "zh": "发刷"
+        },
+        {
+          "en": "hair on horn",
+          "zh": "发丝缠角"
+        },
+        {
+          "en": "sunflower hair ornament",
+          "zh": "向日葵发饰"
+        },
+        {
+          "en": "ribbon in braid",
+          "zh": "编发丝带"
+        },
+        {
+          "en": "fake facial hair",
+          "zh": "假胡须"
+        },
+        {
+          "en": "low side ponytail",
+          "zh": "低侧马尾"
+        },
+        {
+          "en": "hair through headwear",
+          "zh": "发丝穿过头饰"
+        },
+        {
+          "en": "half up half down braid",
+          "zh": "半扎编发"
+        },
+        {
+          "en": "patterned hair",
+          "zh": "花纹发色"
+        },
+        {
+          "en": "ring hair extensions",
+          "zh": "环形接发"
+        },
+        {
+          "en": "diamond hair ornament",
+          "zh": "菱形发饰"
+        },
+        {
+          "en": "kinky hair",
+          "zh": "卷曲发质"
+        },
+        {
+          "en": "split ponytail",
+          "zh": "分叉马尾"
+        },
+        {
+          "en": "drill ponytail",
+          "zh": "螺旋马尾"
+        },
+        {
+          "en": "d-pad hair ornament",
+          "zh": "十字键发饰"
+        },
+        {
+          "en": "blunt sidelocks",
+          "zh": "齐切鬓角"
+        },
+        {
+          "en": "prehensile hair",
+          "zh": "可动发丝"
+        },
+        {
+          "en": "ring hair ornament",
+          "zh": "环状发饰"
+        },
+        {
+          "en": "expressive hair",
+          "zh": "表情发"
+        },
+        {
+          "en": "pearl hair ornament",
+          "zh": "珍珠发饰"
+        },
+        {
+          "en": "strawberry hair ornament",
+          "zh": "草莓发饰"
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "name": "服饰补充",
+      "icon": "👕",
+      "items": [
+        {
+          "en": "shirt",
+          "zh": "上衣"
+        },
+        {
+          "en": "long sleeves",
+          "zh": "长袖"
+        },
+        {
+          "en": "skirt",
+          "zh": "裙子"
+        },
+        {
+          "en": "dress",
+          "zh": "连衣裙"
+        },
+        {
+          "en": "jacket",
+          "zh": "夹克"
+        },
+        {
+          "en": "white shirt",
+          "zh": "白衬衫"
+        },
+        {
+          "en": "school uniform",
+          "zh": "校服"
+        },
+        {
+          "en": "short sleeves",
+          "zh": "短袖"
+        },
+        {
+          "en": "shoes",
+          "zh": "鞋子"
+        },
+        {
+          "en": "frills",
+          "zh": "荷叶边"
+        },
+        {
+          "en": "collared shirt",
+          "zh": "翻领衬衫"
+        },
+        {
+          "en": "pants",
+          "zh": "长裤"
+        },
+        {
+          "en": "pleated skirt",
+          "zh": "百褶裙"
+        },
+        {
+          "en": "boots",
+          "zh": "靴子"
+        },
+        {
+          "en": "shorts",
+          "zh": "短裤"
+        },
+        {
+          "en": "detached sleeves",
+          "zh": "分离袖"
+        },
+        {
+          "en": "socks",
+          "zh": "袜子"
+        },
+        {
+          "en": "puffy sleeves",
+          "zh": "泡泡袖"
+        },
+        {
+          "en": "black skirt",
+          "zh": "黑色裙子"
+        },
+        {
+          "en": "white dress",
+          "zh": "白色连衣裙"
+        },
+        {
+          "en": "black jacket",
+          "zh": "黑色夹克"
+        },
+        {
+          "en": "serafuku",
+          "zh": "水手服"
+        },
+        {
+          "en": "miniskirt",
+          "zh": "迷你裙"
+        },
+        {
+          "en": "coat",
+          "zh": "大衣"
+        },
+        {
+          "en": "black dress",
+          "zh": "黑色连衣裙"
+        },
+        {
+          "en": "black shirt",
+          "zh": "黑衬衫"
+        },
+        {
+          "en": "wide sleeves",
+          "zh": "宽袖"
+        },
+        {
+          "en": "striped clothes",
+          "zh": "条纹衣物"
+        },
+        {
+          "en": "kimono",
+          "zh": "和服"
+        },
+        {
+          "en": "vest",
+          "zh": "马甲"
+        },
+        {
+          "en": "apron",
+          "zh": "围裙"
+        },
+        {
+          "en": "sweater",
+          "zh": "毛衣"
+        },
+        {
+          "en": "armor",
+          "zh": "铠甲"
+        },
+        {
+          "en": "cape",
+          "zh": "披风"
+        },
+        {
+          "en": "high heels",
+          "zh": "高跟鞋"
+        },
+        {
+          "en": "black shoes",
+          "zh": "黑色鞋子"
+        },
+        {
+          "en": "blue skirt",
+          "zh": "蓝色裙子"
+        },
+        {
+          "en": "puffy short sleeves",
+          "zh": "泡泡短袖"
+        },
+        {
+          "en": "black pants",
+          "zh": "黑裤"
+        },
+        {
+          "en": "sleeves past wrists",
+          "zh": "萌袖"
+        },
+        {
+          "en": "sleeveless dress",
+          "zh": "无袖连衣裙"
+        },
+        {
+          "en": "sleeveless shirt",
+          "zh": "无袖衬衫"
+        },
+        {
+          "en": "white socks",
+          "zh": "白袜子"
+        },
+        {
+          "en": "white jacket",
+          "zh": "白色夹克"
+        },
+        {
+          "en": "hoodie",
+          "zh": "连帽衫"
+        },
+        {
+          "en": "plaid clothes",
+          "zh": "格子服饰"
+        },
+        {
+          "en": "black shorts",
+          "zh": "黑色短裤"
+        },
+        {
+          "en": "short shorts",
+          "zh": "超短裤"
+        },
+        {
+          "en": "blue dress",
+          "zh": "蓝色连衣裙"
+        },
+        {
+          "en": "black boots",
+          "zh": "黑色靴子"
+        },
+        {
+          "en": "turtleneck",
+          "zh": "高领衫"
+        },
+        {
+          "en": "blue shirt",
+          "zh": "蓝色衬衫"
+        },
+        {
+          "en": "red skirt",
+          "zh": "红裙"
+        },
+        {
+          "en": "dress shirt",
+          "zh": "正装衬衫"
+        },
+        {
+          "en": "blue jacket",
+          "zh": "蓝色夹克"
+        },
+        {
+          "en": "sandals",
+          "zh": "凉鞋"
+        },
+        {
+          "en": "frilled dress",
+          "zh": "荷叶边连衣裙"
+        },
+        {
+          "en": "black socks",
+          "zh": "黑袜"
+        },
+        {
+          "en": "red dress",
+          "zh": "红色连衣裙"
+        },
+        {
+          "en": "white skirt",
+          "zh": "白色裙子"
+        },
+        {
+          "en": "plaid skirt",
+          "zh": "格纹裙"
+        },
+        {
+          "en": "short dress",
+          "zh": "短连衣裙"
+        },
+        {
+          "en": "cardigan",
+          "zh": "开襟衫"
+        },
+        {
+          "en": "white apron",
+          "zh": "白色围裙"
+        },
+        {
+          "en": "no shoes",
+          "zh": "未穿鞋"
+        },
+        {
+          "en": "frilled sleeves",
+          "zh": "荷叶边袖"
+        },
+        {
+          "en": "frilled skirt",
+          "zh": "荷叶边裙"
+        },
+        {
+          "en": "military uniform",
+          "zh": "军装"
+        },
+        {
+          "en": "red shirt",
+          "zh": "红衬衫"
+        },
+        {
+          "en": "grey shirt",
+          "zh": "灰色衬衫"
+        },
+        {
+          "en": "denim",
+          "zh": "牛仔布"
+        },
+        {
+          "en": "suit",
+          "zh": "西装"
+        },
+        {
+          "en": "shoulder armor",
+          "zh": "肩部护甲"
+        },
+        {
+          "en": "juliet sleeves",
+          "zh": "朱丽叶袖"
+        },
+        {
+          "en": "black coat",
+          "zh": "黑色大衣"
+        },
+        {
+          "en": "t-shirt",
+          "zh": "T恤"
+        },
+        {
+          "en": "pink dress",
+          "zh": "粉色连衣裙"
+        },
+        {
+          "en": "puffy long sleeves",
+          "zh": "泡泡长袖"
+        },
+        {
+          "en": "blazer",
+          "zh": "休闲西装外套"
+        },
+        {
+          "en": "white shoes",
+          "zh": "白鞋"
+        },
+        {
+          "en": "sneakers",
+          "zh": "运动鞋"
+        },
+        {
+          "en": "red jacket",
+          "zh": "红色夹克"
+        },
+        {
+          "en": "brown shoes",
+          "zh": "棕色鞋子"
+        },
+        {
+          "en": "hooded jacket",
+          "zh": "连帽夹克"
+        },
+        {
+          "en": "green skirt",
+          "zh": "绿色裙子"
+        },
+        {
+          "en": "white sleeves",
+          "zh": "白色袖子"
+        },
+        {
+          "en": "loafers",
+          "zh": "乐福鞋"
+        },
+        {
+          "en": "polka dot",
+          "zh": "圆点花纹"
+        },
+        {
+          "en": "knee boots",
+          "zh": "及膝靴"
+        },
+        {
+          "en": "grey skirt",
+          "zh": "灰色裙子"
+        },
+        {
+          "en": "maid apron",
+          "zh": "女仆围裙"
+        },
+        {
+          "en": "open coat",
+          "zh": "敞开的外套"
+        },
+        {
+          "en": "cloak",
+          "zh": "斗篷"
+        },
+        {
+          "en": "purple dress",
+          "zh": "紫色连衣裙"
+        },
+        {
+          "en": "cropped jacket",
+          "zh": "短款夹克"
+        },
+        {
+          "en": "sleeves past fingers",
+          "zh": "过指袖"
+        },
+        {
+          "en": "brown boots",
+          "zh": "棕色靴子"
+        },
+        {
+          "en": "black vest",
+          "zh": "黑色马甲"
+        },
+        {
+          "en": "pink shirt",
+          "zh": "粉色衬衫"
+        },
+        {
+          "en": "white coat",
+          "zh": "白色外套"
+        },
+        {
+          "en": "bridal gauntlets",
+          "zh": "新娘手套"
+        },
+        {
+          "en": "china dress",
+          "zh": "中式连衣裙"
+        },
+        {
+          "en": "white pants",
+          "zh": "白色长裤"
+        },
+        {
+          "en": "robe",
+          "zh": "长袍"
+        },
+        {
+          "en": "lace trim",
+          "zh": "蕾丝花边"
+        },
+        {
+          "en": "winter uniform",
+          "zh": "冬季制服"
+        },
+        {
+          "en": "blue shorts",
+          "zh": "蓝色短裤"
+        },
+        {
+          "en": "sweater vest",
+          "zh": "针织背心"
+        },
+        {
+          "en": "gauntlets",
+          "zh": "护手"
+        },
+        {
+          "en": "pink skirt",
+          "zh": "粉色裙子"
+        },
+        {
+          "en": "red shoes",
+          "zh": "红鞋"
+        },
+        {
+          "en": "skirt set",
+          "zh": "裙装套装"
+        },
+        {
+          "en": "frilled apron",
+          "zh": "荷叶边围裙"
+        },
+        {
+          "en": "yellow shirt",
+          "zh": "黄色衬衫"
+        },
+        {
+          "en": "grey jacket",
+          "zh": "灰色夹克"
+        },
+        {
+          "en": "green jacket",
+          "zh": "绿色夹克"
+        },
+        {
+          "en": "vertical-striped clothes",
+          "zh": "竖条纹服饰"
+        },
+        {
+          "en": "brown jacket",
+          "zh": "棕色夹克"
+        },
+        {
+          "en": "purple shirt",
+          "zh": "紫色衬衫"
+        },
+        {
+          "en": "black sleeves",
+          "zh": "黑色袖子"
+        },
+        {
+          "en": "bike shorts",
+          "zh": "骑行裤"
+        },
+        {
+          "en": "white boots",
+          "zh": "白色靴子"
+        },
+        {
+          "en": "blue pants",
+          "zh": "蓝色裤子"
+        },
+        {
+          "en": "green dress",
+          "zh": "绿色连衣裙"
+        },
+        {
+          "en": "turtleneck sweater",
+          "zh": "高领毛衣"
+        },
+        {
+          "en": "purple skirt",
+          "zh": "紫色裙子"
+        },
+        {
+          "en": "sleeves rolled up",
+          "zh": "卷袖子"
+        },
+        {
+          "en": "white kimono",
+          "zh": "白色和服"
+        },
+        {
+          "en": "high heel boots",
+          "zh": "高跟靴"
+        },
+        {
+          "en": "shirt tucked in",
+          "zh": "塞衣角"
+        },
+        {
+          "en": "green shirt",
+          "zh": "绿色衬衫"
+        },
+        {
+          "en": "track jacket",
+          "zh": "运动夹克"
+        },
+        {
+          "en": "mary janes",
+          "zh": "玛丽珍鞋"
+        },
+        {
+          "en": "white shorts",
+          "zh": "白色短裤"
+        },
+        {
+          "en": "long skirt",
+          "zh": "长裙"
+        },
+        {
+          "en": "pencil skirt",
+          "zh": "铅笔裙"
+        },
+        {
+          "en": "pauldrons",
+          "zh": "肩甲"
+        },
+        {
+          "en": "summer uniform",
+          "zh": "夏季制服"
+        },
+        {
+          "en": "long dress",
+          "zh": "长连衣裙"
+        },
+        {
+          "en": "brown skirt",
+          "zh": "棕色裙子"
+        },
+        {
+          "en": "collared dress",
+          "zh": "翻领连衣裙"
+        },
+        {
+          "en": "striped shirt",
+          "zh": "条纹衬衫"
+        },
+        {
+          "en": "denim shorts",
+          "zh": "牛仔短裤"
+        },
+        {
+          "en": "layered sleeves",
+          "zh": "多层袖"
+        },
+        {
+          "en": "lace",
+          "zh": "蕾丝"
+        },
+        {
+          "en": "sailor dress",
+          "zh": "水手连衣裙"
+        },
+        {
+          "en": "blouse",
+          "zh": "女衬衫"
+        },
+        {
+          "en": "ribbed sweater",
+          "zh": "罗纹毛衣"
+        },
+        {
+          "en": "cropped shirt",
+          "zh": "露脐上衣"
+        },
+        {
+          "en": "pink jacket",
+          "zh": "粉色夹克"
+        },
+        {
+          "en": "hakama skirt",
+          "zh": "袴裙"
+        },
+        {
+          "en": "off-shoulder dress",
+          "zh": "露肩连衣裙"
+        },
+        {
+          "en": "red cape",
+          "zh": "红色披风"
+        },
+        {
+          "en": "jeans",
+          "zh": "牛仔裤"
+        },
+        {
+          "en": "grey pants",
+          "zh": "灰色裤子"
+        },
+        {
+          "en": "lab coat",
+          "zh": "白大褂"
+        },
+        {
+          "en": "gym uniform",
+          "zh": "体操服"
+        },
+        {
+          "en": "white sweater",
+          "zh": "白色毛衣"
+        },
+        {
+          "en": "pajamas",
+          "zh": "睡衣套装"
+        },
+        {
+          "en": "yellow jacket",
+          "zh": "黄色夹克"
+        },
+        {
+          "en": "brown dress",
+          "zh": "棕色连衣裙"
+        },
+        {
+          "en": "black serafuku",
+          "zh": "黑色水手服"
+        },
+        {
+          "en": "blue kimono",
+          "zh": "蓝色和服"
+        },
+        {
+          "en": "black cape",
+          "zh": "黑色披风"
+        },
+        {
+          "en": "fur-trimmed jacket",
+          "zh": "毛皮镶边夹克"
+        },
+        {
+          "en": "sailor shirt",
+          "zh": "水手衫"
+        },
+        {
+          "en": "center frills",
+          "zh": "中央荷叶边"
+        },
+        {
+          "en": "brown shirt",
+          "zh": "棕色衬衫"
+        },
+        {
+          "en": "lace-up boots",
+          "zh": "系带靴"
+        },
+        {
+          "en": "pinafore dress",
+          "zh": "背心裙"
+        },
+        {
+          "en": "frilled shirt",
+          "zh": "荷叶边衬衫"
+        },
+        {
+          "en": "red vest",
+          "zh": "红色马甲"
+        },
+        {
+          "en": "black sweater",
+          "zh": "黑色毛衣"
+        },
+        {
+          "en": "off-shoulder shirt",
+          "zh": "露肩衬衫"
+        },
+        {
+          "en": "brown pants",
+          "zh": "棕色裤子"
+        },
+        {
+          "en": "two-tone dress",
+          "zh": "双色连衣裙"
+        },
+        {
+          "en": "blue shoes",
+          "zh": "蓝色鞋子"
+        },
+        {
+          "en": "print kimono",
+          "zh": "印花和服"
+        },
+        {
+          "en": "jacket on shoulders",
+          "zh": "披夹克"
+        },
+        {
+          "en": "grey dress",
+          "zh": "灰色连衣裙"
+        },
+        {
+          "en": "pleated dress",
+          "zh": "百褶连衣裙"
+        },
+        {
+          "en": "purple jacket",
+          "zh": "紫色夹克"
+        },
+        {
+          "en": "black kimono",
+          "zh": "黑色和服"
+        },
+        {
+          "en": "yukata",
+          "zh": "浴衣"
+        },
+        {
+          "en": "wedding dress",
+          "zh": "婚纱"
+        },
+        {
+          "en": "white cape",
+          "zh": "白色披风"
+        },
+        {
+          "en": "black hoodie",
+          "zh": "黑色连帽衫"
+        },
+        {
+          "en": "open cardigan",
+          "zh": "敞开的开襟衫"
+        },
+        {
+          "en": "blue cape",
+          "zh": "蓝色披风"
+        },
+        {
+          "en": "multicolored jacket",
+          "zh": "多色夹克"
+        },
+        {
+          "en": "print shirt",
+          "zh": "印花衬衫"
+        },
+        {
+          "en": "suspender skirt",
+          "zh": "吊带半裙"
+        },
+        {
+          "en": "blue vest",
+          "zh": "蓝色马甲"
+        },
+        {
+          "en": "red kimono",
+          "zh": "红色和服"
+        },
+        {
+          "en": "mecha pilot suit",
+          "zh": "机甲驾驶服"
+        },
+        {
+          "en": "yellow dress",
+          "zh": "黄色连衣裙"
+        },
+        {
+          "en": "red boots",
+          "zh": "红色靴子"
+        },
+        {
+          "en": "japanese armor",
+          "zh": "日式铠甲"
+        },
+        {
+          "en": "brown coat",
+          "zh": "棕色外套"
+        },
+        {
+          "en": "red coat",
+          "zh": "红色大衣"
+        },
+        {
+          "en": "white hoodie",
+          "zh": "白色连帽衫"
+        },
+        {
+          "en": "fur-trimmed coat",
+          "zh": "毛皮镶边外套"
+        },
+        {
+          "en": "hanfu",
+          "zh": "汉服"
+        },
+        {
+          "en": "pink shoes",
+          "zh": "粉色鞋"
+        },
+        {
+          "en": "ankle boots",
+          "zh": "踝靴"
+        },
+        {
+          "en": "armored boots",
+          "zh": "铠甲靴"
+        },
+        {
+          "en": "collared jacket",
+          "zh": "有领夹克"
+        },
+        {
+          "en": "red pants",
+          "zh": "红色长裤"
+        },
+        {
+          "en": "layered dress",
+          "zh": "多层连衣裙"
+        },
+        {
+          "en": "uniform",
+          "zh": "制服"
+        },
+        {
+          "en": "sundress",
+          "zh": "夏日连衣裙"
+        },
+        {
+          "en": "short over long sleeves",
+          "zh": "短袖叠穿长袖"
+        },
+        {
+          "en": "layered skirt",
+          "zh": "层叠裙"
+        },
+        {
+          "en": "loose socks",
+          "zh": "泡泡袜"
+        },
+        {
+          "en": "blue coat",
+          "zh": "蓝色大衣"
+        },
+        {
+          "en": "sleeveless turtleneck",
+          "zh": "无袖高领衫"
+        },
+        {
+          "en": "blue boots",
+          "zh": "蓝色靴子"
+        }
+      ]
+    },
+    {
+      "id": "props",
+      "name": "道具与物件",
+      "icon": "🧰",
+      "items": [
+        {
+          "en": "sword",
+          "zh": "剑"
+        },
+        {
+          "en": "cup",
+          "zh": "杯子"
+        },
+        {
+          "en": "book",
+          "zh": "书"
+        },
+        {
+          "en": "holding sword",
+          "zh": "持剑"
+        },
+        {
+          "en": "phone",
+          "zh": "电话"
+        },
+        {
+          "en": "white flower",
+          "zh": "白花"
+        },
+        {
+          "en": "bird",
+          "zh": "鸟"
+        },
+        {
+          "en": "rose",
+          "zh": "玫瑰"
+        },
+        {
+          "en": "stuffed toy",
+          "zh": "毛绒玩具"
+        },
+        {
+          "en": "umbrella",
+          "zh": "雨伞"
+        },
+        {
+          "en": "cat",
+          "zh": "猫"
+        },
+        {
+          "en": "smartphone",
+          "zh": "智能手机"
+        },
+        {
+          "en": "red flower",
+          "zh": "红花"
+        },
+        {
+          "en": "holding cup",
+          "zh": "手持杯子"
+        },
+        {
+          "en": "holding phone",
+          "zh": "手持手机"
+        },
+        {
+          "en": "bottle",
+          "zh": "瓶子"
+        },
+        {
+          "en": "pink flower",
+          "zh": "粉色花朵"
+        },
+        {
+          "en": "staff",
+          "zh": "长杖"
+        },
+        {
+          "en": "katana",
+          "zh": "武士刀"
+        },
+        {
+          "en": "butterfly",
+          "zh": "蝴蝶"
+        },
+        {
+          "en": "candy",
+          "zh": "糖果"
+        },
+        {
+          "en": "holding book",
+          "zh": "手持书本"
+        },
+        {
+          "en": "microphone",
+          "zh": "麦克风"
+        },
+        {
+          "en": "blue flower",
+          "zh": "蓝花"
+        },
+        {
+          "en": "plate",
+          "zh": "盘子"
+        },
+        {
+          "en": "rabbit girl",
+          "zh": "兔娘"
+        },
+        {
+          "en": "hand fan",
+          "zh": "扇子"
+        },
+        {
+          "en": "cake",
+          "zh": "蛋糕"
+        },
+        {
+          "en": "drinking glass",
+          "zh": "玻璃杯"
+        },
+        {
+          "en": "yellow flower",
+          "zh": "黄色花朵"
+        },
+        {
+          "en": "purple flower",
+          "zh": "紫色花朵"
+        },
+        {
+          "en": "holding umbrella",
+          "zh": "撑伞"
+        },
+        {
+          "en": "dog girl",
+          "zh": "犬娘"
+        },
+        {
+          "en": "holding staff",
+          "zh": "持杖"
+        },
+        {
+          "en": "red rose",
+          "zh": "红玫瑰"
+        },
+        {
+          "en": "teacup",
+          "zh": "茶杯"
+        },
+        {
+          "en": "dog",
+          "zh": "狗"
+        },
+        {
+          "en": "bowl",
+          "zh": "碗"
+        },
+        {
+          "en": "holding flower",
+          "zh": "持花"
+        },
+        {
+          "en": "bouquet",
+          "zh": "花束"
+        },
+        {
+          "en": "mug",
+          "zh": "马克杯（通用）"
+        },
+        {
+          "en": "open book",
+          "zh": "打开的书"
+        },
+        {
+          "en": "mirror",
+          "zh": "镜子"
+        },
+        {
+          "en": "lantern",
+          "zh": "灯笼"
+        },
+        {
+          "en": "rabbit",
+          "zh": "兔子"
+        },
+        {
+          "en": "shield",
+          "zh": "盾牌"
+        },
+        {
+          "en": "ice cream",
+          "zh": "冰淇淋"
+        },
+        {
+          "en": "teddy bear",
+          "zh": "泰迪熊"
+        },
+        {
+          "en": "strawberry",
+          "zh": "草莓"
+        },
+        {
+          "en": "spoon",
+          "zh": "勺子"
+        },
+        {
+          "en": "fork",
+          "zh": "叉子"
+        },
+        {
+          "en": "chopsticks",
+          "zh": "筷子"
+        },
+        {
+          "en": "holding bottle",
+          "zh": "手持瓶子"
+        },
+        {
+          "en": "holding fan",
+          "zh": "手持扇子"
+        },
+        {
+          "en": "chocolate",
+          "zh": "巧克力"
+        },
+        {
+          "en": "holding microphone",
+          "zh": "手持麦克风"
+        },
+        {
+          "en": "apple",
+          "zh": "苹果"
+        },
+        {
+          "en": "camera",
+          "zh": "照相机"
+        },
+        {
+          "en": "sunflower",
+          "zh": "向日葵"
+        },
+        {
+          "en": "pen",
+          "zh": "笔"
+        },
+        {
+          "en": "balloon",
+          "zh": "气球"
+        },
+        {
+          "en": "wand",
+          "zh": "魔杖"
+        },
+        {
+          "en": "spear",
+          "zh": "长矛"
+        },
+        {
+          "en": "guitar",
+          "zh": "吉他"
+        },
+        {
+          "en": "candle",
+          "zh": "蜡烛"
+        },
+        {
+          "en": "folding fan",
+          "zh": "折扇"
+        },
+        {
+          "en": "clock",
+          "zh": "时钟"
+        },
+        {
+          "en": "holding bouquet",
+          "zh": "手持花束"
+        },
+        {
+          "en": "blue rose",
+          "zh": "蓝玫瑰"
+        },
+        {
+          "en": "disposable cup",
+          "zh": "一次性杯子"
+        },
+        {
+          "en": "holding stuffed toy",
+          "zh": "抱着毛绒玩具"
+        },
+        {
+          "en": "glass",
+          "zh": "玻璃"
+        },
+        {
+          "en": "holding plate",
+          "zh": "端盘子"
+        },
+        {
+          "en": "lamp",
+          "zh": "灯具"
+        },
+        {
+          "en": "white rose",
+          "zh": "白玫瑰"
+        },
+        {
+          "en": "key",
+          "zh": "钥匙"
+        },
+        {
+          "en": "stuffed rabbit",
+          "zh": "兔子玩偶"
+        },
+        {
+          "en": "bread",
+          "zh": "面包"
+        },
+        {
+          "en": "black cat",
+          "zh": "黑猫"
+        },
+        {
+          "en": "computer",
+          "zh": "电脑"
+        },
+        {
+          "en": "cat boy",
+          "zh": "猫少年"
+        },
+        {
+          "en": "pink rose",
+          "zh": "粉色玫瑰"
+        },
+        {
+          "en": "paintbrush",
+          "zh": "画笔（统称）"
+        },
+        {
+          "en": "holding fork",
+          "zh": "手持叉子"
+        },
+        {
+          "en": "oil-paper umbrella",
+          "zh": "油纸伞"
+        },
+        {
+          "en": "holding spoon",
+          "zh": "手持汤勺"
+        },
+        {
+          "en": "holding candy",
+          "zh": "手持糖果"
+        },
+        {
+          "en": "holding wand",
+          "zh": "手持魔杖"
+        },
+        {
+          "en": "holding chopsticks",
+          "zh": "手持筷子"
+        },
+        {
+          "en": "electric guitar",
+          "zh": "电吉他"
+        },
+        {
+          "en": "tea",
+          "zh": "茶"
+        },
+        {
+          "en": "pencil",
+          "zh": "铅笔"
+        },
+        {
+          "en": "parasol",
+          "zh": "遮阳伞"
+        },
+        {
+          "en": "holding camera",
+          "zh": "手持相机"
+        },
+        {
+          "en": "water bottle",
+          "zh": "水瓶"
+        },
+        {
+          "en": "cookie",
+          "zh": "曲奇"
+        },
+        {
+          "en": "holding pen",
+          "zh": "持笔"
+        },
+        {
+          "en": "black flower",
+          "zh": "黑花"
+        },
+        {
+          "en": "orange flower",
+          "zh": "橙色花朵"
+        },
+        {
+          "en": "cake slice",
+          "zh": "切块蛋糕"
+        },
+        {
+          "en": "dog boy",
+          "zh": "犬耳少年"
+        },
+        {
+          "en": "blue butterfly",
+          "zh": "蓝蝴蝶"
+        },
+        {
+          "en": "coffee",
+          "zh": "咖啡"
+        },
+        {
+          "en": "flower field",
+          "zh": "花田"
+        },
+        {
+          "en": "book stack",
+          "zh": "书堆"
+        },
+        {
+          "en": "scroll",
+          "zh": "卷轴"
+        },
+        {
+          "en": "ice cream cone",
+          "zh": "冰淇淋蛋筒"
+        },
+        {
+          "en": "fox shadow puppet",
+          "zh": "狐狸手影"
+        },
+        {
+          "en": "holding shield",
+          "zh": "手持盾牌"
+        },
+        {
+          "en": "suitcase",
+          "zh": "行李箱"
+        },
+        {
+          "en": "beach umbrella",
+          "zh": "沙滩伞"
+        },
+        {
+          "en": "dog tags",
+          "zh": "军牌"
+        },
+        {
+          "en": "holding bowl",
+          "zh": "手持碗"
+        },
+        {
+          "en": "paper lantern",
+          "zh": "纸灯笼"
+        },
+        {
+          "en": "flower knot",
+          "zh": "花结"
+        },
+        {
+          "en": "fox",
+          "zh": "狐狸"
+        },
+        {
+          "en": "laptop",
+          "zh": "笔记本电脑"
+        },
+        {
+          "en": "train interior",
+          "zh": "列车车厢内部"
+        },
+        {
+          "en": "coffee mug",
+          "zh": "咖啡马克杯"
+        },
+        {
+          "en": "flower wreath",
+          "zh": "花环"
+        },
+        {
+          "en": "notebook",
+          "zh": "笔记本"
+        },
+        {
+          "en": "bird ears",
+          "zh": "鸟耳"
+        },
+        {
+          "en": "fox boy",
+          "zh": "狐耳少年"
+        },
+        {
+          "en": "against glass",
+          "zh": "贴在玻璃上"
+        },
+        {
+          "en": "white cat",
+          "zh": "白猫"
+        },
+        {
+          "en": "purple rose",
+          "zh": "紫玫瑰"
+        },
+        {
+          "en": "microphone stand",
+          "zh": "麦克风支架"
+        },
+        {
+          "en": "flip phone",
+          "zh": "翻盖手机"
+        },
+        {
+          "en": "onigiri",
+          "zh": "饭团"
+        },
+        {
+          "en": "computer keyboard",
+          "zh": "电脑键盘"
+        },
+        {
+          "en": "bird girl",
+          "zh": "鸟娘"
+        },
+        {
+          "en": "looking at phone",
+          "zh": "看手机"
+        },
+        {
+          "en": "heart-shaped chocolate",
+          "zh": "心形巧克力"
+        },
+        {
+          "en": "energy sword",
+          "zh": "能量剑"
+        },
+        {
+          "en": "bicycle",
+          "zh": "自行车"
+        },
+        {
+          "en": "paper fan",
+          "zh": "纸扇"
+        },
+        {
+          "en": "planted sword",
+          "zh": "插地之剑"
+        },
+        {
+          "en": "spider lily",
+          "zh": "彼岸花"
+        },
+        {
+          "en": "letter",
+          "zh": "信件"
+        },
+        {
+          "en": "rose petals",
+          "zh": "玫瑰花瓣"
+        },
+        {
+          "en": "yellow rose",
+          "zh": "黄玫瑰"
+        },
+        {
+          "en": "holding paintbrush",
+          "zh": "手持画笔"
+        },
+        {
+          "en": "hydrangea",
+          "zh": "绣球花"
+        },
+        {
+          "en": "macaron",
+          "zh": "马卡龙"
+        },
+        {
+          "en": "rabbit pose",
+          "zh": "兔耳手势"
+        },
+        {
+          "en": "envelope",
+          "zh": "信封"
+        },
+        {
+          "en": "closed umbrella",
+          "zh": "收起的伞"
+        },
+        {
+          "en": "sword on back",
+          "zh": "背剑"
+        },
+        {
+          "en": "folded fan",
+          "zh": "收拢的折扇"
+        },
+        {
+          "en": "cat paws",
+          "zh": "猫爪"
+        },
+        {
+          "en": "cat hood",
+          "zh": "猫耳兜帽"
+        },
+        {
+          "en": "cat cutout",
+          "zh": "猫形镂空"
+        },
+        {
+          "en": "holding cat",
+          "zh": "抱猫"
+        },
+        {
+          "en": "birthday cake",
+          "zh": "生日蛋糕"
+        },
+        {
+          "en": "violin",
+          "zh": "小提琴"
+        },
+        {
+          "en": "holding guitar",
+          "zh": "持吉他"
+        },
+        {
+          "en": "heart balloon",
+          "zh": "心形气球"
+        },
+        {
+          "en": "mage staff",
+          "zh": "法杖"
+        },
+        {
+          "en": "holding lantern",
+          "zh": "手拿灯笼"
+        },
+        {
+          "en": "flower pot",
+          "zh": "花盆"
+        },
+        {
+          "en": "candy apple",
+          "zh": "糖苹果"
+        },
+        {
+          "en": "stuffed cat",
+          "zh": "猫咪玩偶"
+        },
+        {
+          "en": "holding arrow",
+          "zh": "手持箭矢"
+        },
+        {
+          "en": "flute",
+          "zh": "长笛"
+        },
+        {
+          "en": "broken glass",
+          "zh": "碎裂玻璃"
+        },
+        {
+          "en": "bass guitar",
+          "zh": "贝斯"
+        },
+        {
+          "en": "lily pad",
+          "zh": "睡莲叶"
+        },
+        {
+          "en": "white bird",
+          "zh": "白鸟"
+        },
+        {
+          "en": "train",
+          "zh": "火车"
+        },
+        {
+          "en": "flower ornament",
+          "zh": "花卉饰品"
+        },
+        {
+          "en": "map",
+          "zh": "地图"
+        },
+        {
+          "en": "disposable coffee cup",
+          "zh": "一次性咖啡杯"
+        },
+        {
+          "en": "piano",
+          "zh": "钢琴"
+        },
+        {
+          "en": "bubble tea",
+          "zh": "珍珠奶茶"
+        },
+        {
+          "en": "electric fan",
+          "zh": "电风扇"
+        },
+        {
+          "en": "bird on head",
+          "zh": "头顶小鸟"
+        },
+        {
+          "en": "flower symbol",
+          "zh": "花朵符号"
+        },
+        {
+          "en": "stained glass",
+          "zh": "彩绘玻璃"
+        },
+        {
+          "en": "basketball (object)",
+          "zh": "篮球（物体）"
+        },
+        {
+          "en": "red umbrella",
+          "zh": "红伞"
+        },
+        {
+          "en": "ramen",
+          "zh": "拉面"
+        },
+        {
+          "en": "holding ice cream",
+          "zh": "手持冰淇淋"
+        },
+        {
+          "en": "black rose",
+          "zh": "黑玫瑰"
+        },
+        {
+          "en": "rabbit boy",
+          "zh": "兔耳少年"
+        },
+        {
+          "en": "looking at mirror",
+          "zh": "照镜子"
+        },
+        {
+          "en": "tulip",
+          "zh": "郁金香"
+        },
+        {
+          "en": "computer mouse",
+          "zh": "鼠标"
+        },
+        {
+          "en": "holding pencil",
+          "zh": "手持铅笔"
+        },
+        {
+          "en": "bread slice",
+          "zh": "面包片"
+        },
+        {
+          "en": "rabbit hood",
+          "zh": "兔耳兜帽"
+        },
+        {
+          "en": "candy cane",
+          "zh": "拐杖糖"
+        },
+        {
+          "en": "musical staff",
+          "zh": "五线谱"
+        },
+        {
+          "en": "sake bottle",
+          "zh": "清酒瓶"
+        },
+        {
+          "en": "corded phone",
+          "zh": "有线电话"
+        },
+        {
+          "en": "purple umbrella",
+          "zh": "紫色雨伞"
+        },
+        {
+          "en": "milk bottle",
+          "zh": "牛奶瓶"
+        },
+        {
+          "en": "champagne flute",
+          "zh": "香槟杯"
+        },
+        {
+          "en": "bento",
+          "zh": "便当"
+        },
+        {
+          "en": "cocktail glass",
+          "zh": "鸡尾酒杯"
+        },
+        {
+          "en": "winding key",
+          "zh": "发条钥匙"
+        },
+        {
+          "en": "strawberry shortcake",
+          "zh": "草莓奶油蛋糕"
+        },
+        {
+          "en": "transparent umbrella",
+          "zh": "透明雨伞"
+        },
+        {
+          "en": "flower tattoo",
+          "zh": "花朵纹身"
+        },
+        {
+          "en": "bird on hand",
+          "zh": "手上的鸟"
+        },
+        {
+          "en": "holding balloon",
+          "zh": "手持气球"
+        },
+        {
+          "en": "mirror selfie",
+          "zh": "对镜自拍"
+        },
+        {
+          "en": "glowing sword",
+          "zh": "发光剑"
+        },
+        {
+          "en": "neck flower",
+          "zh": "颈部花饰"
+        },
+        {
+          "en": "talking on phone",
+          "zh": "通话中"
+        },
+        {
+          "en": "magnifying glass",
+          "zh": "放大镜"
+        },
+        {
+          "en": "butterfly on hand",
+          "zh": "手上的蝴蝶"
+        },
+        {
+          "en": "keyboard (instrument)",
+          "zh": "键盘乐器"
+        },
+        {
+          "en": "rice bowl",
+          "zh": "饭碗"
+        },
+        {
+          "en": "guitar case",
+          "zh": "吉他盒"
+        }
+      ]
+    },
+    {
+      "id": "expression",
+      "name": "表情补充",
+      "icon": "🙂",
+      "items": [
+        {
+          "en": "smile",
+          "zh": "微笑"
+        },
+        {
+          "en": "open mouth",
+          "zh": "张嘴"
+        },
+        {
+          "en": "closed mouth",
+          "zh": "闭嘴"
+        },
+        {
+          "en": "parted lips",
+          "zh": "微张嘴"
+        },
+        {
+          "en": "grin",
+          "zh": "露齿笑"
+        },
+        {
+          "en": "expressionless",
+          "zh": "无表情"
+        },
+        {
+          "en": "frown",
+          "zh": "皱眉"
+        },
+        {
+          "en": "happy",
+          "zh": "开心"
+        },
+        {
+          "en": "light smile",
+          "zh": "浅笑"
+        },
+        {
+          "en": "surprised",
+          "zh": "惊讶"
+        },
+        {
+          "en": "happy birthday",
+          "zh": "生日快乐"
+        },
+        {
+          "en": "angry",
+          "zh": "愤怒"
+        },
+        {
+          "en": "serious",
+          "zh": "严肃"
+        },
+        {
+          "en": "pout",
+          "zh": "嘟嘴"
+        },
+        {
+          "en": "smirk",
+          "zh": "得意笑"
+        },
+        {
+          "en": "smug",
+          "zh": "得意"
+        },
+        {
+          "en": "light frown",
+          "zh": "微皱眉"
+        },
+        {
+          "en": "evil smile",
+          "zh": "邪恶的笑"
+        },
+        {
+          "en": "laughing",
+          "zh": "大笑"
+        },
+        {
+          "en": "happy new year",
+          "zh": "新年快乐"
+        },
+        {
+          "en": "annoyed",
+          "zh": "恼火"
+        },
+        {
+          "en": "nervous",
+          "zh": "紧张"
+        },
+        {
+          "en": "sad",
+          "zh": "悲伤"
+        },
+        {
+          "en": "shy",
+          "zh": "害羞"
+        },
+        {
+          "en": "yawning",
+          "zh": "打哈欠"
+        },
+        {
+          "en": "sleepy",
+          "zh": "困倦"
+        },
+        {
+          "en": "nervous smile",
+          "zh": "紧张的笑"
+        },
+        {
+          "en": "evil grin",
+          "zh": "狞笑"
+        },
+        {
+          "en": "thinking",
+          "zh": "思考"
+        },
+        {
+          "en": "worried",
+          "zh": "忧虑"
+        },
+        {
+          "en": "confused",
+          "zh": "困惑"
+        },
+        {
+          "en": "crazy smile",
+          "zh": "狂气笑容"
+        },
+        {
+          "en": "false smile",
+          "zh": "假笑"
+        },
+        {
+          "en": "excited",
+          "zh": "兴奋"
+        },
+        {
+          "en": "determined",
+          "zh": "坚毅"
+        },
+        {
+          "en": "bored",
+          "zh": "无聊"
+        },
+        {
+          "en": "happy aura",
+          "zh": "快乐气场"
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "name": "天气与天空",
+      "icon": "☁️",
+      "items": [
+        {
+          "en": "sky",
+          "zh": "天空"
+        },
+        {
+          "en": "blue sky",
+          "zh": "蓝天"
+        },
+        {
+          "en": "star (sky)",
+          "zh": "星星"
+        },
+        {
+          "en": "snowing",
+          "zh": "降雪"
+        },
+        {
+          "en": "autumn leaves",
+          "zh": "秋叶"
+        },
+        {
+          "en": "snowflakes",
+          "zh": "雪花"
+        },
+        {
+          "en": "winter",
+          "zh": "冬季"
+        },
+        {
+          "en": "summer",
+          "zh": "夏天"
+        },
+        {
+          "en": "lightning bolt symbol",
+          "zh": "闪电符号"
+        },
+        {
+          "en": "gradient sky",
+          "zh": "渐变色天空"
+        },
+        {
+          "en": "autumn",
+          "zh": "秋季"
+        },
+        {
+          "en": "orange sky",
+          "zh": "橙色天空"
+        },
+        {
+          "en": "grey sky",
+          "zh": "灰色的天空"
+        },
+        {
+          "en": "fog",
+          "zh": "雾"
+        },
+        {
+          "en": "purple sky",
+          "zh": "紫色天空"
+        },
+        {
+          "en": "cumulonimbus cloud",
+          "zh": "积雨云"
+        },
+        {
+          "en": "red sky",
+          "zh": "红色天空"
+        },
+        {
+          "en": "wind chime",
+          "zh": "风铃"
+        },
+        {
+          "en": "yellow sky",
+          "zh": "黄色天空"
+        },
+        {
+          "en": "pink sky",
+          "zh": "粉色天空"
+        },
+        {
+          "en": "rainbow gradient",
+          "zh": "彩虹渐变"
+        },
+        {
+          "en": "black sky",
+          "zh": "黑色天空"
+        },
+        {
+          "en": "clear sky",
+          "zh": "晴空"
+        },
+        {
+          "en": "summer festival",
+          "zh": "夏日祭"
+        },
+        {
+          "en": "colorful clouds",
+          "zh": "彩云"
+        },
+        {
+          "en": "white sky",
+          "zh": "白色天空"
+        },
+        {
+          "en": "above clouds",
+          "zh": "云端之上"
+        },
+        {
+          "en": "storm",
+          "zh": "风暴"
+        },
+        {
+          "en": "meteor shower",
+          "zh": "流星雨"
+        }
+      ]
+    },
+    {
+      "id": "effects",
+      "name": "气氛与特效",
+      "icon": "✨",
+      "items": [
+        {
+          "en": "light particles",
+          "zh": "光粒子"
+        },
+        {
+          "en": "falling leaves",
+          "zh": "落叶"
+        },
+        {
+          "en": "soap bubbles",
+          "zh": "肥皂泡"
+        },
+        {
+          "en": "magic circle",
+          "zh": "魔法阵"
+        },
+        {
+          "en": "sparks",
+          "zh": "火花"
+        },
+        {
+          "en": "embers",
+          "zh": "余烬"
+        },
+        {
+          "en": "water drop",
+          "zh": "水滴"
+        },
+        {
+          "en": "lightning",
+          "zh": "闪电"
+        },
+        {
+          "en": "steam",
+          "zh": "蒸汽"
+        },
+        {
+          "en": "speed lines",
+          "zh": "速度线"
+        },
+        {
+          "en": "aurora",
+          "zh": "极光"
+        },
+        {
+          "en": "petals",
+          "zh": "花瓣"
+        },
+        {
+          "en": "blue fire",
+          "zh": "蓝火"
+        },
+        {
+          "en": "white feathers",
+          "zh": "白羽毛"
+        },
+        {
+          "en": "pink petals",
+          "zh": "粉色花瓣"
+        },
+        {
+          "en": "black feathers",
+          "zh": "黑羽毛"
+        },
+        {
+          "en": "ice cube",
+          "zh": "冰块"
+        },
+        {
+          "en": "shaved ice",
+          "zh": "刨冰"
+        },
+        {
+          "en": "red petals",
+          "zh": "红色花瓣"
+        },
+        {
+          "en": "yellow feathers",
+          "zh": "黄色羽毛"
+        },
+        {
+          "en": "smoke trail",
+          "zh": "烟雾拖尾"
+        },
+        {
+          "en": "purple fire",
+          "zh": "紫火"
+        },
+        {
+          "en": "energy ball",
+          "zh": "能量球"
+        },
+        {
+          "en": "blue feathers",
+          "zh": "蓝色羽毛"
+        },
+        {
+          "en": "dark aura",
+          "zh": "暗黑气场"
+        },
+        {
+          "en": "sparkling aura",
+          "zh": "闪烁光环"
+        },
+        {
+          "en": "breathing fire",
+          "zh": "吐火"
+        },
+        {
+          "en": "loving aura",
+          "zh": "爱心气场"
+        },
+        {
+          "en": "energy drink",
+          "zh": "能量饮料"
+        },
+        {
+          "en": "red feathers",
+          "zh": "红羽毛"
+        },
+        {
+          "en": "ice skates",
+          "zh": "冰鞋"
+        },
+        {
+          "en": "petals on liquid",
+          "zh": "水面花瓣"
+        },
+        {
+          "en": "energy beam",
+          "zh": "能量光束"
+        },
+        {
+          "en": "blowing bubbles",
+          "zh": "吹泡泡"
+        },
+        {
+          "en": "green feathers",
+          "zh": "绿色羽毛"
+        },
+        {
+          "en": "blue petals",
+          "zh": "蓝色花瓣"
+        },
+        {
+          "en": "white petals",
+          "zh": "白色花瓣"
+        },
+        {
+          "en": "head steam",
+          "zh": "头顶冒蒸汽"
+        },
+        {
+          "en": "glitter",
+          "zh": "闪粉"
+        },
+        {
+          "en": "yellow petals",
+          "zh": "黄色花瓣"
+        },
+        {
+          "en": "green fire",
+          "zh": "绿火"
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "name": "镜头质感",
+      "icon": "📷",
+      "items": [
+        {
+          "en": "blurry foreground",
+          "zh": "前景虚化"
+        },
+        {
+          "en": "soft focus",
+          "zh": "柔焦"
+        },
+        {
+          "en": "fisheye",
+          "zh": "鱼眼镜头"
+        },
+        {
+          "en": "motion blur",
+          "zh": "动态模糊"
+        },
+        {
+          "en": "film grain",
+          "zh": "胶片颗粒"
+        },
+        {
+          "en": "bloom",
+          "zh": "泛光"
+        },
+        {
+          "en": "warm colors",
+          "zh": "暖色调"
+        },
+        {
+          "en": "cool colors",
+          "zh": "冷色调"
+        },
+        {
+          "en": "multiple monochrome",
+          "zh": "多色单色画"
         }
       ]
     }
